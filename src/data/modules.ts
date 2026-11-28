@@ -1634,7 +1634,17 @@ tell A from B（AとBを見分ける）という用法では、tell は発言で
 
 talk は動詞だけでなく、a talk（講演・話し合い）という数えられる名詞としても使われます。give a talk on climate change（気候変動について講演する）のように、speech よりくだけた響きの講演を指す語として定着しています。
 
-so to speak（いわば）という決まり文句は、比喩的な言い方を断るときに文末や文中に添えられ、speak が持つ「言葉にする」という核から生まれた慣用表現です。say/tell/talk のどれにも置き換えられません。`,
+so to speak（いわば）という決まり文句は、比喩的な言い方を断るときに文末や文中に添えられ、speak が持つ「言葉にする」という核から生まれた慣用表現です。say/tell/talk のどれにも置き換えられません。
+
+### よくある誤用
+
+⚠️ \`He said me that he was busy.\` は誤りです。say は人を直接とれないので、\`He told me that he was busy.\`（または \`He said to me that …\`）にします。
+
+⚠️ \`She said to me a lie.\` のように say と tell を取り違える誤りもあります。「うそをつく」は定型で **tell a lie**（say a lie とは言いません）。
+
+⚠️ \`I talked English with him.\` も定番の誤りです。言語名を直接とるのは **speak**（speak English）。talk は言語名を目的語にとりません。
+
+🎯 判断の手順：目的語に**言語名**が来る→speak、**人**が直接来る→tell、**内容（that節）**だけ→say、**about / with** が続く会話→talk。`,
     keyPoints: [
       'say＝内容に焦点（say to 人。say 人 は不可）',
       'tell＝人に伝える（tell 人 物／tell 人 to do）',
@@ -17761,7 +17771,15 @@ complement と compliment はどちらも「満たす・完成する」を意味
 
 ### complementary medicine という医療用語
 
-complementary medicine（代替補完医療）は、鍼灸やマッサージなど、標準的な西洋医学を置き換えるのではなく補う形で用いられる医療を指す専門用語。「補い合う」という complementary の中心義が、医療分野での用語としても定着している。`,
+complementary medicine（代替補完医療）は、鍼灸やマッサージなど、標準的な西洋医学を置き換えるのではなく補う形で用いられる医療を指す専門用語。「補い合う」という complementary の中心義が、医療分野での用語としても定着している。
+
+### よくある誤用
+
+⚠️ \`The hotel gives complementary breakfast.\` は定番の綴り誤りです。「無料の」は **complimentary**。complementary と書くと「補い合う朝食」という不自然な意味になります。
+
+⚠️ 逆に \`Red and green are complimentary colors.\` も誤りで、補色は **complementary colors**。「賛辞の色」ではありません。
+
+🎯 判断の基準：**「補う・足りない部分を埋める」なら e（complementary）、「ほめる・無料の」なら i（complimentary）**。ホテル・機内の案内文の「無料」は常に i です。`,
     keyPoints: [
       'complementary＝補い合う・補完的な（complete と同系）',
       'complimentary＝賛辞の、および「無料の」',
@@ -17990,7 +18008,15 @@ lessen の -en は、less（少ない）という形容詞を「少なくする�
 
 ### lesson は不可算の「授業」と可算の「1コマ」の両方に使う
 
-lesson は a piano lesson（ピアノのレッスン1回）のように具体的な1コマを指す可算名詞として使われるのが基本ですが、take lessons in French（フランス語を習う）のように複数形でも自然に使われます。「教訓」の意味でも a hard lesson（厳しい教訓）、learn a lesson（教訓を得る）のように可算名詞として扱われ、lessen が常に動詞であるのとは対照的に、lesson は名詞専用でありながら柔軟な使われ方をします。`,
+lesson は a piano lesson（ピアノのレッスン1回）のように具体的な1コマを指す可算名詞として使われるのが基本ですが、take lessons in French（フランス語を習う）のように複数形でも自然に使われます。「教訓」の意味でも a hard lesson（厳しい教訓）、learn a lesson（教訓を得る）のように可算名詞として扱われ、lessen が常に動詞であるのとは対照的に、lesson は名詞専用でありながら柔軟な使われ方をします。
+
+### よくある誤用
+
+⚠️ \`We should lesson the risk.\` は綴りの誤りです。「減らす」は動詞なので **lessen**。同音なので書くときにだけ間違えます。
+
+⚠️ 逆に \`I have an English lessen at 3 p.m.\` も誤りで、「授業」は名詞の **lesson**。
+
+🎯 判断の基準：文の中で**動詞の位置**（to のあと・主語のあと）なら lessen、**冠詞や形容詞のあと**（a / the / hard ＋ ___）なら lesson です。`,
     keyPoints: [
       'lessen と lesson は同音 /ˈlesn/',
       'lessen＝動詞「減らす・和らげる」（less＋-en）',
@@ -18065,7 +18091,17 @@ seem は know や like と同じく状態動詞に分類され、He is seeming t
 
 ### It seems that の構文が持つ役割
 
-It seems that he was right.（彼が正しかったようだ）や He seems to have left already.（彼はもう帰ったようだ）という構文は、断定を避けて話し手の推測であることを示すために使われます。同じ内容を He was right.（彼は正しかった）と言い切るより柔らかい印象を与えるため、確信が持てない場面や丁寧に述べたい場面で好まれます。`,
+It seems that he was right.（彼が正しかったようだ）や He seems to have left already.（彼はもう帰ったようだ）という構文は、断定を避けて話し手の推測であることを示すために使われます。同じ内容を He was right.（彼は正しかった）と言い切るより柔らかい印象を与えるため、確信が持てない場面や丁寧に述べたい場面で好まれます。
+
+### よくある誤用
+
+⚠️ \`You seam tired.\` は綴りの誤りです。「〜のように見える」の動詞は **seem**。
+
+⚠️ \`The seem of the shirt came apart.\` も誤りで、「縫い目」は名詞の **seam**。冠詞 the のあとに入るのは名詞です。
+
+⚠️ \`It is seeming that he is late.\` のように seem を進行形にするのも不自然です。**It seems that he is late.** と単純現在形にします。
+
+🎯 判断の基準：後ろに形容詞や to do が続く（seem tired / seem to know）なら seem、冠詞のあとの物（the seam）なら seam。`,
     keyPoints: [
       'seam と seem は同音 /siːm/',
       'seam＝名詞「縫い目・継ぎ目」',
@@ -30803,6 +30839,654 @@ aside は「本流の脇へ身を引いて他者に道を譲る」イメージ�
         ],
         correctAnswer: 1,
         explanation: '他人への譲歩が step aside、自分の一時離席が step out です。',
+      },
+    ],
+  },
+  {
+    id: 'look-up-look-through',
+    title: 'look up と look through',
+    chapter: 5,
+    hubId: 'look',
+    description: 'look up は辞書や資料で「調べる」、look through は書類などに「ざっと目を通す」。目的が答えを探すことか、内容を一通り見ることかの違いです。',
+    content: `## 答えを探すのか、全体にざっと目を通すのか
+
+どちらも「見る」を含みますが、目的が違います。
+
+- **look up** … 辞書・時刻表・ネットなどで**特定の情報を探して調べる**。
+- **look through** … 書類・本・引き出しなどの**中身を通して見る・ざっと目を通す**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| look **up** | （情報を）調べる | a word in the dictionary／train times |
+| look **through** | ざっと目を通す・中を探す | a report／a drawer／old photos |
+
+### look up の使い分け
+
+look up は「知りたいことが決まっていて、それを資料から探し出す」ときの熟語です。I looked up the word in a dictionary.（辞書でその語を調べた）のように、**調べる対象**（word, address, phone number）を目的語にとります。代名詞が目的語のときは look it up と間に入れます（look up it とは言いません）。
+
+### look through の使い分け
+
+look through は「通して見る」が核で、書類や本を**頭から終わりまで一通り見る**ときに使います。Please look through these documents before the meeting.（会議の前にこの書類にざっと目を通してください）。引き出しやかばんの中身を探る場面（look through my bag for my keys）や、窓を通して見る物理的な意味でも使います。
+
+### なぜ直訳で読み解けないか
+
+up は「情報が見つかって目の前に浮かび上がる」イメージ、through は「中を端から端まで通り抜ける」イメージを運びます。同じ「見る」でも、答えを一点で拾い上げるのが look up、全体を通過するのが look through です。なお look up to（尊敬する）や、Things are looking up.（状況が上向いている）は別の意味の look up です。
+
+### よくある誤用
+
+⚠️ \`I looked through the word in the dictionary.\`（誤）。特定の語の意味を探すなら look **up**。through は全体を通して見る動きなので、一点を探す場面には合いません。
+
+⚠️ \`Please look up this report before the meeting.\`（誤）。報告書全体に目を通すなら look **through**（または look over）。look up は「調べる」なので、報告書を読む意味にはなりません。
+
+🎯 覚え方：**up＝調べて見つけ出す（1つの答え）**、**through＝全体を通して見る（中身を一通り）**。`,
+    keyPoints: [
+      'look up＝辞書や資料で特定の情報を調べる',
+      'look through＝書類などの中身にざっと目を通す・中を探す',
+      '探すのが1つの答えなら up、全体を一通り見るなら through',
+      'look it up のように代名詞は間に入れる（look up it は不可）',
+    ],
+    quiz: [
+      {
+        id: 'q-lookup-1',
+        question: `空所に入る適切な語はどれですか。「I don't know this word. Let me look it ( ) in the dictionary.」`,
+        options: ['through', 'up', 'out', 'over'],
+        correctAnswer: 1,
+        explanation: '知らない語の意味を辞書で調べるので look up。代名詞 it は間に入ります。',
+      },
+      {
+        id: 'q-lookup-2',
+        question: '空所に入る適切な語はどれですか。「Please look ( ) these documents and tell me if anything is missing.」',
+        options: ['up', 'through', 'for', 'after'],
+        correctAnswer: 1,
+        explanation: '書類を一通り見て確認するので look through。',
+      },
+      {
+        id: 'q-lookup-3',
+        question: 'look up の意味として最も適切なものはどれですか。',
+        options: ['書類にざっと目を通す', '辞書などで調べる', '窓の外を見る', '後ろを振り返る'],
+        correctAnswer: 1,
+        explanation: 'look up は特定の情報を資料などで調べる意味です。',
+      },
+      {
+        id: 'q-lookup-4',
+        question: '「引き出しの中をひっくり返して鍵を探した」を最も自然に表す文はどれですか。',
+        options: ['I looked up the drawer for my keys.', 'I looked through the drawer for my keys.', 'I looked out the drawer for my keys.', 'I looked after the drawer for my keys.'],
+        correctAnswer: 1,
+        explanation: '引き出しの中身を通して探すので look through。',
+      },
+      {
+        id: 'q-lookup-5',
+        question: 'look up と look through の違いとして正しい説明はどれですか。',
+        options: ['両方とも「調べる」で置き換え可能', 'look up は特定の情報を調べる、look through は全体にざっと目を通す', 'look up は全体を見る、look through は特定の語を調べる', 'どちらも「尊敬する」という意味'],
+        correctAnswer: 1,
+        explanation: '一点を探すのが look up、通して見るのが look through です。',
+      },
+    ],
+  },
+  {
+    id: 'take-up-take-out',
+    title: 'take up と take out',
+    chapter: 5,
+    hubId: 'take',
+    description: 'take up は「（趣味などを）始める・（場所や時間を）取る」、take out は「取り出す・連れ出す・（ローンなどを）契約する」。取り込む向きか、外へ出す向きかの違いです。',
+    content: `## 自分の側に取り込むのか、外へ取り出すのか
+
+take の核は「手を伸ばして自分の側に取る」です。up と out がその方向を決めます。
+
+- **take up** … 趣味・仕事を**始める**、場所や時間を**占める**、申し出などを**受ける**。
+- **take out** … 中から**取り出す**、人を**連れ出す**、ローン・保険を**契約する**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| take **up** | 始める／（場所・時間を）取る | a new hobby／too much space |
+| take **out** | 取り出す／連れ出す／契約する | a wallet／her to dinner／a loan |
+
+### take up の使い分け
+
+take up は「新しく自分の生活に取り込む」イメージで、take up yoga（ヨガを始める）のように習い事や趣味の開始を表します。物や活動が場所・時間を占める意味（This desk takes up too much space.）や、提案を受け入れる意味（take up an offer）も同じ「取り込む」から来ています。
+
+### take out の使い分け
+
+take out は「中から外へ取り出す」が核です。take out my wallet（財布を取り出す）、take her out to dinner（彼女を食事に連れ出す）のほか、take out a loan（ローンを組む）、take out insurance（保険に入る）という契約の意味でも使います。名詞の takeout は「持ち帰り料理」です。
+
+### なぜ直訳で読み解けないか
+
+up は「自分の手元・生活の中に引き上げて取り込む」、out は「中から外へ出す」イメージを運びます。趣味を始めるのは生活に取り込む動き、財布を出すのは外へ出す動きなので、向きが逆になっていると考えると区別できます。
+
+### よくある誤用
+
+⚠️ \`I took out tennis last year.\`（誤）。趣味を始めたなら take **up**。take out は「取り出す・連れ出す」なので、競技を始める意味にはなりません。
+
+⚠️ \`The sofa takes out too much space.\`（誤）。場所を占めるのは take **up**。take out では「場所を取り出す」という意味になってしまいます。
+
+🎯 覚え方：**up＝生活や場所に取り込む（始める・占める）**、**out＝中から外へ出す（取り出す・連れ出す）**。`,
+    keyPoints: [
+      'take up＝趣味などを始める、場所や時間を占める、申し出を受ける',
+      'take out＝取り出す、連れ出す、ローンや保険を契約する',
+      '自分の生活・場所に取り込む向きは up、外へ出す向きは out',
+      '名詞 takeout は「持ち帰り料理」',
+    ],
+    quiz: [
+      {
+        id: 'q-takeup-1',
+        question: '空所に入る適切な語はどれですか。「She decided to take ( ) painting after she retired.」',
+        options: ['out', 'up', 'off', 'over'],
+        correctAnswer: 1,
+        explanation: '趣味を新しく始める意味なので take up。',
+      },
+      {
+        id: 'q-takeup-2',
+        question: '空所に入る適切な語はどれですか。「He took ( ) a loan to buy a house.」',
+        options: ['up', 'out', 'in', 'on'],
+        correctAnswer: 1,
+        explanation: 'ローンを組む（契約する）は take out a loan。',
+      },
+      {
+        id: 'q-takeup-3',
+        question: '「このテーブルは場所を取りすぎる」を最も自然に表す文はどれですか。',
+        options: ['This table takes out too much space.', 'This table takes up too much space.', 'This table takes off too much space.', 'This table takes in too much space.'],
+        correctAnswer: 1,
+        explanation: '場所を占めるのは take up。',
+      },
+      {
+        id: 'q-takeup-4',
+        question: 'take out の意味として最も適切なものはどれですか。',
+        options: ['（趣味を）始める', '取り出す・連れ出す', '（場所を）占める', '（申し出を）受ける'],
+        correctAnswer: 1,
+        explanation: 'take out は中から外へ出す動きで、取り出す・連れ出すを表します。',
+      },
+      {
+        id: 'q-takeup-5',
+        question: 'take up と take out の違いとして正しい説明はどれですか。',
+        options: ['どちらも「始める」で置き換え可能', 'take up は始める・占める、take out は取り出す・連れ出す・契約する', 'take up は取り出す、take out は始める', 'どちらも名詞としてしか使えない'],
+        correctAnswer: 1,
+        explanation: '取り込む向きが take up、外へ出す向きが take out です。',
+      },
+    ],
+  },
+  {
+    id: 'put-on-put-away',
+    title: 'put on と put away',
+    chapter: 5,
+    hubId: 'put',
+    description: 'put on は「身につける・（体重が）増える・（劇を）上演する」、put away は「片付ける・しまう」。身につける向きか、しまう向きかの違いです。',
+    content: `## 身につけるのか、しまうのか
+
+put は「物をある場所に置く」が核です。on と away が、置く先と向きを決めます。
+
+- **put on** … 服などを**身につける**、体重が**増える**、劇などを**上演する**、音楽や電気を**つける**。
+- **put away** … **片付ける・しまう**、お金を**貯める**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| put **on** | 身につける／増える／上演する | a coat／weight／a play |
+| put **away** | 片付ける・しまう | toys／clothes／money |
+
+### put on の使い分け
+
+put on は「身体の上に載せる」動作を表します。put on a coat（コートを着る）、put on weight（体重が増える）、put on a play（劇を上演する）、put on some music（音楽をかける）など、「上に載せて作動・表示させる」イメージで広がります。**着ている状態**を言うときは wear を使い、put on は着る**動作**に限ります。
+
+### put away の使い分け
+
+put away は「あるべき所へしまって見えなくする」が核です。Put your toys away after playing.（遊んだら片付けなさい）。put money away（お金を貯める）のように、手元から離して取っておく意味にも使います。
+
+### なぜ直訳で読み解けないか
+
+on は「身体や表面に接して載る」、away は「手元から離れて遠くへ」というイメージを運びます。服を着るのは身体に近づける動き、おもちゃを片付けるのは手元から遠ざける動きなので、向きが正反対になります。
+
+### よくある誤用
+
+⚠️ \`She is putting on a red dress today.\`（誤）。「今日は赤いドレスを着ている」という状態なら She is **wearing** a red dress. put on は着る動作です。
+
+⚠️ \`Put on your toys after dinner.\`（誤）。片付けるなら put **away**。put on では「おもちゃを身につける」意味になってしまいます。
+
+🎯 覚え方：**on＝身につける・上に載せる（動作）**、**away＝手元から離してしまう**。`,
+    keyPoints: [
+      'put on＝身につける（動作）、体重が増える、上演する、音楽などをつける',
+      'put away＝片付ける・しまう、お金を貯める',
+      '着ている状態は wear、着る動作は put on',
+      '身につけるのは on、手元から離してしまうのは away',
+    ],
+    quiz: [
+      {
+        id: 'q-puton-1',
+        question: `空所に入る適切な語はどれですか。「It's cold. Put ( ) your coat before you go out.」`,
+        options: ['away', 'on', 'off', 'up'],
+        correctAnswer: 1,
+        explanation: 'コートを着る動作なので put on。',
+      },
+      {
+        id: 'q-puton-2',
+        question: '空所に入る適切な語はどれですか。「Please put your clothes ( ) in the closet.」',
+        options: ['on', 'away', 'up', 'out'],
+        correctAnswer: 1,
+        explanation: '服をクローゼットにしまうので put away。',
+      },
+      {
+        id: 'q-puton-3',
+        question: '「彼は冬に3キロ太った」を最も自然に表す文はどれですか。',
+        options: ['He put away three kilos in winter.', 'He put on three kilos in winter.', 'He put off three kilos in winter.', 'He put out three kilos in winter.'],
+        correctAnswer: 1,
+        explanation: '体重が増えるは put on weight。',
+      },
+      {
+        id: 'q-puton-4',
+        question: '「今日、彼女は青い帽子をかぶっている」を最も自然に表す文はどれですか。',
+        options: ['She is putting away a blue hat today.', 'She is wearing a blue hat today.', 'She is putting out a blue hat today.', 'She is wearing on a blue hat today.'],
+        correctAnswer: 1,
+        explanation: '着ている状態は wear。put on は着る動作です。',
+      },
+      {
+        id: 'q-puton-5',
+        question: 'put on と put away の違いとして正しい説明はどれですか。',
+        options: ['どちらも「片付ける」で置き換え可能', 'put on は身につける・上演するなど、put away はしまう・片付ける', 'put on はしまう、put away は身につける', 'どちらも体重が増える意味'],
+        correctAnswer: 1,
+        explanation: '載せる向きが put on、しまう向きが put away です。',
+      },
+    ],
+  },
+  {
+    id: 'turn-in-turn-around',
+    title: 'turn in と turn around',
+    chapter: 5,
+    hubId: 'turn',
+    description: 'turn in は「提出する・床につく・出頭する」、turn around は「向きを変える・（状況を）好転させる」。内へ出すか、ぐるりと向きを変えるかの違いです。',
+    content: `## 差し出すのか、向きを変えるのか
+
+turn は「向きを変える」が核です。in と around が、変えた先と動きを決めます。
+
+- **turn in** … 宿題などを**提出する**、**床につく**、警察に**出頭する・引き渡す**。
+- **turn around** … **向きを変える・振り返る**、事業や状況を**好転させる**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| turn **in** | 提出する／寝る／出頭する | homework／early／to the police |
+| turn **around** | 向きを変える／好転させる | to face me／a failing business |
+
+### turn in の使い分け
+
+turn in は「自分の手元から相手の側へ差し出す」イメージで、turn in my homework（宿題を出す）、turn yourself in（自首する）のように使います。I'll turn in early tonight.（今夜は早く寝る）のように「寝室へ引き上げる」意味もあります。提出の意味は hand in とほぼ同じです。
+
+### turn around の使い分け
+
+turn around は「くるりと向きを変える」が核で、He turned around when I called his name.（名前を呼ぶと彼は振り返った）のように使います。比喩では、業績や状況を悪い方向から良い方向へ**好転させる**意味になります（turn the company around）。
+
+### なぜ直訳で読み解けないか
+
+in は「内側の相手や場所へ向かう」、around は「ぐるりと回って反対側を向く」イメージを運びます。宿題を出すのは内側へ渡す動き、振り返るのは身体を回す動きなので、動きの種類が異なります。
+
+### よくある誤用
+
+⚠️ \`He turned in when I called his name.\`（誤）。名前を呼ばれて振り向いたなら turned **around**。turn in は「提出する・寝る」なので、振り向く意味にはなりません。
+
+⚠️ \`Please turn around your homework by Friday.\`（誤）。金曜までに宿題を出すなら turn **in**。
+
+🎯 覚え方：**in＝相手の側へ差し出す（提出・出頭）**、**around＝ぐるりと向きを変える（振り返る・好転）**。`,
+    keyPoints: [
+      'turn in＝提出する、床につく、出頭する・引き渡す',
+      'turn around＝向きを変える・振り返る、状況を好転させる',
+      '提出は turn in（hand in とほぼ同じ）',
+      '振り返るのは turn around',
+    ],
+    quiz: [
+      {
+        id: 'q-turnin-1',
+        question: '空所に入る適切な語はどれですか。「Please turn ( ) your report by Friday.」',
+        options: ['around', 'in', 'off', 'up'],
+        correctAnswer: 1,
+        explanation: 'レポートを提出するので turn in。',
+      },
+      {
+        id: 'q-turnin-2',
+        question: '空所に入る適切な語はどれですか。「She turned ( ) and smiled at me.」',
+        options: ['in', 'around', 'out', 'down'],
+        correctAnswer: 1,
+        explanation: '向きを変えて振り返ったので turned around。',
+      },
+      {
+        id: 'q-turnin-3',
+        question: '「新しい社長が傾いた会社を立て直した」を最も自然に表す文はどれですか。',
+        options: ['The new president turned in the failing company.', 'The new president turned around the failing company.', 'The new president turned off the failing company.', 'The new president turned out the failing company.'],
+        correctAnswer: 1,
+        explanation: '状況を好転させるのは turn around。',
+      },
+      {
+        id: 'q-turnin-4',
+        question: 'turn in の意味として最も適切なものはどれですか。',
+        options: ['振り返る', '提出する・床につく', '好転させる', '電源を切る'],
+        correctAnswer: 1,
+        explanation: 'turn in は提出する・床につく・出頭するの意味です。',
+      },
+      {
+        id: 'q-turnin-5',
+        question: 'turn in と turn around の違いとして正しい説明はどれですか。',
+        options: ['どちらも「提出する」で置き換え可能', 'turn in は提出・就寝・出頭、turn around は向きを変える・好転させる', 'turn in は向きを変える、turn around は提出する', 'どちらも「電気を消す」の意味'],
+        correctAnswer: 1,
+        explanation: '差し出す動きが turn in、向きを変える動きが turn around です。',
+      },
+    ],
+  },
+  {
+    id: 'go-on-go-ahead',
+    title: 'go on と go ahead',
+    chapter: 5,
+    hubId: 'go',
+    description: 'go on は「続ける・続く・起こる」、go ahead は「どうぞ・（計画を）進める」。途切れず続けることか、先へ進む許可や実行かの違いです。',
+    content: `## 続けるのか、先へ進めるのか
+
+go は「進む」が核です。on と ahead が進み方を決めます。
+
+- **go on** … **続ける・続く**、何かが**起こる**、（次に）〜**し始める**。
+- **go ahead** … 相手に**どうぞ**と許可する、計画を**進める**、**先に行く**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| go **on** | 続ける／続く／起こる | go on doing／What's going on? |
+| go **ahead** | どうぞ／計画を進める | Go ahead.／go ahead with the plan |
+
+### go on の使い分け
+
+go on は「途切れずに先へ続く」イメージです。go on doing（〜し続ける）、The meeting went on for hours.（会議は何時間も続いた）、What's going on?（何が起こっているの？）のように使います。go on to do は「（その後）続けて〜する」という別の形です。
+
+### go ahead の使い分け
+
+go ahead は「前方へ進む」が核で、許可の Go ahead.（どうぞ・やってください）、実行の They went ahead with the plan.（彼らは計画を進めた）、先行の You go ahead; I'll catch up.（先に行って。追いつくから）に広がります。後ろに -ing を直接つけて「〜し続ける」とは言えず、実行する対象は with で示します。
+
+### なぜ直訳で読み解けないか
+
+on は「接したまま途切れず続く」、ahead は「前方へ向かう」イメージを運びます。on は状態の継続、ahead は前へ踏み出す動きが核なので、「続ける」と「進める（許可・実行）」が分かれます。
+
+### よくある誤用
+
+⚠️ \`The meeting went ahead talking for hours.\`（誤）。「何時間も話し続けた」は went **on** talking。go ahead の後ろに -ing は続けられません。
+
+⚠️ \`They went on with the plan despite the rain.\` は「（中断せずに）続けた」という意味にはなりますが、「雨でも計画を実行に移した」なら went **ahead** with the plan が自然です。
+
+🎯 覚え方：**on＝途切れず続く・起こる**、**ahead＝前へ進む（許可・実行）**。`,
+    keyPoints: [
+      'go on＝続ける・続く、何かが起こる（go on doing）',
+      'go ahead＝どうぞ（許可）、計画を進める、先に行く',
+      'go ahead の後ろに -ing は直接続けられない（go ahead with 〜）',
+      `What's going on? は「何が起こっているの？」`,
+    ],
+    quiz: [
+      {
+        id: 'q-goon-1',
+        question: '空所に入る適切な語はどれですか。「She went ( ) talking even after the bell rang.」',
+        options: ['ahead', 'on', 'off', 'out'],
+        correctAnswer: 1,
+        explanation: 'ベルが鳴っても話し続けたので went on talking。',
+      },
+      {
+        id: 'q-goon-2',
+        question: '空所に入る適切な語はどれですか。「May I sit here?」「Sure, go ( ).」',
+        options: ['ahead', 'by', 'over', 'through'],
+        correctAnswer: 0,
+        explanation: '相手の許可に対する「どうぞ」は go ahead。',
+      },
+      {
+        id: 'q-goon-3',
+        question: '「彼らは雨にもかかわらず計画を進めた」を最も自然に表す文はどれですか。',
+        options: ['They went ahead with the plan despite the rain.', 'They went ahead the plan despite the rain.', 'They went on of the plan despite the rain.', 'They went ahead going the plan despite the rain.'],
+        correctAnswer: 0,
+        explanation: '計画を実行に移すのは go ahead with 〜。',
+      },
+      {
+        id: 'q-goon-4',
+        question: `What's going on? の意味として最も適切なものはどれですか。`,
+        options: ['どうぞ進めてください', '何が起こっているの？', '先に行って', 'どこへ行くの？'],
+        correctAnswer: 1,
+        explanation: `go on には「起こる」の意味があり、What's going on? は何が起こっているかを尋ねる表現です。`,
+      },
+      {
+        id: 'q-goon-5',
+        question: 'go on と go ahead の違いとして正しい説明はどれですか。',
+        options: ['どちらも「許可」の意味に限られる', 'go on は続ける・続く・起こる、go ahead は許可・計画を進める・先に行く', 'go on は許可する、go ahead は続ける', 'どちらも名詞としてしか使えない'],
+        correctAnswer: 1,
+        explanation: '継続が go on、前へ進める・許可が go ahead です。',
+      },
+    ],
+  },
+  {
+    id: 'get-on-get-off',
+    title: 'get on と get off',
+    chapter: 5,
+    hubId: 'get',
+    description: 'get on は「（電車・バスなどに）乗る・仲良くやる」、get off は「降りる・（仕事が）終わる」。乗り物に接するか離れるかの違いです。',
+    content: `## 乗るのか、降りるのか
+
+get は「ある状態・位置へ至る」が核です。on と off が、乗り物に対する向きを決めます。
+
+- **get on** … 電車・バス・飛行機・自転車などに**乗る**、人と**仲良くやる**（get on with）。
+- **get off** … 乗り物から**降りる**、仕事や電話を**終える**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| get **on** | 乗る／仲良くやる | the bus／a train／with my boss |
+| get **off** | 降りる／終える | at the next stop／work |
+
+### get on の使い分け
+
+get on は「乗り物の表面に接する」動きで、広い空間に乗り込む乗り物（bus, train, plane, ship）や、またがる乗り物（bike, horse）に使います。get on with は「（人と）うまくやっていく」「（作業を）進める」の意味にもなります。
+
+### get off の使い分け
+
+get off は get on の反対で、乗り物から降りて離れる動きです。Get off at the next stop.（次の停留所で降りてください）。get off work（仕事が終わる）、get off the phone（電話を切る）のように、拘束されていたものから離れる意味にも広がります。
+
+### なぜ直訳で読み解けないか
+
+on は「表面に接する」、off は「表面から離れる」イメージを運びます。ただし**車・タクシー**のような小さな箱型の乗り物には get in / get out of を使い、on/off は使いません。乗り物の種類で前置詞が変わる点が、日本語の「乗る・降りる」と違う点です。
+
+### よくある誤用
+
+⚠️ \`I got on a taxi at the station.\`（誤）。タクシーや自家用車は get **in(to)**。降りるときも get **out of**。
+
+⚠️ \`I got out of the bus at Tokyo Station.\`（誤）。バスから降りるのは get **off**（the bus）。get out of は車やタクシー向きです。
+
+🎯 覚え方：**大きな乗り物・またがる乗り物は on／off**、**車・タクシーは in／out of**。`,
+    keyPoints: [
+      'get on＝バス・電車・飛行機・自転車などに乗る、人と仲良くやる（get on with）',
+      'get off＝乗り物から降りる、仕事や電話を終える',
+      '車・タクシーは get in(to) / get out of を使う',
+      '乗り物に接するのは on、離れるのは off',
+    ],
+    quiz: [
+      {
+        id: 'q-geton-1',
+        question: '空所に入る適切な語はどれですか。「We got ( ) the train at Shinjuku.」',
+        options: ['off', 'on', 'out', 'up'],
+        correctAnswer: 1,
+        explanation: '電車に乗るので get on。',
+      },
+      {
+        id: 'q-geton-2',
+        question: '空所に入る適切な語はどれですか。「Please get ( ) at the next stop.」',
+        options: ['on', 'off', 'in', 'up'],
+        correctAnswer: 1,
+        explanation: '次の停留所で降りるので get off。',
+      },
+      {
+        id: 'q-geton-3',
+        question: '「私たちはタクシーに乗った」を最も自然に表す文はどれですか。',
+        options: ['We got on the taxi.', 'We got in the taxi.', 'We got off the taxi.', 'We got on in the taxi.'],
+        correctAnswer: 1,
+        explanation: 'タクシーのような車には get in。',
+      },
+      {
+        id: 'q-geton-4',
+        question: '「彼は上司とうまくやっている」を最も自然に表す文はどれですか。',
+        options: ['He gets on well with his boss.', 'He gets off well with his boss.', 'He gets up well with his boss.', 'He gets out well with his boss.'],
+        correctAnswer: 0,
+        explanation: '人と仲良くやるのは get on with。',
+      },
+      {
+        id: 'q-geton-5',
+        question: 'get on と get off の違いとして正しい説明はどれですか。',
+        options: ['どちらも「乗る」で置き換え可能', 'get on は乗る・仲良くやる、get off は降りる・終える', 'get on は降りる、get off は乗る', 'どちらも車専用の表現'],
+        correctAnswer: 1,
+        explanation: '乗り物に接するのが get on、離れるのが get off です。',
+      },
+    ],
+  },
+  {
+    id: 'come-up-come-out',
+    title: 'come up と come out',
+    chapter: 5,
+    hubId: 'come',
+    description: 'come up は「（話題・問題が）持ち上がる・近づく」、come out は「出てくる・発売される・明らかになる」。上がってくるか、外に出てくるかの違いです。',
+    content: `## 持ち上がるのか、外へ出てくるのか
+
+come は「話し手の側へ来る」が核です。up と out が、現れ方を決めます。
+
+- **come up** … 話題・問題が**持ち上がる**、人や日時が**近づく**、芽や太陽が**出る**。
+- **come out** … **出てくる**、本・映画・製品が**発売・公開される**、事実が**明らかになる**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| come **up** | 持ち上がる／近づく | a problem／the exam／to me |
+| come **out** | 出てくる／発売される／明るみに出る | a new album／the truth |
+
+### come up の使い分け
+
+come up は「下から上へ、または遠くから手前へ現れる」イメージです。A problem has come up.（問題が持ち上がった）、The exam is coming up.（試験が近づいている）、He came up to me.（彼は私に近寄ってきた）のように使います。
+
+### come out の使い分け
+
+come out は「内側から外へ出てくる」が核です。The new album comes out next week.（新しいアルバムは来週発売される）、The truth came out.（真実が明るみに出た）。花が咲く、シミが取れるという意味にも使います。
+
+### なぜ直訳で読み解けないか
+
+up は「水面に浮かび上がる」、out は「覆いや内側から外に出る」イメージを運びます。話題は議論の場に浮かび上がるので up、隠れていた事実や商品は外に出るので out です。
+
+### よくある誤用
+
+⚠️ \`The new album will come up next week.\`（誤）。発売されるなら come **out**。come up は「持ち上がる・近づく」なので、発売の意味にはなりません。
+
+⚠️ \`The topic came out during the meeting.\`（誤・意図不明瞭）。会議で話題に上ったなら come **up**。come out は「隠れていたことが明らかになる」意味になってしまいます。
+
+🎯 覚え方：**up＝浮かび上がる・近づく（話題・問題・日時）**、**out＝外へ出る（発売・露見）**。`,
+    keyPoints: [
+      'come up＝話題・問題が持ち上がる、近づく',
+      'come out＝出てくる、発売・公開される、事実が明らかになる',
+      '話題に上るのは come up、発売されるのは come out',
+      '隠れていたことが明るみに出るのは come out',
+    ],
+    quiz: [
+      {
+        id: 'q-comeup-1',
+        question: `空所に入る適切な語はどれですか。「Sorry I'm late. Something suddenly came ( ).」`,
+        options: ['out', 'up', 'off', 'in'],
+        correctAnswer: 1,
+        explanation: '急用が持ち上がったので came up。',
+      },
+      {
+        id: 'q-comeup-2',
+        question: '空所に入る適切な語はどれですか。「Her new novel comes ( ) in June.」',
+        options: ['up', 'out', 'on', 'by'],
+        correctAnswer: 1,
+        explanation: '小説が発売されるので comes out。',
+      },
+      {
+        id: 'q-comeup-3',
+        question: '「真実がやがて明らかになった」を最も自然に表す文はどれですか。',
+        options: ['The truth eventually came up.', 'The truth eventually came out.', 'The truth eventually came on.', 'The truth eventually came by.'],
+        correctAnswer: 1,
+        explanation: '隠れていたことが明らかになるのは come out。',
+      },
+      {
+        id: 'q-comeup-4',
+        question: 'The exam is coming up. の意味として最も適切なものはどれですか。',
+        options: ['試験が終わった', '試験が近づいている', '試験が発表された', '試験が中止になった'],
+        correctAnswer: 1,
+        explanation: 'come up には日時が近づく意味があります。',
+      },
+      {
+        id: 'q-comeup-5',
+        question: 'come up と come out の違いとして正しい説明はどれですか。',
+        options: ['どちらも「発売される」で置き換え可能', 'come up は持ち上がる・近づく、come out は出てくる・発売される・明らかになる', 'come up は発売される、come out は近づく', 'どちらも名詞としてしか使えない'],
+        correctAnswer: 1,
+        explanation: '浮かび上がる向きが come up、外へ出る向きが come out です。',
+      },
+    ],
+  },
+  {
+    id: 'bring-out-bring-along',
+    title: 'bring out と bring along',
+    chapter: 5,
+    hubId: 'bring',
+    description: 'bring out は「引き出す・発売する」、bring along は「（人・物を）一緒に連れて・持ってくる」。隠れた良さを出すか、同行させるかの違いです。',
+    content: `## 引き出すのか、一緒に連れて行くのか
+
+bring は「物や人を話し手の側へ運ぶ」が核です。out と along が、運び方を決めます。
+
+- **bring out** … 魅力・味を**引き出す**、製品・本を**発売する**、物を**取り出して見せる**。
+- **bring along** … 人や物を**一緒に連れて・持ってくる**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| bring **out** | 引き出す／発売する | the flavor／a new product |
+| bring **along** | 連れて・持ってくる | a friend／an umbrella |
+
+### bring out の使い分け
+
+bring out は「内側にあるものを外へ出す」イメージです。Lemon brings out the flavor of the fish.（レモンが魚の風味を引き立てる）、The company brought out a new smartphone.（会社が新型スマホを発売した）のように使います。人の長所を引き出す場面（bring out the best in her）にも使います。
+
+### bring along の使い分け
+
+bring along は「自分と一緒に伴って持ってくる」が核です。Feel free to bring a friend along.（友達を連れてきてもかまいません）。相手に物を持参してほしいとき（Please bring along your ID.）にも自然に使えます。
+
+### なぜ直訳で読み解けないか
+
+out は「内側から外へ」、along は「（自分の動きに）沿って一緒に」というイメージを運びます。味や才能は内側に隠れているものを外へ出すので out、友達や持ち物は自分の移動に付き添わせるので along です。
+
+### よくある誤用
+
+⚠️ \`This spice brings along the flavor of the soup.\`（誤）。風味を引き立てるなら bring **out**。bring along は人や物を「連れて・持ってくる」ので、味を引き出す意味にはなりません。
+
+⚠️ \`She brought out her sister to the party.\`（誤）。姉を連れてきたなら bring **along**（または単に bring）。bring out は「引き出す・発売する」で、人を同伴する意味にはなりません。
+
+🎯 覚え方：**out＝内側から外へ引き出す（風味・才能・新製品）**、**along＝自分に付き添わせて連れて来る（人・持ち物）**。`,
+    keyPoints: [
+      'bring out＝魅力・味を引き出す、製品・本を発売する',
+      'bring along＝人や物を一緒に連れて・持ってくる',
+      '風味や才能を引き出すのは out、同伴させるのは along',
+      '単に bring でも同伴の意味は表せる',
+    ],
+    quiz: [
+      {
+        id: 'q-bringout-1',
+        question: '空所に入る適切な語はどれですか。「A little salt brings ( ) the sweetness of the melon.」',
+        options: ['along', 'out', 'up', 'down'],
+        correctAnswer: 1,
+        explanation: '甘みを引き立てるので brings out。',
+      },
+      {
+        id: 'q-bringout-2',
+        question: '空所に入る適切な語はどれですか。「You can bring a friend ( ) if you like.」',
+        options: ['out', 'along', 'up', 'off'],
+        correctAnswer: 1,
+        explanation: '友達を一緒に連れてくるので bring along。',
+      },
+      {
+        id: 'q-bringout-3',
+        question: '「その会社は新型のカメラを発売した」を最も自然に表す文はどれですか。',
+        options: ['The company brought along a new camera.', 'The company brought out a new camera.', 'The company brought down a new camera.', 'The company brought on a new camera.'],
+        correctAnswer: 1,
+        explanation: '製品を発売するのは bring out。',
+      },
+      {
+        id: 'q-bringout-4',
+        question: 'bring along の意味として最も適切なものはどれですか。',
+        options: ['発売する', '一緒に連れて・持ってくる', '引き出す', '取り壊す'],
+        correctAnswer: 1,
+        explanation: 'bring along は人や物を一緒に伴ってくる意味です。',
+      },
+      {
+        id: 'q-bringout-5',
+        question: 'bring out と bring along の違いとして正しい説明はどれですか。',
+        options: ['どちらも「発売する」で置き換え可能', 'bring out は引き出す・発売する、bring along は一緒に連れて・持ってくる', 'bring out は連れてくる、bring along は発売する', 'どちらも名詞としてしか使えない'],
+        correctAnswer: 1,
+        explanation: '外へ引き出すのが bring out、同伴させるのが bring along です。',
       },
     ],
   },
