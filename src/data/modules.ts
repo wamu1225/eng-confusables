@@ -31490,4 +31490,654 @@ out は「内側から外へ」、along は「（自分の動きに）沿って�
       },
     ],
   },
+  {
+    id: 'get-up-get-back',
+    title: 'get up と get back',
+    chapter: 5,
+    hubId: 'get',
+    description: 'get up は「起きる・立ち上がる」、get back は「戻る・取り戻す」。姿勢や状態が上向きに変わるのか、元の場所や持ち物へ戻るのかの違いです。',
+    content: `## 上向きに起きるのか、元の位置へ戻るのか
+
+get は「ある状態・位置に至る」が核で、up と back がその向きを決めます。
+
+- **get up** … 寝ている・座っている状態から**起きる・立ち上がる**。朝**起床する**意味でも使います。
+- **get back** … 元いた場所へ**戻る**、**取り戻す**、あとで**折り返す**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| get **up** | 起きる・立ち上がる | at six／from the chair |
+| get **back** | 戻る・取り戻す・折り返す | home／my wallet／to you |
+
+### get up の使い分け
+
+get up は「体を上へ持ち上げる」動きで、I get up at six every morning.（毎朝6時に起きる）のように起床にも、He got up from his chair.（彼は椅子から立ち上がった）のように立ち上がる動作にも使います。「目を覚ます」wake up とは違い、get up は**体を起こして行動に移る**ところまで含みます。
+
+### get back の使い分け
+
+get back は「元の場所・状態へ戻る」が核です。We got back home at midnight.（真夜中に帰宅した）、I finally got my wallet back.（やっと財布を取り戻した）のほか、I'll get back to you.（折り返し連絡します）という仕事の定番表現でも使います。
+
+### なぜ直訳で読み解けないか
+
+up は「下から上へ」、back は「後ろへ・元へ」という向きだけを運びます。そのため get up を「上に得る」と訳しても意味は通りません。「起きる」と「戻る」を別々の熟語として覚えるほうが確実です。なお get back at は「仕返しをする」という別の意味になります。
+
+### よくある誤用
+
+⚠️ \`I woke up and got back at seven.\`（誤）。「7時に起きた」を言いたいなら get **up**。get back は「戻る」なので、起床の意味にはなりません。
+
+⚠️ \`I'll get up to you soon.\`（誤）。「折り返し連絡する」は get **back** to you。get up to は「（よくないことを）しでかす」という別の熟語です。
+
+🎯 覚え方：**up＝体や気持ちが上向きに起きる**、**back＝元の場所・持ち主へ戻る**。`,
+    keyPoints: [
+      'get up＝起きる・立ち上がる',
+      'get back＝戻る・取り戻す・折り返し連絡する',
+      '体を起こすなら up、元の場所や持ち主へ戻るなら back',
+      'get back to you は「折り返し連絡する」の定番表現',
+    ],
+    quiz: [
+      {
+        id: 'q-getup-1',
+        question: `「I usually ( ) at six in the morning.」の空所に入る適切な語はどれですか。`,
+        options: ['get up', 'get back', 'get off', 'get over'],
+        correctAnswer: 0,
+        explanation: '毎朝起きる動作なので get up です。',
+      },
+      {
+        id: 'q-getup-2',
+        question: `「I'll ( ) to you by Friday.」（金曜までに折り返し連絡します）の空所に入るのはどれですか。`,
+        options: ['get up', 'get back', 'get out', 'get by'],
+        correctAnswer: 1,
+        explanation: '折り返し連絡するは get back to you です。',
+      },
+      {
+        id: 'q-getup-3',
+        question: `get back の意味として最も適切なものはどれですか。`,
+        options: ['起きる', '戻る・取り戻す', '乗り越える', '近づく'],
+        correctAnswer: 1,
+        explanation: 'get back は元へ戻る・取り戻すの意味です。',
+      },
+      {
+        id: 'q-getup-4',
+        question: `「He ( ) from his chair and left the room.」の空所に入る適切な語はどれですか。`,
+        options: ['got back', 'got up', 'got on', 'got along'],
+        correctAnswer: 1,
+        explanation: '椅子から立ち上がったので got up です。',
+      },
+      {
+        id: 'q-getup-5',
+        question: `get up と get back の違いとして正しい説明はどれですか。`,
+        options: ['どちらも「戻る」で置き換え可能', 'get up は起きる、get back は戻る', 'get up は戻る、get back は起きる', 'どちらも「起きる」の意味'],
+        correctAnswer: 1,
+        explanation: '起きるのが get up、戻るのが get back です。',
+      },
+    ],
+  },
+  {
+    id: 'put-forward-put-together',
+    title: 'put forward と put together',
+    chapter: 5,
+    hubId: 'put',
+    description: 'put forward は案や意見を「提出する」、put together は部品や材料を「組み立てる・まとめる」。人に差し出すのか、手元で一つにまとめるのかの違いです。',
+    content: `## 前へ差し出すのか、一つに組み合わせるのか
+
+put は「ある位置に置く」が核で、forward と together が置き方を決めます。
+
+- **put forward** … 案・意見・名前を**前に出す（提案する・推薦する）**。
+- **put together** … 部品・材料・情報を**一つにまとめる（組み立てる・作り上げる）**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| put **forward** | 提案する・推薦する | a plan／a proposal／a candidate |
+| put **together** | 組み立てる・まとめる | furniture／a report／a team |
+
+### put forward の使い分け
+
+put forward は「相手の前に差し出して検討してもらう」イメージで、She put forward a new plan at the meeting.（彼女は会議で新しい案を出した）のように使います。propose に近い、やや改まった語です。人を推薦する場面（put his name forward for the job）にも使います。
+
+### put together の使い分け
+
+put together は「ばらばらのものを一か所に置いて一つにする」イメージです。We put together the bookshelf in an hour.（本棚を1時間で組み立てた）、She put together a presentation.（プレゼン資料をまとめた）のように、**形あるものにも資料や計画にも**使えます。
+
+### なぜ直訳で読み解けないか
+
+forward は「前へ」、together は「一緒に」という方向と関係を示すだけです。put forward は「前に置く」ではなく「提案する」、put together は「一緒に置く」ではなく「組み立てる」と、行為そのものの意味に変わります。
+
+### よくある誤用
+
+⚠️ \`He put together a good idea at the meeting.\`（誤）。意見を出すのは put **forward**。put together は材料を組み合わせて作るときの熟語です。
+
+⚠️ \`I put forward the table from a kit.\`（誤）。キットから家具を組み立てるのは put **together**。
+
+🎯 覚え方：**forward＝相手の前に出す（提案）**、**together＝手元で一つにする（組み立て）**。`,
+    keyPoints: [
+      'put forward＝案や意見を出す・推薦する',
+      'put together＝部品や資料を組み立てる・まとめる',
+      '相手に差し出すなら forward、手元で一つにするなら together',
+      'put forward は propose に近い改まった言い方',
+    ],
+    quiz: [
+      {
+        id: 'q-putfwd-1',
+        question: `「She ( ) a new idea at the meeting.」の空所に入る適切な語はどれですか。`,
+        options: ['put together', 'put forward', 'put away', 'put off'],
+        correctAnswer: 1,
+        explanation: '意見を出すので put forward です。',
+      },
+      {
+        id: 'q-putfwd-2',
+        question: `「We ( ) the desk from the parts in the box.」の空所に入る適切な語はどれですか。`,
+        options: ['put forward', 'put together', 'put up with', 'put out'],
+        correctAnswer: 1,
+        explanation: '部品から机を組み立てたので put together です。',
+      },
+      {
+        id: 'q-putfwd-3',
+        question: `put together の意味として最も適切なものはどれですか。`,
+        options: ['提案する', '組み立てる・まとめる', '延期する', '片づける'],
+        correctAnswer: 1,
+        explanation: 'put together は組み立てる・まとめる意味です。',
+      },
+      {
+        id: 'q-putfwd-4',
+        question: `「彼女は報告書をまとめた」を最も自然に表す文はどれですか。`,
+        options: ['She put forward a report.', 'She put together a report.', 'She put up a report.', 'She put off a report.'],
+        correctAnswer: 1,
+        explanation: '資料をまとめ上げたので put together です。',
+      },
+      {
+        id: 'q-putfwd-5',
+        question: `put forward と put together の違いとして正しい説明はどれですか。`,
+        options: ['put forward は提案する、put together は組み立てる', 'put forward は組み立てる、put together は提案する', 'どちらも「延期する」の意味', 'どちらも「片づける」の意味'],
+        correctAnswer: 0,
+        explanation: '提案が put forward、組み立てが put together です。',
+      },
+    ],
+  },
+  {
+    id: 'run-away-run-after',
+    title: 'run away と run after',
+    chapter: 5,
+    hubId: 'run',
+    description: 'run away は「逃げる・家出する」、run after は「追いかける」。対象から離れる向きか、対象へ向かう向きかが正反対です。',
+    content: `## 離れる方向か、向かう方向か
+
+run は「走る」が核で、away と after が走る向きを決めます。
+
+- **run away** … 場所や人から**逃げる・走り去る**。家出する意味でも使います。
+- **run after** … 人や物を**追いかける**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| run **away** | 逃げる・家出する | from home／from danger |
+| run **after** | 追いかける | a thief／a bus／a dog |
+
+### run away の使い分け
+
+run away は「そこから遠ざかる」向きの熟語で、The boy ran away from the dog.（少年は犬から逃げた）のように from とともに使われます。run away from home は「家出する」の定番です。
+
+### run after の使い分け
+
+run after は「あとを追って走る」で、The police ran after the thief.（警察は泥棒を追いかけた）のように追う側を表します。after は「〜のあとに続く」という意味なので、追う対象が目的語になります。また、異性を追いかけ回す意味でも使われますが、くだけた言い方です。
+
+### なぜ直訳で読み解けないか
+
+away は「離れて」、after は「あとを追って」という意味で、位置関係が逆です。同じ場面でも、逃げる側は run away、追う側は run after と、視点が変わると使う熟語が入れ替わります。
+
+### よくある誤用
+
+⚠️ \`The thief ran after from the police.\`（誤）。逃げる側なので run **away** from the police。run after は追う側に使います。
+
+⚠️ \`The police ran away the thief.\`（誤）。追いかけるのは run **after** the thief。run away は目的語を直接とらず、「〜から」は from でつなぎます。
+
+🎯 覚え方：**away＝そこから遠ざかる（逃げる）**、**after＝あとを追う（追いかける）**。`,
+    keyPoints: [
+      'run away＝逃げる・家出する（away from で「〜から」）',
+      'run after＝追いかける',
+      '逃げる側は away、追う側は after',
+      'run away は目的語を直接とらず from でつなぐ',
+    ],
+    quiz: [
+      {
+        id: 'q-runaway-1',
+        question: `「The little boy ( ) from the big dog.」の空所に入る適切な語はどれですか。`,
+        options: ['ran after', 'ran away', 'ran into', 'ran out'],
+        correctAnswer: 1,
+        explanation: '犬から逃げたので ran away です。',
+      },
+      {
+        id: 'q-runaway-2',
+        question: `「The police ( ) the thief.」（警察は泥棒を追いかけた）の空所に入るのはどれですか。`,
+        options: ['ran away', 'ran after', 'ran out of', 'ran down'],
+        correctAnswer: 1,
+        explanation: '追いかける側なので ran after です。',
+      },
+      {
+        id: 'q-runaway-3',
+        question: `run after の意味として最も適切なものはどれですか。`,
+        options: ['逃げる', '追いかける', '走り去る', '走って入る'],
+        correctAnswer: 1,
+        explanation: 'run after は追いかける意味です。',
+      },
+      {
+        id: 'q-runaway-4',
+        question: `「She ran away from home at sixteen.」の意味はどれですか。`,
+        options: ['16歳で家出した', '16歳で家に戻った', '16歳で家を買った', '16歳で家を追い出した'],
+        correctAnswer: 0,
+        explanation: 'run away from home は家出する意味です。',
+      },
+      {
+        id: 'q-runaway-5',
+        question: `run away と run after の違いとして正しい説明はどれですか。`,
+        options: ['run away は逃げる、run after は追いかける', 'run away は追いかける、run after は逃げる', 'どちらも「逃げる」の意味', 'どちらも「追いかける」の意味'],
+        correctAnswer: 0,
+        explanation: '離れるのが run away、追うのが run after です。',
+      },
+    ],
+  },
+  {
+    id: 'turn-back-turn-to',
+    title: 'turn back と turn to',
+    chapter: 5,
+    hubId: 'turn',
+    description: 'turn back は「引き返す」、turn to は「〜のほうを向く・〜に頼る」。来た道へ戻る向きか、対象のほうへ向く向きかの違いです。',
+    content: `## 来た道へ戻るのか、対象のほうを向くのか
+
+turn は「向きを変える」が核で、back と to がどこへ向きを変えるかを決めます。
+
+- **turn back** … 進んできた方向から**引き返す**。**折り返す**意味でも使います。
+- **turn to** … **〜のほうを向く**、**〜に頼る**、本の**ページを開く**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| turn **back** | 引き返す | the road／halfway |
+| turn **to** | 向く・頼る・開く | a friend／page 20 |
+
+### turn back の使い分け
+
+turn back は「反対向きに戻る」イメージで、We had to turn back because of the storm.（嵐のため引き返さなければならなかった）のように使います。比喩的に、いったん決めたことをやめる意味（There is no turning back.＝もう後戻りできない）でも使います。
+
+### turn to の使い分け
+
+turn to は「顔や体を向ける」から広がり、She turned to me and smiled.（彼女は私のほうを向いて微笑んだ）のほか、頼れる相手を探す意味（turn to a friend for help）や、指示で使う Turn to page 20.（20ページを開いてください）があります。
+
+### なぜ直訳で読み解けないか
+
+back は「元の側へ」、to は「到達点へ」という方向です。turn back は戻る、turn to は向かう、と方向が逆です。なお turn to には「（状態に）変わる」という意味もあり、The rain turned to snow.（雨が雪に変わった）のように使います。
+
+### よくある誤用
+
+⚠️ \`Please turn back page 20.\`（誤）。ページを開くのは turn **to** page 20。turn back は「引き返す」で、ページ指示には使いません。
+
+⚠️ \`We turned to halfway because of the rain.\`（誤）。途中で引き返すのは turn **back**。
+
+🎯 覚え方：**back＝来た方向へ戻る**、**to＝対象のほうへ向く・頼る**。`,
+    keyPoints: [
+      'turn back＝引き返す・後戻りする',
+      'turn to＝〜のほうを向く・〜に頼る・ページを開く',
+      '戻るなら back、対象に向かうなら to',
+      'Turn to page 20. は教室の定番指示',
+    ],
+    quiz: [
+      {
+        id: 'q-turnback-1',
+        question: `「We had to ( ) because the road was closed.」の空所に入る適切な語はどれですか。`,
+        options: ['turn to', 'turn back', 'turn on', 'turn up'],
+        correctAnswer: 1,
+        explanation: '道が閉まっていて引き返したので turn back です。',
+      },
+      {
+        id: 'q-turnback-2',
+        question: `「Please ( ) page 20 of your textbook.」の空所に入る適切な語はどれですか。`,
+        options: ['turn back', 'turn to', 'turn off', 'turn away'],
+        correctAnswer: 1,
+        explanation: 'ページを開くのは turn to です。',
+      },
+      {
+        id: 'q-turnback-3',
+        question: `turn to の意味として最も適切なものはどれですか。`,
+        options: ['引き返す', '〜に頼る・〜のほうを向く', '電気を消す', '断る'],
+        correctAnswer: 1,
+        explanation: 'turn to は向く・頼る意味です。',
+      },
+      {
+        id: 'q-turnback-4',
+        question: `「When she was in trouble, she ( ) her friend for help.」の空所に入るのはどれですか。`,
+        options: ['turned back', 'turned to', 'turned off', 'turned out'],
+        correctAnswer: 1,
+        explanation: '友人に頼ったので turned to です。',
+      },
+      {
+        id: 'q-turnback-5',
+        question: `turn back と turn to の違いとして正しい説明はどれですか。`,
+        options: ['turn back は引き返す、turn to は向く・頼る', 'turn back は向く・頼る、turn to は引き返す', 'どちらも「断る」の意味', 'どちらも「引き返す」の意味'],
+        correctAnswer: 0,
+        explanation: '戻るのが turn back、向かうのが turn to です。',
+      },
+    ],
+  },
+  {
+    id: 'go-out-go-down',
+    title: 'go out と go down',
+    chapter: 5,
+    hubId: 'go',
+    description: 'go out は「外出する・（火や明かりが）消える」、go down は「下がる・沈む・（システムが）止まる」。外へ出る向きか、下へ落ちる向きかの違いです。',
+    content: `## 外へ出るのか、下へ落ちるのか
+
+go は「離れて移動する」が核で、out と down が向きを決めます。
+
+- **go out** … 家などの**外へ出る**、**（火・明かりが）消える**、**交際する**。
+- **go down** … 数値や位置が**下がる**、**（太陽が）沈む**、**（システムが）止まる**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| go **out** | 外出する・消える | tonight／lights／with someone |
+| go **down** | 下がる・沈む・止まる | prices／the sun／a server |
+
+### go out の使い分け
+
+go out は「内から外へ」が核です。Let's go out for dinner.（外へ食事に行こう）のように外出を表し、The lights went out.（明かりが消えた）のように火や明かりが消える意味にも広がります。また、go out with 〜 は「〜と付き合う」です。
+
+### go down の使い分け
+
+go down は「上から下へ」が核で、Prices went down last month.（先月、物価が下がった）のように数値の低下を表します。The sun went down.（日が沈んだ）、The server went down.（サーバーが止まった）のように、沈む・機能が止まる意味でも使われます。
+
+### なぜ直訳で読み解けないか
+
+out は「外へ」、down は「下へ」と向きを示しますが、明かりが消える・サーバーが止まるなど、**状態の変化**に広がるため、直訳だけでは区別しにくくなります。「外へ出る・消える」は out、「下がる・沈む・止まる」は down と、グループで覚えます。
+
+### よくある誤用
+
+⚠️ \`The lights went down in the whole town.\`（誤）。明かりが消えるのは go **out**（停電）。go down は「下がる」「止まる」の熟語です。
+
+⚠️ \`Prices went out last year.\`（誤）。物価が下がるのは go **down**。
+
+🎯 覚え方：**out＝外へ・見えなくなる（消える）**、**down＝下へ・低下する（沈む・止まる）**。`,
+    keyPoints: [
+      'go out＝外出する・（火や明かりが）消える・付き合う',
+      'go down＝下がる・沈む・（システムが）止まる',
+      '外へ出る・消えるなら out、低下・沈む・停止なら down',
+      'go out with 〜 は「〜と付き合う」',
+    ],
+    quiz: [
+      {
+        id: 'q-goout-1',
+        question: `「Let's ( ) for dinner tonight.」の空所に入る適切な語はどれですか。`,
+        options: ['go down', 'go out', 'go off', 'go under'],
+        correctAnswer: 1,
+        explanation: '外へ食事に出かけるので go out です。',
+      },
+      {
+        id: 'q-goout-2',
+        question: `「The price of oil ( ) last month.」（先月、石油価格が下がった）の空所に入るのはどれですか。`,
+        options: ['went out', 'went down', 'went off', 'went over'],
+        correctAnswer: 1,
+        explanation: '価格が下がるので went down です。',
+      },
+      {
+        id: 'q-goout-3',
+        question: `go down の意味として最も適切なものはどれですか。`,
+        options: ['外出する', '下がる・沈む', '付き合う', '消える（明かり）'],
+        correctAnswer: 1,
+        explanation: 'go down は下がる・沈む意味です。',
+      },
+      {
+        id: 'q-goout-4',
+        question: `「The lights ( ) during the storm.」（嵐の間、明かりが消えた）の空所に入るのはどれですか。`,
+        options: ['went out', 'went up', 'went down to', 'went over'],
+        correctAnswer: 0,
+        explanation: '明かりが消えるのは go out です。',
+      },
+      {
+        id: 'q-goout-5',
+        question: `go out と go down の違いとして正しい説明はどれですか。`,
+        options: ['go out は外へ出る・消える、go down は下がる・沈む', 'go out は下がる、go down は外出する', 'どちらも「付き合う」の意味', 'どちらも「沈む」の意味'],
+        correctAnswer: 0,
+        explanation: '外・消灯が go out、低下・沈むが go down です。',
+      },
+    ],
+  },
+  {
+    id: 'keep-away-keep-out',
+    title: 'keep away と keep out',
+    chapter: 5,
+    hubId: 'keep',
+    description: 'keep away は「近づかない・近づけない」、keep out は「中に入らない・入れない」。距離を置くのか、境界の内側へ入れないのかの違いです。',
+    content: `## 距離を保つのか、中に入れないのか
+
+keep は「ある状態に保つ」が核で、away と out が何を保つかを決めます。
+
+- **keep away** … 危ないものや人から**離れている・近づけない**（keep away from）。
+- **keep out** … 建物や区域の**中に入らない・入れない**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| keep **away** | 近づかない・近づけない | from the fire／children away |
+| keep **out** | 入らない・入れない | of the room／Keep out! |
+
+### keep away の使い分け
+
+keep away は「距離を保つ」イメージで、Keep away from the edge.（端に近づかないで）のように from とともに使います。他動詞としては keep the kids away from the stove（子どもをコンロに近づけない）のように、人を遠ざけます。
+
+### keep out の使い分け
+
+keep out は「境界の外に留める」イメージで、立入禁止の掲示 Keep out.（立入禁止）の形が最も有名です。keep out of 〜 は「〜に入らない」「〜に関わらない」の両方で使え、Keep out of this.（これに口を出すな）のように比喩的にも使われます。
+
+### なぜ直訳で読み解けないか
+
+away は「離れた距離」、out は「境界の外」と、どちらも「近づけない」点は似ています。しかし**away は距離**、**out は出入りする境界**に注目している点が違います。区域に入るかどうかなら out、危険なものに近づくかどうかなら away が自然です。
+
+### よくある誤用
+
+⚠️ \`Keep out from the fire.\`（誤）。火に近づかないのは keep **away** from the fire。keep out は建物や区域に入らない場面です。
+
+⚠️ \`Keep away of the building site.\`（誤）。工事現場に入らないなら keep **out** of the building site。
+
+🎯 覚え方：**away＝距離をとる（近づかない）**、**out＝境界の外にいる（入らない）**。`,
+    keyPoints: [
+      'keep away＝近づかない・近づけない（away from）',
+      'keep out＝入らない・入れない（out of）',
+      '危険な物なら away from、立入禁止の区域なら out of',
+      'Keep out. は立入禁止の掲示の定番',
+    ],
+    quiz: [
+      {
+        id: 'q-keepaway-1',
+        question: `「( ) from the fire, children!」の空所に入る適切な語はどれですか。`,
+        options: ['Keep out', 'Keep away', 'Keep off', 'Keep up'],
+        correctAnswer: 1,
+        explanation: '火に近づかないので keep away from です。',
+      },
+      {
+        id: 'q-keepaway-2',
+        question: `「The sign says "Keep ( )".」（立入禁止）の空所に入る語はどれですか。`,
+        options: ['away', 'out', 'up', 'on'],
+        correctAnswer: 1,
+        explanation: '立入禁止の掲示は Keep out です。',
+      },
+      {
+        id: 'q-keepaway-3',
+        question: `keep out of の意味として最も適切なものはどれですか。`,
+        options: ['〜に近づく', '〜に入らない・関わらない', '〜を続ける', '〜に追いつく'],
+        correctAnswer: 1,
+        explanation: 'keep out of は入らない・関わらない意味です。',
+      },
+      {
+        id: 'q-keepaway-4',
+        question: `「Please keep the children ( ) from the stove.」の空所に入る適切な語はどれですか。`,
+        options: ['out', 'away', 'off', 'up'],
+        correctAnswer: 1,
+        explanation: 'コンロから遠ざけるので away from です。',
+      },
+      {
+        id: 'q-keepaway-5',
+        question: `keep away と keep out の違いとして正しい説明はどれですか。`,
+        options: ['keep away は距離を置く、keep out は中に入らない', 'keep away は中に入る、keep out は距離を置く', 'どちらも「続ける」の意味', 'どちらも「追いつく」の意味'],
+        correctAnswer: 0,
+        explanation: '距離が away、境界の外が out です。',
+      },
+    ],
+  },
+  {
+    id: 'come-back-come-over',
+    title: 'come back と come over',
+    chapter: 5,
+    hubId: 'come',
+    description: 'come back は「戻ってくる」、come over は「（相手の家などに）立ち寄る・訪ねてくる」。元の場所へ戻るのか、相手の所へ寄るのかの違いです。',
+    content: `## 戻ってくるのか、相手のところへ寄るのか
+
+come は「話し手のほうへ来る」が核で、back と over が来方を決めます。
+
+- **come back** … 元いた場所へ**戻ってくる**。
+- **come over** … 相手の家や自分のところへ**訪ねてくる・立ち寄る**。
+
+| 熟語 | 中心の意味 | 典型的な文脈 |
+| --- | --- | --- |
+| come **back** | 戻ってくる | home／from a trip |
+| come **over** | 訪ねてくる・立ち寄る | to my house／for dinner |
+
+### come back の使い分け
+
+come back は「元の場所へ来る」を表します。When will you come back from Osaka?（大阪からいつ戻ってきますか）のように、**もともと居た場所に戻る**場面で使います。Come back soon.（早く戻ってきてね）も同じ発想です。
+
+### come over の使い分け
+
+come over は「間にあるものを越えて相手のところへ来る」イメージで、Why don't you come over for dinner?（夕食に来ませんか）のように、気軽に訪ねる場面で使います。come over to 〜 の形で行き先を示すこともできます。また、What has come over you?（どうしたの？）の come over は「（感情などが）襲う」という別の意味です。
+
+### なぜ直訳で読み解けないか
+
+back は「元の場所へ」、over は「ある地点を越えて」という方向です。どちらも「来る」ですが、**以前そこにいたか**がポイントで、戻るなら back、初めて訪ねるように寄るなら over が自然です。
+
+### よくある誤用
+
+⚠️ \`Why don't you come back to my house tonight?\`（誤）。相手がまだ来たことのない家に誘うなら come **over**。come back は「戻る」なので、以前そこにいた前提になります。
+
+⚠️ \`He came over from the trip yesterday.\`（誤）。旅行から戻ったなら came **back** from the trip。
+
+🎯 覚え方：**back＝元の場所へ戻る**、**over＝相手のところへ寄る・訪ねる**。`,
+    keyPoints: [
+      'come back＝戻ってくる',
+      'come over＝訪ねてくる・立ち寄る',
+      '元の場所へ戻るなら back、相手の所へ寄るなら over',
+      'What has come over you? は「どうしたの？」の意味',
+    ],
+    quiz: [
+      {
+        id: 'q-comeback-1',
+        question: `「Why don't you ( ) for dinner this weekend?」の空所に入る適切な語はどれですか。`,
+        options: ['come back', 'come over', 'come out', 'come across'],
+        correctAnswer: 1,
+        explanation: '夕食に訪ねてくるので come over です。',
+      },
+      {
+        id: 'q-comeback-2',
+        question: `「He ( ) from Osaka last night.」（彼は昨夜、大阪から戻った）の空所に入るのはどれですか。`,
+        options: ['came over', 'came back', 'came up', 'came off'],
+        correctAnswer: 1,
+        explanation: '戻ってきたので came back です。',
+      },
+      {
+        id: 'q-comeback-3',
+        question: `come over の意味として最も適切なものはどれですか。`,
+        options: ['戻ってくる', '訪ねてくる・立ち寄る', '出てくる', '見つける'],
+        correctAnswer: 1,
+        explanation: 'come over は訪ねてくる意味です。',
+      },
+      {
+        id: 'q-comeback-4',
+        question: `「Come ( ) soon, we miss you!」の空所に入る適切な語はどれですか。`,
+        options: ['back', 'across', 'through', 'after'],
+        correctAnswer: 0,
+        explanation: '早く戻っておいでという意味なので Come back です。',
+      },
+      {
+        id: 'q-comeback-5',
+        question: `come back と come over の違いとして正しい説明はどれですか。`,
+        options: ['come back は戻る、come over は訪ねてくる', 'come back は訪ねてくる、come over は戻る', 'どちらも「見つける」の意味', 'どちらも「出てくる」の意味'],
+        correctAnswer: 0,
+        explanation: '戻るのが come back、寄るのが come over です。',
+      },
+    ],
+  },
+  {
+    id: 'take-part-take-place',
+    title: 'take part と take place',
+    chapter: 5,
+    hubId: 'take',
+    description: 'take part は「参加する」（人が主語）、take place は「行われる・起こる」（出来事が主語）。誰が関わるのか、何が開かれるのかの違いです。',
+    content: `## 人が加わるのか、出来事が行われるのか
+
+どちらも take のあとに名詞が続く熟語ですが、主語が違います。
+
+- **take part** … 人が活動に**参加する**（take part **in** 〜）。
+- **take place** … 会議・行事・出来事が**行われる・起こる**。
+
+| 熟語 | 中心の意味 | 主語 |
+| --- | --- | --- |
+| take **part** (in) | 参加する | 人 |
+| take **place** | 行われる・起こる | 出来事 |
+
+### take part の使い分け
+
+take part は「一部（part）を受け持つ」という発想で、She took part in the contest.（彼女はコンテストに参加した）のように使います。参加する活動の前には **in** が必要で、take part in the meeting（会議に参加する）となります。主語は常に**人（または団体）**です。
+
+### take place の使い分け
+
+take place は「（ある場所・時に）位置を占める」から「行われる」となった熟語です。The ceremony will take place on Sunday.（式典は日曜日に行われる）のように、主語は**出来事**です。自然に起こる事柄にも使えます。take place は**受け身にしません**。
+
+### なぜ直訳で読み解けないか
+
+part は「役割の一部」、place は「場所」ですが、熟語としては「参加する」「行われる」という別の意味です。**誰が主語か**を見れば、人なら take part、出来事なら take place と判断できます。
+
+### よくある誤用
+
+⚠️ \`The meeting was taken place yesterday.\`（誤）。take place は受け身にしません。**The meeting took place yesterday.**
+
+⚠️ \`I took part to the contest.\`（誤）。「〜に参加する」は take part **in**。to ではありません。
+
+⚠️ \`The festival takes part every August.\`（誤）。行事が主語なら take **place**。
+
+🎯 判断の手順：**主語が人で「参加する」→take part in**、**主語が出来事で「行われる」→take place**。`,
+    keyPoints: [
+      'take part in＝（人が）参加する',
+      'take place＝（出来事が）行われる・起こる',
+      '主語が人なら take part、出来事なら take place',
+      'take place は受け身にしない（was taken place は誤り）',
+    ],
+    quiz: [
+      {
+        id: 'q-takepart-1',
+        question: `「Many students ( ) in the school festival.」の空所に入る適切な語はどれですか。`,
+        options: ['took place', 'took part', 'took off', 'took over'],
+        correctAnswer: 1,
+        explanation: '生徒が参加したので took part in です。',
+      },
+      {
+        id: 'q-takepart-2',
+        question: `「The wedding will ( ) in June.」（結婚式は6月に行われる）の空所に入るのはどれですか。`,
+        options: ['take part', 'take place', 'take over', 'take out'],
+        correctAnswer: 1,
+        explanation: '行事が主語なので take place です。',
+      },
+      {
+        id: 'q-takepart-3',
+        question: `「I'd like to take part ( ) the discussion.」の空所に入る前置詞はどれですか。`,
+        options: ['to', 'in', 'at', 'on'],
+        correctAnswer: 1,
+        explanation: '「〜に参加する」は take part in です。',
+      },
+      {
+        id: 'q-takepart-4',
+        question: `次の文のうち、正しいものはどれですか。`,
+        options: ['The accident was taken place at night.', 'The accident took place at night.', 'The accident took part at night.', 'The accident took place to night.'],
+        correctAnswer: 1,
+        explanation: 'take place は受け身にせず、took place と能動で使います。',
+      },
+      {
+        id: 'q-takepart-5',
+        question: `take part と take place の違いとして正しい説明はどれですか。`,
+        options: ['take part は人が参加する、take place は出来事が行われる', 'take part は出来事が行われる、take place は人が参加する', 'どちらも「引き継ぐ」の意味', 'どちらも「取り出す」の意味'],
+        correctAnswer: 0,
+        explanation: '人の参加が take part、出来事の開催が take place です。',
+      },
+    ],
+  },
 ];
