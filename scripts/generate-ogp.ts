@@ -15,29 +15,30 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <text x="90" y="222" font-family="${FONT}" font-size="30" fill="#555b66">似た英単語・熟語を、引いて見分ける逆引きリファレンス</text>
 
   <g font-family="${SERIF}" font-size="40" font-weight="700">
-    <text x="92" y="330" fill="#2f4b7c">affect</text>
-    <text x="252" y="330" fill="#868d99">／</text>
-    <text x="290" y="330" fill="#2f4b7c">effect</text>
-    <text x="520" y="330" fill="#2f4b7c">lie</text>
-    <text x="600" y="330" fill="#868d99">／</text>
-    <text x="640" y="330" fill="#2f4b7c">lay</text>
-    <text x="800" y="330" fill="#2f4b7c">breed</text>
-    <text x="940" y="330" fill="#868d99">／</text>
-    <text x="978" y="330" fill="#2f4b7c">bleed</text>
+    <text x="92" y="320" fill="#2f4b7c">affect</text>
+    <text x="252" y="320" fill="#868d99">／</text>
+    <text x="290" y="320" fill="#2f4b7c">effect</text>
+    <text x="640" y="320" fill="#2f4b7c">lie</text>
+    <text x="720" y="320" fill="#868d99">／</text>
+    <text x="760" y="320" fill="#2f4b7c">lay</text>
 
-    <text x="92" y="400" fill="#2f4b7c">economic</text>
-    <text x="312" y="400" fill="#868d99">／</text>
-    <text x="350" y="400" fill="#2f4b7c">economical</text>
-    <text x="690" y="400" fill="#2f4b7c">advice</text>
-    <text x="838" y="400" fill="#868d99">／</text>
-    <text x="876" y="400" fill="#2f4b7c">advise</text>
+    <text x="92" y="385" fill="#2f4b7c">economic</text>
+    <text x="312" y="385" fill="#868d99">／</text>
+    <text x="350" y="385" fill="#2f4b7c">economical</text>
+    <text x="640" y="385" fill="#2f4b7c">breed</text>
+    <text x="780" y="385" fill="#868d99">／</text>
+    <text x="818" y="385" fill="#2f4b7c">bleed</text>
+
+    <text x="92" y="450" fill="#2f4b7c">advice</text>
+    <text x="240" y="450" fill="#868d99">／</text>
+    <text x="278" y="450" fill="#2f4b7c">advise</text>
   </g>
 
-  <line x1="92" y1="470" x2="700" y2="470" stroke="#cfcabd" stroke-width="2"/>
-  <text x="92" y="520" font-family="${FONT}" font-size="24" fill="#2f4b7c" font-weight="600">study-apps.com/eng-confusables/</text>
+  <line x1="92" y1="495" x2="700" y2="495" stroke="#cfcabd" stroke-width="2"/>
+  <text x="92" y="545" font-family="${FONT}" font-size="24" fill="#2f4b7c" font-weight="600">study-apps.com/eng-confusables/</text>
 
   <!-- 虫眼鏡（さがす） -->
-  <g transform="translate(1010 360)">
+  <g transform="translate(1030 330) scale(0.75)">
     <circle cx="0" cy="0" r="78" fill="none" stroke="#2f4b7c" stroke-width="14"/>
     <line x1="56" y1="56" x2="120" y2="120" stroke="#2f4b7c" stroke-width="20" stroke-linecap="round"/>
   </g>
