@@ -11702,7 +11702,247 @@ part は「役割の一部」、place は「場所」ですが、熟語として
 
 ⚠️ \`The festival takes part every August.\`（誤）。行事が主語なら take **place**。
 
-🎯 判断の手順：**主語が人で「参加する」→take part in**、**主語が出来事で「行われる」→take place**。`,keyPoints:[`take part in＝（人が）参加する`,`take place＝（出来事が）行われる・起こる`,`主語が人なら take part、出来事なら take place`,`take place は受け身にしない（was taken place は誤り）`],quiz:[{id:`q-takepart-1`,question:`「Many students ( ) in the school festival.」の空所に入る適切な語はどれですか。`,options:[`took place`,`took part`,`took off`,`took over`],correctAnswer:1,explanation:`生徒が参加したので took part in です。`},{id:`q-takepart-2`,question:`「The wedding will ( ) in June.」（結婚式は6月に行われる）の空所に入るのはどれですか。`,options:[`take part`,`take place`,`take over`,`take out`],correctAnswer:1,explanation:`行事が主語なので take place です。`},{id:`q-takepart-3`,question:`「I'd like to take part ( ) the discussion.」の空所に入る前置詞はどれですか。`,options:[`to`,`in`,`at`,`on`],correctAnswer:1,explanation:`「〜に参加する」は take part in です。`},{id:`q-takepart-4`,question:`次の文のうち、正しいものはどれですか。`,options:[`The accident was taken place at night.`,`The accident took place at night.`,`The accident took part at night.`,`The accident took place to night.`],correctAnswer:1,explanation:`take place は受け身にせず、took place と能動で使います。`},{id:`q-takepart-5`,question:`take part と take place の違いとして正しい説明はどれですか。`,options:[`take part は人が参加する、take place は出来事が行われる`,`take part は出来事が行われる、take place は人が参加する`,`どちらも「引き継ぐ」の意味`,`どちらも「取り出す」の意味`],correctAnswer:0,explanation:`人の参加が take part、出来事の開催が take place です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
+🎯 判断の手順：**主語が人で「参加する」→take part in**、**主語が出来事で「行われる」→take place**。`,keyPoints:[`take part in＝（人が）参加する`,`take place＝（出来事が）行われる・起こる`,`主語が人なら take part、出来事なら take place`,`take place は受け身にしない（was taken place は誤り）`],quiz:[{id:`q-takepart-1`,question:`「Many students ( ) in the school festival.」の空所に入る適切な語はどれですか。`,options:[`took place`,`took part`,`took off`,`took over`],correctAnswer:1,explanation:`生徒が参加したので took part in です。`},{id:`q-takepart-2`,question:`「The wedding will ( ) in June.」（結婚式は6月に行われる）の空所に入るのはどれですか。`,options:[`take part`,`take place`,`take over`,`take out`],correctAnswer:1,explanation:`行事が主語なので take place です。`},{id:`q-takepart-3`,question:`「I'd like to take part ( ) the discussion.」の空所に入る前置詞はどれですか。`,options:[`to`,`in`,`at`,`on`],correctAnswer:1,explanation:`「〜に参加する」は take part in です。`},{id:`q-takepart-4`,question:`次の文のうち、正しいものはどれですか。`,options:[`The accident was taken place at night.`,`The accident took place at night.`,`The accident took part at night.`,`The accident took place to night.`],correctAnswer:1,explanation:`take place は受け身にせず、took place と能動で使います。`},{id:`q-takepart-5`,question:`take part と take place の違いとして正しい説明はどれですか。`,options:[`take part は人が参加する、take place は出来事が行われる`,`take part は出来事が行われる、take place は人が参加する`,`どちらも「引き継ぐ」の意味`,`どちらも「取り出す」の意味`],correctAnswer:0,explanation:`人の参加が take part、出来事の開催が take place です。`}]},{id:`get-across-get-at`,title:`get across と get at`,chapter:5,hubId:`get`,description:`get across は「（考えが）伝わる・伝える」、get at は「（場所・情報に）届く」「何を言いたいのか」。across は向こう側へ、at は一点を狙うイメージです。`,content:`## 向こう側へ渡すのか、一点に手を届かせるのか
+
+どちらも get のあとに前置詞・副詞が付く熟語ですが、前置詞のイメージが違います。
+
+- **get across** … 考えや内容が**相手に伝わる**、またはそれを**伝える**。
+- **get at** … 手や意識が**目的のものに届く**。そこから「アクセスする」「言いたい」の意味にもなる。
+
+| 熟語 | 中心の意味 | 前置詞のイメージ |
+| --- | --- | --- |
+| get **across** | 伝わる・伝える／渡る | 向こう側へ渡す |
+| get **at** | 届く・手に入れる／言いたい | 一点に手を伸ばす |
+
+### get across の使い分け
+
+across は「横切って向こう側へ」の意味で、get across は「相手の側へ渡す」イメージです。I couldn't get my point across.（私の言いたいことが伝えられなかった）のように、**自分の考えを相手に届ける**ときの定番です。川や道を「渡る」という具体的な意味もあり、get across the river（川を渡る）となります。
+
+### get at の使い分け
+
+at は「一点を狙う」前置詞なので、get at は「その一点に届く」となります。The books on the top shelf are hard to get at.（上の棚の本は手が届きにくい）のように物理的に届く場合のほか、get at the truth（真相を突き止める）のように情報に到達する場合にも使います。会話では What are you getting at?（何が言いたいの？）が定番で、「遠回しな話の核心に迫る」という意味です。
+
+### なぜ直訳で読み解けないか
+
+get across は「渡る」という直訳でも通じることがありますが、「伝える」は比喩の用法です。get at の「言いたい」も直訳からは見えません。**伝達の話なら across、到達・核心の話なら at** と整理します。
+
+### よくある誤用
+
+⚠️ \`I couldn't get across my idea to him.\` は不自然に響きます。伝える内容は **get my idea across to him** のように、目的語を get と across のあいだに置くのが自然です。
+
+⚠️ \`What are you getting across?\`（誤）。「何が言いたいの？」は **What are you getting at?** です。
+
+🎯 判断の手順：**考えを相手に伝える→get across**、**手が届く・核心に迫る→get at**。`,keyPoints:[`get across＝（考えが）伝わる・伝える（get a point across）`,`get at＝（物・情報に）届く。What are you getting at? は「何が言いたいの？」`,`伝達なら across、到達・核心なら at`,`get across は伝える内容を目的語に置く（get my idea across）`],quiz:[{id:`q-getacross-1`,question:`「She found it hard to ( ) her ideas across to the team.」の空所に入る適切な語はどれですか。`,options:[`get`,`take`,`put`,`hold`],correctAnswer:0,explanation:`「考えをチームに伝える」は get 〜 across です。`},{id:`q-getacross-2`,question:`「What are you getting ( )?」（何が言いたいの？）の空所に入るのはどれですか。`,options:[`across`,`at`,`over`,`through`],correctAnswer:1,explanation:`「言いたいこと」を表す定番は What are you getting at? です。`},{id:`q-getacross-3`,question:`「The cat was hard to get at because it hid under the sofa.」の get at に最も近い意味はどれですか。`,options:[`手が届く`,`横切る`,`似ている`,`引き継ぐ`],correctAnswer:0,explanation:`get at は一点に届く意味で、物理的に手が届くことも表します。`},{id:`q-getacross-4`,question:`次の文のうち、「自分の考えを相手に伝える」意味で自然なものはどれですか。`,options:[`I tried to get at my point.`,`I tried to get my point across.`,`I tried to get my point off.`,`I tried to get across my point at.`],correctAnswer:1,explanation:`考えを伝えるのは get my point across の形です。`},{id:`q-getacross-5`,question:`get across と get at の違いとして正しい説明はどれですか。`,options:[`get across は伝達、get at は到達・核心`,`get across は到達、get at は伝達`,`どちらも「離陸する」の意味`,`どちらも「似ている」の意味`],correctAnswer:0,explanation:`伝えることが get across、届くこと・核心に迫ることが get at です。`}]},{id:`put-aside-put-back`,title:`put aside と put back`,chapter:5,hubId:`put`,description:`put aside は「脇に置く・取っておく」、put back は「元の場所に戻す・（予定を）遅らせる」。どこへ置くのかが違います。`,content:`## 脇へ置くのか、元へ戻すのか
+
+どちらも put のあとに副詞が付き、「ものをどこかへ置く」のが基本ですが、置き先が違います。
+
+- **put aside** … ものを**脇へ置く**。そこから「取っておく」「問題を脇へ置く」。
+- **put back** … ものを**元の場所へ戻す**。そこから「（時間・予定を）遅らせる」。
+
+| 熟語 | 中心の意味 | 置き先 |
+| --- | --- | --- |
+| put **aside** | 脇に置く・取っておく | 脇（いま使わない場所） |
+| put **back** | 元に戻す・遅らせる | 元の位置・後ろ |
+
+### put aside の使い分け
+
+aside は「脇に」という副詞で、put aside は「いま使わないものを脇に置く」です。She put her book aside and answered the phone.（彼女は本を脇に置き、電話に出た）のように、一時的にどける場面に使います。そこから、お金を「取っておく」（put some money aside for travel）や、意見の違いなどを「脇に置いて問題にしない」（put aside our differences）にも広がります。
+
+### put back の使い分け
+
+back は「元の位置へ」なので、put back は「元あった場所に戻す」です。Please put the scissors back when you're done.（終わったらはさみを戻してください）のように使います。時間の話では、「時計の針を戻す」「予定を後ろへずらす」ことも表し、The meeting was put back to Friday.（会議は金曜に延期された）のように、特にイギリス英語でよく使います。
+
+### なぜ直訳で読み解けないか
+
+put aside の「取っておく」は、脇に置いて使わずにおく発想から生まれた意味です。put back の「延期する」は「後ろへ置く」という発想で、直訳だけでは決まりません。**脇か、元か**で考えます。
+
+### よくある誤用
+
+⚠️ \`Please put the toy aside to the box after playing.\`（誤）。「片づけて元の箱へ戻す」なら **put the toy back in the box**。
+
+⚠️ \`She put back some money for her trip.\`（誤）。旅行のために「取っておく」なら **put some money aside**。
+
+🎯 判断の手順：**脇へどけて取っておく→put aside**、**元の場所へ戻す・予定を遅らせる→put back**。`,keyPoints:[`put aside＝脇に置く・取っておく・（問題を）脇へ置く`,`put back＝元の場所に戻す・（予定を）遅らせる`,`脇へどけるなら aside、元へ戻すなら back`,`貯金を「取っておく」は put money aside`],quiz:[{id:`q-putaside-1`,question:`「I try to ( ) some money aside every month.」の空所に入る適切な語はどれですか。`,options:[`put`,`take`,`turn`,`run`],correctAnswer:0,explanation:`「お金を取っておく」は put money aside です。`},{id:`q-putaside-2`,question:`「Please ( ) the book back on the shelf.」の空所に入る語として適切なものはどれですか。`,options:[`put`,`give`,`turn`,`cut`],correctAnswer:0,explanation:`元の場所に戻すので put back です。`},{id:`q-putaside-3`,question:`「Let's put aside our differences and work together.」の put aside に最も近い意味はどれですか。`,options:[`問題にせず脇へ置く`,`元に戻す`,`引き継ぐ`,`取り外す`],correctAnswer:0,explanation:`意見の違いを脇に置いて問題にしないという意味です。`},{id:`q-putaside-4`,question:`「The concert was put ( ) by a week.」（コンサートは1週間延期された）の空所に入るのはどれですか。`,options:[`aside`,`back`,`out`,`across`],correctAnswer:1,explanation:`予定を後ろへずらす意味では put back を使います。`},{id:`q-putaside-5`,question:`put aside と put back の違いとして正しい説明はどれですか。`,options:[`put aside は脇へ置く、put back は元へ戻す`,`put aside は元へ戻す、put back は脇へ置く`,`どちらも「消す」の意味`,`どちらも「着る」の意味`],correctAnswer:0,explanation:`脇に置くのが put aside、元の場所へ戻すのが put back です。`}]},{id:`run-for-run-with`,title:`run for と run with`,chapter:5,hubId:`run`,description:`run for は「立候補する」、run with は「（案・考えを）採用して進める」。for は目的、with は一緒に持って走るイメージです。`,content:`## 地位をめざすのか、案を持って進むのか
+
+どちらも run のあとに前置詞が付く熟語で、前置詞のイメージが意味を決めます。
+
+- **run for** … 選挙などで**立候補する**。for は「〜をめざして」。
+- **run with** … ある考え・案を**採用して進める**。with は「〜を携えて」。
+
+| 熟語 | 中心の意味 | 前置詞のイメージ |
+| --- | --- | --- |
+| run **for** | 立候補する・逃げる | 〜をめざして走る |
+| run **with** | （案を）採用して進める | 〜を携えて走る |
+
+### run for の使い分け
+
+for は「目的・対象」を表すので、run for は「ある地位をめざして走る」から「立候補する」になります。She will run for mayor next year.（彼女は来年、市長選に立候補する）のように、**for のあとに役職名**を置きます。アメリカ英語で run for office（公職に立候補する）も定番です。別の意味に、run for your life（命がけで逃げる）のように「〜のために逃げる」もあります。
+
+### run with の使い分け
+
+with は「〜を携えて」なので、run with は「その案を持ったまま走り出す」から「採用して進める」となります。Let's run with this idea and see what happens.（この案で進めて、どうなるか見よう）のように、会議や仕事でよく使います。話し言葉ではやや砕けた表現です。
+
+### なぜ直訳で読み解けないか
+
+どちらも「走る」ではなく、前置詞が選んだ意味で読みます。**for のあとに役職や目的なら立候補、with のあとに案や考えなら採用して進める**と判断できます。
+
+### よくある誤用
+
+⚠️ \`He ran to the president last year.\`（誤）。「大統領に立候補した」は **ran for president**。to ではありません。
+
+⚠️ \`Let's run for this plan.\`（誤）。「この計画で進める」は **run with this plan**。
+
+🎯 判断の手順：**役職をめざす→run for**、**案・考えを採用して進める→run with**。`,keyPoints:[`run for＝立候補する（run for mayor / run for office）`,`run with＝（案・考えを）採用して進める`,`for のあとは役職、with のあとは案・考え`,`立候補は ran to ではなく ran for`],quiz:[{id:`q-runfor-1`,question:`「She decided to ( ) for city council.」の空所に入る適切な語はどれですか。`,options:[`run`,`carry`,`bring`,`hold`],correctAnswer:0,explanation:`「立候補する」は run for です。`},{id:`q-runfor-2`,question:`「Let's ( ) with Tom's suggestion.」の空所に入る適切な語はどれですか。`,options:[`run`,`break`,`fall`,`step`],correctAnswer:0,explanation:`案を採用して進めるので run with です。`},{id:`q-runfor-3`,question:`次の文のうち、「彼は去年、市長に立候補した」と同じ意味のものはどれですか。`,options:[`He ran for mayor last year.`,`He ran with mayor last year.`,`He ran to mayor last year.`,`He ran off mayor last year.`],correctAnswer:0,explanation:`立候補は run for のあとに役職を置きます。`},{id:`q-runfor-4`,question:`「Let's run with this plan.」の意味として最も近いものはどれですか。`,options:[`この計画で進めよう`,`この計画に立候補しよう`,`この計画から逃げよう`,`この計画を取り消そう`],correctAnswer:0,explanation:`run with は案を採用して進める意味です。`},{id:`q-runfor-5`,question:`run for と run with の違いとして正しい説明はどれですか。`,options:[`run for は立候補、run with は案を採用して進める`,`run for は案を進める、run with は立候補`,`どちらも「逃げる」の意味`,`どちらも「引き継ぐ」の意味`],correctAnswer:0,explanation:`地位をめざすのが run for、案を携えて進むのが run with です。`}]},{id:`come-on-come-through`,title:`come on と come through`,chapter:5,hubId:`come`,description:`come on は「さあ・がんばれ」と促す表現、come through は「（困難を）切り抜ける・期待に応える」。on は促し、through は通り抜けるイメージです。`,content:`## 促すのか、通り抜けるのか
+
+どちらも come のあとに副詞・前置詞が付く熟語で、場面がまったく違います。
+
+- **come on** … 相手を**促す**（さあ・がんばれ・まさか）。
+- **come through** … 困難を**切り抜ける**、または**期待に応える**。
+
+| 熟語 | 中心の意味 | 使う場面 |
+| --- | --- | --- |
+| come **on** | さあ・がんばれ・まさか | 促し・励まし・不信 |
+| come **through** | 切り抜ける・期待に応える | 困難・約束 |
+
+### come on の使い分け
+
+come on は文字通りは「こちらへ来る」ですが、会話では相手を促す決まり文句になります。Come on, we'll be late!（さあ、遅れるよ）は「急ぐよう促す」、Come on, you can do it!（がんばれ、できるよ）は励ましです。Oh, come on!（まさか、いい加減にして）のように、**信じられない・うんざり**という気持ちも表します。ほかに、風邪などが「始まる」（I feel a cold coming on.）もあります。
+
+### come through の使い分け
+
+through は「通り抜けて」なので、come through は「困難のなかを通り抜けて出てくる」です。She came through the surgery well.（彼女は手術をうまく切り抜けた）のように使います。そこから「頼まれたことを実際にやり遂げる」という意味にも広がり、He promised help and he came through.（彼は助けると言い、約束を果たした）となります。知らせや書類が「届く」ことも表します。
+
+### なぜ直訳で読み解けないか
+
+come on は「来る」だけでは「促し」になりません。come through の「期待に応える」も、通り抜けるイメージから**成果を出した**と読みます。**促す場面なら come on、困難や期待の場面なら come through** と整理します。
+
+### よくある誤用
+
+⚠️ \`Come through, we're late!\`（誤）。促すなら **Come on**。
+
+⚠️ \`He came on when we needed him.\`（誤）。「必要なときに頼りになった」は **came through**。
+
+🎯 判断の手順：**促す・励ます→come on**、**切り抜ける・約束を果たす→come through**。`,keyPoints:[`come on＝さあ・がんばれ・まさか（促し・励まし・不信）`,`come through＝（困難を）切り抜ける・期待に応える`,`促しなら on、通り抜けや期待に応えるなら through`,`come on は I feel a cold coming on のように「始まる」にもなる`],quiz:[{id:`q-comeon-1`,question:`「( ) on, we'll miss the train!」の空所に入る適切な語はどれですか。`,options:[`Come`,`Take`,`Put`,`Hold`],correctAnswer:0,explanation:`急ぐよう促す Come on! です。`},{id:`q-comeon-2`,question:`「When the team needed help, he really came ( ).」の空所に入る適切な語はどれですか。`,options:[`on`,`through`,`across`,`out`],correctAnswer:1,explanation:`必要なときに期待に応えたので came through です。`},{id:`q-comeon-3`,question:`「Come on, you can do it!」の意味として最も近いものはどれですか。`,options:[`がんばれ、できるよ`,`こちらへ来ないで`,`約束を守れ`,`切り抜けた`],correctAnswer:0,explanation:`come on は励ましの決まり文句にもなります。`},{id:`q-comeon-4`,question:`「She came through the surgery well.」の came through に最も近い意味はどれですか。`,options:[`切り抜けた`,`促した`,`似ている`,`引き継いだ`],correctAnswer:0,explanation:`困難を通り抜けて出てくるという意味です。`},{id:`q-comeon-5`,question:`come on と come through の違いとして正しい説明はどれですか。`,options:[`come on は促し、come through は切り抜ける・期待に応える`,`come on は切り抜ける、come through は促し`,`どちらも「離陸する」の意味`,`どちらも「分解する」の意味`],correctAnswer:0,explanation:`促しが come on、困難の突破や約束の実行が come through です。`}]},{id:`go-after-go-by`,title:`go after と go by`,chapter:5,hubId:`go`,description:`go after は「追いかける・追い求める」、go by は「（時が）過ぎる」「〜に従う」。after は後を追い、by は脇を通るイメージです。`,content:`## 後を追うのか、脇を通り過ぎるのか
+
+どちらも go のあとに前置詞・副詞が付く熟語で、前置詞のイメージが意味を決めます。
+
+- **go after** … 何かの**後を追う**、**追い求める**。
+- **go by** … 脇を**通り過ぎる**。そこから「（時が）過ぎる」「〜に従う」。
+
+| 熟語 | 中心の意味 | 前置詞のイメージ |
+| --- | --- | --- |
+| go **after** | 追いかける・追い求める | 後ろを追う |
+| go **by** | 通り過ぎる・（時が）過ぎる・従う | 脇を通る |
+
+### go after の使い分け
+
+after は「〜の後を」なので、go after は「そのあとを追いかける」です。The police went after the thief.（警察は泥棒を追いかけた）のように実際に追う場面のほか、go after a job（仕事を狙う）、go after your dreams（夢を追う）のように、目標を追い求める意味にも使います。
+
+### go by の使い分け
+
+by は「脇を通って」なので、go by は「そばを通り過ぎる」です。The bus went by without stopping.（バスは止まらずに通り過ぎた）のように使います。そこから時間が過ぎる（Years went by.）や、「それを基準にして従う」（go by the rules＝規則に従う）にも広がります。Don't go by his looks.（見た目で判断しないで）のように、「〜を基準に判断する」という使い方も定番です。
+
+### なぜ直訳で読み解けないか
+
+go after は「追う」と覚えれば足りますが、go by は「通り過ぎる」「時が過ぎる」「従う」と、意味が3つに広がります。**後ろから追うなら after、脇を過ぎる・基準にするなら by** と判断します。
+
+### よくある誤用
+
+⚠️ \`Two weeks went after.\`（誤）。時が過ぎるのは **went by**。
+
+⚠️ \`You shouldn't go by the thief.\`（誤）。追いかけるなら **go after the thief**。
+
+🎯 判断の手順：**追い求める→go after**、**通り過ぎる・時が過ぎる・従う→go by**。`,keyPoints:[`go after＝追いかける・追い求める（go after a job）`,`go by＝通り過ぎる・（時が）過ぎる・〜に従う（go by the rules）`,`後を追うなら after、脇を過ぎる・基準にするなら by`,`時間が過ぎるのは went after ではなく went by`],quiz:[{id:`q-goafter-1`,question:`「The police ( ) after the robber.」の空所に入る適切な語はどれですか。`,options:[`went`,`came`,`made`,`kept`],correctAnswer:0,explanation:`「追いかけた」は went after です。`},{id:`q-goafter-2`,question:`「Years ( ) by, and she never returned.」の空所に入る適切な語はどれですか。`,options:[`went`,`turned`,`put`,`held`],correctAnswer:0,explanation:`年月が過ぎるのは years went by です。`},{id:`q-goafter-3`,question:`「Don't go by first impressions.」の go by に最も近い意味はどれですか。`,options:[`〜を基準に判断する`,`〜を追いかける`,`〜を取り消す`,`〜を引き継ぐ`],correctAnswer:0,explanation:`go by には「〜に従う・〜で判断する」の意味があります。`},{id:`q-goafter-4`,question:`次の文のうち、「彼は夢を追い求めた」という意味に近いものはどれですか。`,options:[`He went after his dream.`,`He went by his dream.`,`He went off his dream.`,`He went along his dream.`],correctAnswer:0,explanation:`目標を追い求めるのは go after です。`},{id:`q-goafter-5`,question:`go after と go by の違いとして正しい説明はどれですか。`,options:[`go after は追い求める、go by は通り過ぎる・従う`,`go after は通り過ぎる、go by は追い求める`,`どちらも「爆発する」の意味`,`どちらも「やめる」の意味`],correctAnswer:0,explanation:`追うのが go after、脇を過ぎるのが go by です。`}]},{id:`look-around-look-on`,title:`look around と look on`,chapter:5,hubId:`look`,description:`look around は「見て回る・見回す」、look on は「傍観する」「〜とみなす」。around は周囲、on は外から眺めるイメージです。`,content:`## 自分で見て回るのか、脇から眺めるのか
+
+どちらも look のあとに副詞・前置詞が付く熟語で、見る人の動きが違います。
+
+- **look around** … 周りを**見回す**、**見て回る**。
+- **look on** … 関わらずに**傍観する**。また look on A as B で「AをBとみなす」。
+
+| 熟語 | 中心の意味 | 見る人の動き |
+| --- | --- | --- |
+| look **around** | 見回す・見て回る・探す | 自分から動いて見る |
+| look **on** | 傍観する・〜とみなす | 動かず外から見る |
+
+### look around の使い分け
+
+around は「周りを」なので、look around は「周囲を見渡す」です。We looked around the old town for an hour.（私たちは1時間、旧市街を見て回った）のように、場所をぶらぶら見る場面に使います。店で店員に声をかけられて I'm just looking around.（見ているだけです）と答える言い方が定番です。**自分から動いて見る**のがポイントです。
+
+### look on の使い分け
+
+on は「接している」を表し、look on は「その場にいながら関わらずに見ている」から「傍観する」となります。The crowd looked on as the firefighters worked.（群衆は消防士の作業を見守っていた）のように、助けも口出しもしない見方です。look on A as B（AをBとみなす）も重要で、She looks on him as a brother.（彼女は彼を兄のように思っている）のように使います。
+
+### なぜ直訳で読み解けないか
+
+どちらも「見る」ですが、見る人が**動くか、動かないか**が違います。look on の「みなす」も、見方を表す比喩から生まれた意味です。
+
+### よくある誤用
+
+⚠️ \`I looked on the museum for two hours.\`（誤）。「見て回った」は **looked around the museum**。
+
+⚠️ \`She looks around him as a brother.\`（誤）。「兄とみなす」は **looks on him as a brother**。
+
+🎯 判断の手順：**自分から見て回る→look around**、**関わらず眺める・みなす→look on**。`,keyPoints:[`look around＝見回す・見て回る（I'm just looking around.）`,`look on＝傍観する／look on A as B＝AをBとみなす`,`自分から動くなら around、動かず外から見るなら on`,`「みなす」は look on A as B（look around は使わない）`],quiz:[{id:`q-lookaround-1`,question:`店員に「May I help you?」と聞かれて「見ているだけです」と答えるとき、適切なものはどれですか。`,options:[`I'm just looking around.`,`I'm just looking on.`,`I'm just looking after.`,`I'm just looking into.`],correctAnswer:0,explanation:`店内を見て回る意味なので looking around です。`},{id:`q-lookaround-2`,question:`「The crowd ( ) on while the street performer worked.」の空所に入る適切な語はどれですか。`,options:[`looked`,`went`,`ran`,`held`],correctAnswer:0,explanation:`傍観していたので looked on です。`},{id:`q-lookaround-3`,question:`「She looks ( ) him as a brother.」の空所に入る適切な語はどれですか。`,options:[`on`,`around`,`after`,`up`],correctAnswer:0,explanation:`「AをBとみなす」は look on A as B です。`},{id:`q-lookaround-4`,question:`「We looked around the old town.」の意味として最も近いものはどれですか。`,options:[`旧市街を見て回った`,`旧市街を傍観した`,`旧市街を守った`,`旧市街を引き継いだ`],correctAnswer:0,explanation:`look around は周囲を見て回る意味です。`},{id:`q-lookaround-5`,question:`look around と look on の違いとして正しい説明はどれですか。`,options:[`look around は自分から見て回る、look on は傍観する`,`look around は傍観する、look on は見て回る`,`どちらも「世話をする」の意味`,`どちらも「調べる」の意味`],correctAnswer:0,explanation:`動いて見るのが look around、関わらず眺めるのが look on です。`}]},{id:`set-in-set-to`,title:`set in と set to`,chapter:5,hubId:`set`,description:`set in は「（よくないことが）始まる・定着する」、set to は「取りかかる」。in は内側に入り込み、to は対象へ向かうイメージです。`,content:`## 勝手に始まるのか、自分で取りかかるのか
+
+どちらも set のあとに前置詞・副詞が付く熟語で、「始まる」に近い意味ですが、主語が違います。
+
+- **set in** … 天候・病気・気分など、好ましくないものが**入り込んで始まる**（主語はものごと）。
+- **set to** … 人が**取りかかる**（主語は人）。
+
+| 熟語 | 中心の意味 | 主語 |
+| --- | --- | --- |
+| set **in** | （悪いことが）始まる・定着する | 天候・病気・気分 |
+| set **to** | 取りかかる | 人 |
+
+### set in の使い分け
+
+in は「内側へ」なので、set in は「ある状態が入り込んで居座る」です。Winter has set in.（冬が本格的に始まった）、Infection set in after the operation.（手術のあと感染症が起こった）のように、**主語は自然に進むもの**で、多くは好ましくない状態に使います。意図して始めるわけではない点がポイントです。
+
+### set to の使い分け
+
+to は「対象へ向かう」なので、set to は「ある仕事へ向かう」から「取りかかる」となります。They set to work at once.（彼らはすぐに仕事に取りかかった）のように、主語は**人**で、勢いよく始める感じがあります。set to work の形が定番で、少し改まった書き言葉でも使います。
+
+### なぜ直訳で読み解けないか
+
+set は「置く」ですが、ここでは「ある状態に置かれる」「ある仕事へ向けて自分を置く」という使い方です。**悪いものが勝手に始まるなら set in、人が取りかかるなら set to** と判断できます。
+
+### よくある誤用
+
+⚠️ \`The rainy season set to last week.\`（誤）。梅雨のように自然に始まるものは **set in**。
+
+⚠️ \`They set in work immediately.\`（誤）。人が取りかかるのは **set to work**。
+
+🎯 判断の手順：**主語が天候・病気で悪い状態が始まる→set in**、**主語が人で取りかかる→set to**。`,keyPoints:[`set in＝（悪いことが）始まる・定着する（Winter has set in.）`,`set to＝（人が）取りかかる（set to work）`,`主語がものごとなら set in、人なら set to`,`set in は好ましくない状態に使うのが基本`],quiz:[{id:`q-setin-1`,question:`「Winter has ( ) in early this year.」の空所に入る適切な語はどれですか。`,options:[`set`,`put`,`run`,`cut`],correctAnswer:0,explanation:`冬が本格的に始まるので set in です。`},{id:`q-setin-2`,question:`「The workers ( ) to work as soon as the boss left.」の空所に入る適切な語はどれですか。`,options:[`set`,`took`,`hung`,`got`],correctAnswer:0,explanation:`人が取りかかるので set to work です。`},{id:`q-setin-3`,question:`「Infection set in after the surgery.」の set in に最も近い意味はどれですか。`,options:[`始まった`,`取りかかった`,`出発した`,`壊れた`],correctAnswer:0,explanation:`感染症が入り込んで始まったという意味です。`},{id:`q-setin-4`,question:`次の文のうち、人が主語で「すぐに取りかかった」を表すのはどれですか。`,options:[`They set to work at once.`,`They set in work at once.`,`They set off work at once.`,`They set up work at once.`],correctAnswer:0,explanation:`人が取りかかるのは set to work です。`},{id:`q-setin-5`,question:`set in と set to の違いとして正しい説明はどれですか。`,options:[`set in は悪い状態が始まる、set to は人が取りかかる`,`set in は人が取りかかる、set to は悪い状態が始まる`,`どちらも「消える」の意味`,`どちらも「戻す」の意味`],correctAnswer:0,explanation:`ものごとが入り込むのが set in、人が取りかかるのが set to です。`}]},{id:`hold-to-hold-in`,title:`hold to と hold in`,chapter:5,hubId:`hold`,description:`hold to は「（約束・信念を）守り通す」、hold in は「（感情を）抑える」。to はしがみつく先、in は内側にとどめるイメージです。`,content:`## 守り通すのか、内側に抑えるのか
+
+どちらも hold のあとに前置詞・副詞が付く熟語で、「つかんで離さない」から枝分かれしています。
+
+- **hold to** … 約束・信念・計画を**守り通す**。
+- **hold in** … 感情や息を**内側に抑える**。
+
+| 熟語 | 中心の意味 | 前置詞のイメージ |
+| --- | --- | --- |
+| hold **to** | 守り通す・固執する | 〜につかまり続ける |
+| hold **in** | 抑える・こらえる | 内側にとどめる |
+
+### hold to の使い分け
+
+to は「向かう先」なので、hold to は「ある対象にしがみつき続ける」です。She held to her promise even when it was hard.（彼女は苦しくても約束を守り通した）のように、約束・信念・原則に使います。We must hold to the schedule.（予定を守らなければならない）のように、計画に従う意味もあります。**変えずに貫く**のが中心です。
+
+### hold in の使い分け
+
+in は「内側に」なので、hold in は「外へ出さずに内側にとどめる」です。He couldn't hold in his anger.（彼は怒りを抑えきれなかった）のように感情に使うほか、hold in your stomach（おなかを引っ込める）のように体の動作にも使います。表に出すのをこらえるイメージです。
+
+### なぜ直訳で読み解けないか
+
+どちらも「つかむ」が出発点ですが、hold to は**約束につかまる**、hold in は**感情を内に閉じ込める**と、つかむ対象が違います。**約束・信念なら to、感情なら in** と整理します。
+
+### よくある誤用
+
+⚠️ \`He held in his promise.\`（誤）。約束を守るのは **held to his promise**。
+
+⚠️ \`She couldn't hold to her tears.\`（誤）。涙をこらえるのは **hold in her tears** または hold back。
+
+🎯 判断の手順：**約束・信念・計画を貫く→hold to**、**感情や息を抑える→hold in**。`,keyPoints:[`hold to＝（約束・信念・計画を）守り通す`,`hold in＝（感情・息・おなかを）抑える・引っ込める`,`約束・信念なら to、感情なら in`,`約束を守るのは held in ではなく held to`],quiz:[{id:`q-holdto-1`,question:`「He ( ) to his principles throughout his life.」の空所に入る適切な語はどれですか。`,options:[`held`,`put`,`ran`,`broke`],correctAnswer:0,explanation:`信念を貫いたので held to です。`},{id:`q-holdto-2`,question:`「She tried to ( ) in her anger.」の空所に入る適切な語はどれですか。`,options:[`hold`,`bring`,`take`,`turn`],correctAnswer:0,explanation:`怒りを抑えるので hold in です。`},{id:`q-holdto-3`,question:`「We must hold ( ) the schedule.」の空所に入る前置詞はどれですか。`,options:[`to`,`in`,`at`,`by`],correctAnswer:0,explanation:`予定を守り通すので hold to です。`},{id:`q-holdto-4`,question:`「Hold in your stomach for the photo.」の hold in に最も近い意味はどれですか。`,options:[`引っ込める`,`守り通す`,`引き継ぐ`,`取り外す`],correctAnswer:0,explanation:`おなかを内側へ引っ込める動作です。`},{id:`q-holdto-5`,question:`hold to と hold in の違いとして正しい説明はどれですか。`,options:[`hold to は守り通す、hold in は抑える`,`hold to は抑える、hold in は守り通す`,`どちらも「延期する」の意味`,`どちらも「渡す」の意味`],correctAnswer:0,explanation:`約束につかまるのが hold to、感情を内にとどめるのが hold in です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
 
 take は「（手を伸ばして）つかむ・取る」が核となる意味です。そこから「何かを自分の領域・内側に取り込む」という比喩が幅広く枝分かれし、続く前置詞・副詞が「何を」「どこから」「どんな向きで」取り込むかを決めます。
 
