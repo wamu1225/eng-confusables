@@ -11942,7 +11942,247 @@ in は「内側に」なので、hold in は「外へ出さずに内側にとど
 
 ⚠️ \`She couldn't hold to her tears.\`（誤）。涙をこらえるのは **hold in her tears** または hold back。
 
-🎯 判断の手順：**約束・信念・計画を貫く→hold to**、**感情や息を抑える→hold in**。`,keyPoints:[`hold to＝（約束・信念・計画を）守り通す`,`hold in＝（感情・息・おなかを）抑える・引っ込める`,`約束・信念なら to、感情なら in`,`約束を守るのは held in ではなく held to`],quiz:[{id:`q-holdto-1`,question:`「He ( ) to his principles throughout his life.」の空所に入る適切な語はどれですか。`,options:[`held`,`put`,`ran`,`broke`],correctAnswer:0,explanation:`信念を貫いたので held to です。`},{id:`q-holdto-2`,question:`「She tried to ( ) in her anger.」の空所に入る適切な語はどれですか。`,options:[`hold`,`bring`,`take`,`turn`],correctAnswer:0,explanation:`怒りを抑えるので hold in です。`},{id:`q-holdto-3`,question:`「We must hold ( ) the schedule.」の空所に入る前置詞はどれですか。`,options:[`to`,`in`,`at`,`by`],correctAnswer:0,explanation:`予定を守り通すので hold to です。`},{id:`q-holdto-4`,question:`「Hold in your stomach for the photo.」の hold in に最も近い意味はどれですか。`,options:[`引っ込める`,`守り通す`,`引き継ぐ`,`取り外す`],correctAnswer:0,explanation:`おなかを内側へ引っ込める動作です。`},{id:`q-holdto-5`,question:`hold to と hold in の違いとして正しい説明はどれですか。`,options:[`hold to は守り通す、hold in は抑える`,`hold to は抑える、hold in は守り通す`,`どちらも「延期する」の意味`,`どちらも「渡す」の意味`],correctAnswer:0,explanation:`約束につかまるのが hold to、感情を内にとどめるのが hold in です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
+🎯 判断の手順：**約束・信念・計画を貫く→hold to**、**感情や息を抑える→hold in**。`,keyPoints:[`hold to＝（約束・信念・計画を）守り通す`,`hold in＝（感情・息・おなかを）抑える・引っ込める`,`約束・信念なら to、感情なら in`,`約束を守るのは held in ではなく held to`],quiz:[{id:`q-holdto-1`,question:`「He ( ) to his principles throughout his life.」の空所に入る適切な語はどれですか。`,options:[`held`,`put`,`ran`,`broke`],correctAnswer:0,explanation:`信念を貫いたので held to です。`},{id:`q-holdto-2`,question:`「She tried to ( ) in her anger.」の空所に入る適切な語はどれですか。`,options:[`hold`,`bring`,`take`,`turn`],correctAnswer:0,explanation:`怒りを抑えるので hold in です。`},{id:`q-holdto-3`,question:`「We must hold ( ) the schedule.」の空所に入る前置詞はどれですか。`,options:[`to`,`in`,`at`,`by`],correctAnswer:0,explanation:`予定を守り通すので hold to です。`},{id:`q-holdto-4`,question:`「Hold in your stomach for the photo.」の hold in に最も近い意味はどれですか。`,options:[`引っ込める`,`守り通す`,`引き継ぐ`,`取り外す`],correctAnswer:0,explanation:`おなかを内側へ引っ込める動作です。`},{id:`q-holdto-5`,question:`hold to と hold in の違いとして正しい説明はどれですか。`,options:[`hold to は守り通す、hold in は抑える`,`hold to は抑える、hold in は守り通す`,`どちらも「延期する」の意味`,`どちらも「渡す」の意味`],correctAnswer:0,explanation:`約束につかまるのが hold to、感情を内にとどめるのが hold in です。`}]},{id:`take-away-take-along`,title:`take away と take along`,chapter:5,hubId:`take`,description:`take away は「持ち去る・取り除く・差し引く」、take along は「（人・物を）連れて行く・持って行く」。away は離れる向き、along は一緒に進むイメージです。`,content:`## take away か take along か
+
+どちらも take のあとに副詞が付き、「ものを移動させる」点は共通ですが、移動の向きと目的が違います。
+
+- **take away** … ものを**持ち去る・取り除く**、数を**引く**。
+- **take along** … 人やものを**一緒に連れて行く・持って行く**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| take **away** | 持ち去る・取り除く・引く | 離れる向き |
+| take **along** | 連れて行く・持って行く | 一緒に進む |
+
+### take away の使い分け
+
+away は「離れて」を表すので、take away は「その場から離して持ち去る」です。The waiter took away our plates.（店員が皿を下げた）のように使います。そこから「悩みなどを取り除く」（The medicine took away the pain.）、算数の「引く」（Take 3 away from 10.）にも広がります。イギリス英語では take-away が「持ち帰り料理」も表します。
+
+### take along の使い分け
+
+along は「一緒に沿って」の意味で、take along は「同行させる・携えて行く」です。I took my sister along to the party.（姉をパーティーに連れて行った）、Take an umbrella along.（傘を持って行きなさい）のように、**行き先へ一緒に持って行く**場面で使います。
+
+### なぜ直訳で読み解けないか
+
+どちらも直訳は「持っていく」で似ていますが、take away は**その場から減る**、take along は**行き先で増える**という方向の違いがあります。
+
+### よくある誤用
+
+⚠️ \`The medicine took along the pain.\`（誤）。痛みを取り除くのは **took away**。
+
+⚠️ \`I took away my camera on the trip.\`（誤）。旅行へ持って行くのは **took along**（または took）。
+
+🎯 判断の手順：**離して取り除く→take away**、**一緒に連れて行く→take along**。`,keyPoints:[`take away＝持ち去る・取り除く・引く`,`take along＝連れて行く・持って行く`,`その場から減るなら away、行き先へ携えるなら along`,`痛みや悩みを「取り除く」は take away`],quiz:[{id:`q-takeaway-1`,question:`「The waiter ( ) away our plates.」の空所に入る適切な語はどれですか。`,options:[`took`,`went`,`got`,`held`],correctAnswer:0,explanation:`皿を下げたので took away です。`},{id:`q-takeaway-2`,question:`「Don't forget to ( ) your camera along.」の空所に入る適切な語はどれですか。`,options:[`take`,`run`,`stand`,`set`],correctAnswer:0,explanation:`カメラを持って行くので take along です。`},{id:`q-takeaway-3`,question:`「Take 3 away from 10.」の take away に最も近い意味はどれですか。`,options:[`引く`,`連れて行く`,`参加する`,`似ている`],correctAnswer:0,explanation:`数を引く用法です。`},{id:`q-takeaway-4`,question:`「I took my brother along to the game.」の意味として最も近いものはどれですか。`,options:[`弟を試合に連れて行った`,`弟から試合を取り上げた`,`弟に試合を教えた`,`弟と試合を延期した`],correctAnswer:0,explanation:`take along は同行させる意味です。`},{id:`q-takeaway-5`,question:`take away と take along の違いとして正しい説明はどれですか。`,options:[`take away は取り除く、take along は連れて行く`,`take away は連れて行く、take along は取り除く`,`どちらも「離陸する」`,`どちらも「分解する」`],correctAnswer:0,explanation:`離すのが take away、一緒に携えるのが take along です。`}]},{id:`pass-by-pass-through`,title:`pass by と pass through`,chapter:5,hubId:`pass`,description:`pass by は「そばを通り過ぎる」、pass through は「通り抜ける・経験する」。by は脇を、through は内側を貫くイメージです。`,content:`## pass by か pass through か
+
+どちらも pass のあとに前置詞が付く熟語で、通る場所が違います。
+
+- **pass by** … **そばを通り過ぎる**ことです。立ち止まりません。
+- **pass through** … **中を通り抜ける**、または時期を**経験する**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| pass **by** | そばを通る・見過ごす | 脇を通る |
+| pass **through** | 通り抜ける・経験する | 内側を貫く |
+
+### pass by の使い分け
+
+by は「そばを」の意味で、pass by は「脇を通り過ぎる」です。I pass by the bakery every morning.（毎朝パン屋のそばを通る）のように使います。人の話では、「気づかれずに通り過ぎる」「（機会が）逃げていく」（Life seems to be passing me by.）という意味にもなります。目的語を取らずに Cars passed by. とも言えます。
+
+### pass through の使い分け
+
+through は「中を貫いて」なので、pass through は「ある場所の内側を通る」です。The train passes through three tunnels.（電車はトンネルを3つ通る）のように使います。比喩では、「（つらい時期を）経験する」（pass through a difficult time）にもなります。旅行では「立ち寄る・通過する」意味でも使います。
+
+### なぜ直訳で読み解けないか
+
+同じ「通る」でも、**止まらず脇を過ぎるのか、内側を抜けるのか**で選びます。目的地ではなく途中の場所を表す点は共通です。
+
+### よくある誤用
+
+⚠️ \`We passed through the shop on our way.\`（誤）。店のそばを過ぎただけなら **passed by**。
+
+⚠️ \`I'm passing by a difficult time.\`（誤）。困難な時期を経験するのは **passing through**。
+
+🎯 判断の手順：**そばを過ぎる→pass by**、**中を抜ける・経験する→pass through**。`,keyPoints:[`pass by＝そばを通り過ぎる`,`pass through＝通り抜ける・（時期を）経験する`,`脇なら by、内側なら through`,`pass me by＝機会が自分を素通りする`],quiz:[{id:`q-passby-1`,question:`「I pass ( ) the post office on my way to work.」（郵便局のそばを通る）の空所に入る語はどれですか。`,options:[`by`,`through`,`out`,`off`],correctAnswer:0,explanation:`そばを通るだけなので pass by です。`},{id:`q-passby-2`,question:`「The train passes ( ) a long tunnel.」の空所に入る語はどれですか。`,options:[`through`,`by`,`on`,`away`],correctAnswer:0,explanation:`トンネルの中を貫くので pass through です。`},{id:`q-passby-3`,question:`「She is passing through a hard time.」の pass through に最も近い意味はどれですか。`,options:[`経験している`,`そばを通っている`,`引き継いでいる`,`断っている`],correctAnswer:0,explanation:`時期を経験する用法です。`},{id:`q-passby-4`,question:`「Cars kept passing by.」の意味として最も近いものはどれですか。`,options:[`車が次々そばを通り過ぎた`,`車が次々故障した`,`車が次々止まった`,`車が次々衝突した`],correctAnswer:0,explanation:`pass by は脇を通り過ぎる意味です。`},{id:`q-passby-5`,question:`pass by と pass through の違いとして正しい説明はどれですか。`,options:[`pass by は脇を通る、pass through は内側を通り抜ける`,`pass by は内側を通る、pass through は脇を通る`,`どちらも「死ぬ」の意味`,`どちらも「渡す」の意味`],correctAnswer:0,explanation:`脇が by、内側が through です。`}]},{id:`stand-up-stand-back`,title:`stand up と stand back`,chapter:5,hubId:`stand`,description:`stand up は「立ち上がる」、stand back は「後ろへ下がる・一歩引く」。up は上向き、back は後ろ向きの動きです。`,content:`## stand up か stand back か
+
+どちらも stand のあとに副詞が付き、体の動きを表す熟語ですが、向きが違います。
+
+- **stand up** … **立ち上がる**。人を**すっぽかす**（stand 人 up）。
+- **stand back** … **後ろへ下がる**、一歩引いて**客観的に見る**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| stand **up** | 立ち上がる・すっぽかす | 上へ |
+| stand **back** | 下がる・距離を置く | 後ろへ |
+
+### stand up の使い分け
+
+up は「上へ」なので、stand up は座った状態から「立ち上がる」です。Please stand up when your name is called.（名前を呼ばれたら立ってください）のように使います。stand 人 up の形では「（約束の相手を）待ちぼうけにさせる」意味になり、He stood me up.（彼は約束をすっぽかした）のように使います。
+
+### stand back の使い分け
+
+back は「後ろへ」なので、stand back は「危険や人から離れて下がる」です。Stand back! The wall is falling!（下がって、壁が倒れる）のように、注意を促す場面で使います。比喩では、「一歩引いて全体を見る」（stand back and look at the whole picture）にもなります。
+
+### なぜ直訳で読み解けないか
+
+体の動きなので直訳に近く読めますが、stand up の「すっぽかす」、stand back の「客観的に見る」は比喩の意味なので別に覚えます。
+
+### よくある誤用
+
+⚠️ \`Stand up! The wall is falling!\`（誤）。危険から離れるなら **Stand back!**。
+
+⚠️ \`Please stand back when your name is called.\`（誤）。名前を呼ばれて立つなら **stand up**。
+
+🎯 判断の手順：**立ち上がる・すっぽかす→stand up**、**後ろへ下がる・距離を置く→stand back**。`,keyPoints:[`stand up＝立ち上がる／stand 人 up＝すっぽかす`,`stand back＝後ろへ下がる・一歩引いて見る`,`上へ動くなら up、後ろへ動くなら back`,`危険時の「下がって」は Stand back!`],quiz:[{id:`q-standup-1`,question:`「Please ( ) up when the teacher comes in.」の空所に入る語はどれですか。`,options:[`stand`,`run`,`cut`,`pull`],correctAnswer:0,explanation:`立ち上がるので stand up です。`},{id:`q-standup-2`,question:`「Everyone, ( ) back from the fire!」の空所に入る語はどれですか。`,options:[`stand`,`sit`,`take`,`go`],correctAnswer:0,explanation:`火から下がるので stand back です。`},{id:`q-standup-3`,question:`「He stood me up last night.」の意味として最も近いものはどれですか。`,options:[`彼は昨夜の約束をすっぽかした`,`彼は私を立たせた`,`彼は私を励ました`,`彼は私を見送った`],correctAnswer:0,explanation:`stand 人 up は約束のすっぽかしです。`},{id:`q-standup-4`,question:`「Stand back and look at the whole picture.」の stand back に最も近い意味はどれですか。`,options:[`一歩引いて見る`,`立ち上がる`,`出発する`,`やめる`],correctAnswer:0,explanation:`距離を置いて全体を見るという意味です。`},{id:`q-standup-5`,question:`stand up と stand back の違いとして正しい説明はどれですか。`,options:[`stand up は立ち上がる、stand back は後ろへ下がる`,`stand up は後ろへ下がる、stand back は立ち上がる`,`どちらも「支持する」`,`どちらも「我慢する」`],correctAnswer:0,explanation:`上へ動くのが stand up、後ろへ動くのが stand back です。`}]},{id:`fall-down-fall-over`,title:`fall down と fall over`,chapter:5,hubId:`fall`,description:`fall down は「（上から下へ）落ちる・崩れる・失敗する」、fall over は「ひっくり返る・転ぶ」。down は下への移動、over は倒れて向きが変わるイメージです。`,content:`## fall down か fall over か
+
+どちらも「倒れる・落ちる」に近い意味を持ちますが、動き方が違います。
+
+- **fall down** … **下へ落ちる**、建物などが**崩れる**、うまく**いかない**。
+- **fall over** … 立っていたものが**ひっくり返る・転ぶ**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| fall **down** | 落ちる・崩れる・失敗する | 上から下へ |
+| fall **over** | 転ぶ・倒れる | 向きが変わって倒れる |
+
+### fall down の使い分け
+
+down は「下へ」なので、fall down は「上から下へ落ちる」です。The old bridge fell down.（古い橋が崩れ落ちた）、Apples fall down from the tree.（リンゴが木から落ちる）のように使います。比喩では、「（計画・議論が）うまくいかない」にもなり、The plan fell down at the last step.（計画は最後で行き詰まった）のように使います。
+
+### fall over の使い分け
+
+over は「ひっくり返って」を表し、fall over は「立っていたものが倒れる」です。The child fell over and started to cry.（子供は転んで泣き出した）、The vase fell over.（花瓶が倒れた）のように使います。**立っている状態から横に倒れる**点がポイントで。
+
+### なぜ直訳で読み解けないか
+
+どちらも「倒れる」ですが、fall down は**高さの移動（落下・崩壊）**、fall over は**姿勢の変化（転倒）**に注目します。人が転ぶとき両方使えることもありますが、over の方が「倒れて向きが変わる」感じが強くなります。
+
+### よくある誤用
+
+⚠️ \`The tall bookshelf fell down on its side.\`（誤）。立っていたものが倒れるのは **fell over** が自然。
+
+⚠️ \`The ripe apples fell over from the tree.\`（誤）。木から落ちるのは **fell down**。
+
+🎯 判断の手順：**落ちる・崩れる・失敗する→fall down**、**立っていて倒れる・転ぶ→fall over**。`,keyPoints:[`fall down＝落ちる・崩れる・うまくいかない`,`fall over＝（立っていたものが）倒れる・転ぶ`,`高さの移動なら down、姿勢の変化なら over`,`橋や建物の崩壊は fall down`],quiz:[{id:`q-falldown-1`,question:`「The old wall ( ) down in the storm.」の空所に入る語はどれですか。`,options:[`fell`,`went`,`held`,`cut`],correctAnswer:0,explanation:`崩れ落ちたので fell down です。`},{id:`q-falldown-2`,question:`「The vase ( ) over when the cat jumped on the table.」の空所に入る語はどれですか。`,options:[`fell`,`came`,`got`,`took`],correctAnswer:0,explanation:`立っていた花瓶が倒れたので fell over です。`},{id:`q-falldown-3`,question:`「The child fell over and cried.」の意味として最も近いものはどれですか。`,options:[`子供は転んで泣いた`,`子供は落ちて笑った`,`子供は去って泣いた`,`子供は遅れて泣いた`],correctAnswer:0,explanation:`fall over は転ぶ意味です。`},{id:`q-falldown-4`,question:`「The plan fell down at the last step.」の fall down に最も近い意味はどれですか。`,options:[`うまくいかなくなった`,`落下した`,`引き継がれた`,`始まった`],correctAnswer:0,explanation:`比喩で計画が行き詰まる意味です。`},{id:`q-falldown-5`,question:`fall down と fall over の違いとして正しい説明はどれですか。`,options:[`fall down は落ちる・崩れる、fall over は倒れる・転ぶ`,`fall down は倒れる、fall over は落ちる`,`どちらも「恋に落ちる」`,`どちらも「遅れる」`],correctAnswer:0,explanation:`落下・崩壊が fall down、転倒が fall over です。`}]},{id:`pull-in-pull-apart`,title:`pull in と pull apart`,chapter:5,hubId:`pull`,description:`pull in は「（乗り物が）到着する・（人を）引き寄せる」、pull apart は「引き離す・バラバラにする」。in は内側へ、apart は離れる向きです。`,content:`## pull in か pull apart か
+
+どちらも pull のあとに副詞が付き、「引く」動作ですが、引く向きが逆です。
+
+- **pull in** … **内側へ引く**。乗り物が**到着する**、人を**引き寄せる**。
+- **pull apart** … **引き離す**、**バラバラにする**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| pull **in** | 到着する・引き寄せる・稼ぐ | 内側へ |
+| pull **apart** | 引き離す・バラバラにする | 離れる向き |
+
+### pull in の使い分け
+
+in は「内側へ」なので、pull in は「手前や中へ引き込む」です。The train pulled in at platform 3.（電車は3番線に入ってきた）のように、乗り物が駅や道路脇に入る場面で使います。人や客を「引き寄せる」（The show pulls in large crowds.）、お金を「稼ぐ」（pull in a good salary）にも広がります。
+
+### pull apart の使い分け
+
+apart は「離れて」なので、pull apart は「両側へ引いて離す」です。The teacher pulled the two boys apart.（先生は二人の少年を引き離した）のように、けんかなどを止める場面で使います。また、「バラバラに分解する」（pull the machine apart）、「徹底的に批判する」（pull the argument apart）にも使います。
+
+### なぜ直訳で読み解けないか
+
+in は**中へ集める**、apart は**外へ離す**と、向きが正反対です。同じ「引く」でも、集めるか、離すかで選びます。
+
+### よくある誤用
+
+⚠️ \`The train pulled apart at the station.\`（誤）。駅に到着するのは **pulled in**。
+
+⚠️ \`He pulled in the two fighting boys.\`（誤）。けんかを引き離すのは **pulled apart**。
+
+🎯 判断の手順：**到着する・引き寄せる→pull in**、**引き離す・バラバラにする→pull apart**。`,keyPoints:[`pull in＝（乗り物が）到着する・引き寄せる・稼ぐ`,`pull apart＝引き離す・バラバラにする・徹底的に批判する`,`集めるなら in、離すなら apart`,`けんかを止めるのは pull apart`],quiz:[{id:`q-pullin-1`,question:`「The bus ( ) in at the stop.」の空所に入る語はどれですか。`,options:[`pulled`,`pushed`,`held`,`went`],correctAnswer:0,explanation:`バスが停留所に入ってきたので pulled in です。`},{id:`q-pullin-2`,question:`「The teacher ( ) the two boys apart.」の空所に入る語はどれですか。`,options:[`pulled`,`took`,`put`,`gave`],correctAnswer:0,explanation:`引き離したので pulled apart です。`},{id:`q-pullin-3`,question:`「The festival pulls in thousands of visitors.」の pull in に最も近い意味はどれですか。`,options:[`引き寄せる`,`引き離す`,`分解する`,`追い払う`],correctAnswer:0,explanation:`客を集める用法です。`},{id:`q-pullin-4`,question:`「He pulled the machine apart.」の意味として最も近いものはどれですか。`,options:[`彼は機械を分解した`,`彼は機械を購入した`,`彼は機械を動かした`,`彼は機械を止めた`],correctAnswer:0,explanation:`pull apart はバラバラにする意味です。`},{id:`q-pullin-5`,question:`pull in と pull apart の違いとして正しい説明はどれですか。`,options:[`pull in は内側へ引く、pull apart は離す`,`pull in は離す、pull apart は内側へ引く`,`どちらも「辞める」`,`どちらも「持ち上げる」`],correctAnswer:0,explanation:`集めるのが pull in、離すのが pull apart です。`}]},{id:`get-ahead-get-behind`,title:`get ahead と get behind`,chapter:5,hubId:`get`,description:`get ahead は「先に進む・出世する」、get behind は「遅れる」、また「（人・案を）支持する」。ahead は前、behind は後ろの位置を表します。`,content:`## get ahead か get behind か
+
+どちらも get のあとに位置を表す副詞・前置詞が付く熟語で、前か後ろかが意味を決めます。
+
+- **get ahead** … **前に出る**。**先に進む・出世する**。
+- **get behind** … **後ろになる**、つまり遅れることです。また人・案の**後ろにつく**、つまり支持する意味もあります。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| get **ahead** | 先に進む・出世する | 前の位置 |
+| get **behind** | 遅れる・支持する | 後ろの位置 |
+
+### get ahead の使い分け
+
+ahead は「前方に」なので、get ahead は「他より前へ出る」です。She worked hard to get ahead in her career.（彼女は仕事で出世するために努力した）のように、**成功して前へ進む**意味でよく使います。get ahead of 〜 の形で、「〜より先に出る」とも言えます（get ahead of schedule＝予定より早く進む）。
+
+### get behind の使い分け
+
+behind は「後ろに」なので、get behind は「遅れをとる」です。get behind with the rent（家賃が滞る）、get behind in my work（仕事が遅れる）のように使います。別の用法に、「後ろから押す＝支持する」があり、Everyone got behind the new plan.（皆が新計画を支持した）のように使います。
+
+### なぜ直訳で読み解けないか
+
+位置の語なので素直に読めますが、get behind の「支持する」は意外な意味なので覚えておきます。**前に出るなら ahead、後ろにつくなら behind** と整理します。
+
+### よくある誤用
+
+⚠️ \`I got ahead with my work because I was sick.\`（誤）。病気で「遅れた」なら **got behind with my work**。
+
+⚠️ \`She got behind to her boss's plan.\`（誤）。支持するのは **got behind**（to は不要）。
+
+🎯 判断の手順：**先に進む・出世する→get ahead**、**遅れる・支持する→get behind**。`,keyPoints:[`get ahead＝先に進む・出世する`,`get behind＝遅れる／（人・案を）支持する`,`前なら ahead、後ろなら behind`,`get ahead of schedule＝予定より早く進む`],quiz:[{id:`q-getahead-1`,question:`「She wants to ( ) ahead in her career.」の空所に入る語はどれですか。`,options:[`get`,`take`,`put`,`run`],correctAnswer:0,explanation:`出世するので get ahead です。`},{id:`q-getahead-2`,question:`「I got ( ) with my work because I was sick.」の空所に入る語はどれですか。`,options:[`behind`,`ahead`,`along`,`over`],correctAnswer:0,explanation:`病気で仕事が遅れたので got behind です。`},{id:`q-getahead-3`,question:`「Everyone got behind the new plan.」の get behind に最も近い意味はどれですか。`,options:[`支持した`,`反対した`,`遅れた`,`諦めた`],correctAnswer:0,explanation:`人や案を支持する用法です。`},{id:`q-getahead-4`,question:`「We got ahead of schedule.」の意味として最も近いものはどれですか。`,options:[`予定より早く進んだ`,`予定に遅れた`,`予定を取り消した`,`予定を忘れた`],correctAnswer:0,explanation:`get ahead of schedule は予定より早く進む意味です。`},{id:`q-getahead-5`,question:`get ahead と get behind の違いとして正しい説明はどれですか。`,options:[`get ahead は先に進む、get behind は遅れる・支持する`,`get ahead は遅れる、get behind は先に進む`,`どちらも「理解する」`,`どちらも「離陸する」`],correctAnswer:0,explanation:`前が ahead、後ろが behind です。`}]},{id:`keep-at-keep-in`,title:`keep at と keep in`,chapter:5,hubId:`keep`,description:`keep at は「粘り強く続ける」、keep in は「中に閉じ込めておく」。at は一点に取り組み続ける、in は内側にとどめるイメージです。`,content:`## keep at か keep in か
+
+どちらも keep のあとに前置詞・副詞が付き、「保つ」から枝分かれした熟語ですが、保つものが違います。
+
+- **keep at** … 仕事や課題を**粘り強く続ける**。
+- **keep in** … 人やものを**中にとどめておく**ことです。居残りにする意味もあります。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| keep **at** | 粘り強く続ける | 一点に向かい続ける |
+| keep **in** | 閉じ込める・居残りにさせる | 内側にとどめる |
+
+### keep at の使い分け
+
+at は「一点を狙う」前置詞なので、keep at は「同じことに取り組み続ける」です。It's hard, but keep at it!（大変だけど、粘って続けて）のように、励ますときの決まり文句です。keep at the problem until you solve it のように、**目的語は仕事や問題**になります。
+
+### keep in の使い分け
+
+in は「内側に」なので、keep in は「中にとどめておく」です。The doctor kept her in the hospital for a week.（医者は彼女を1週間入院させた）、The teacher kept the students in after school.（先生は生徒を放課後に居残りさせた）のように使います。ほかに、学校では「居残りにする」意味でも使います。
+
+### なぜ直訳で読み解けないか
+
+同じ「保つ」でも、keep at は**自分の行動を続ける**、keep in は**人やものを内側にとどめる**と、主体と対象が違います。
+
+### よくある誤用
+
+⚠️ \`Keep in it! You are almost done.\`（誤）。励ますなら **Keep at it!**
+
+⚠️ \`The teacher kept at the students after school.\`（誤）。居残りにするのは **kept ... in**。
+
+🎯 判断の手順：**粘り強く続ける→keep at**、**中にとどめる・居残りにする→keep in**。`,keyPoints:[`keep at＝粘り強く続ける（Keep at it!）`,`keep in＝中にとどめる・居残りにさせる`,`続ける行動なら at、とどめる対象なら in`,`Keep at it! は励ましの決まり文句`],quiz:[{id:`q-keepat-1`,question:`「It's difficult, but ( ) at it!」の空所に入る語はどれですか。`,options:[`keep`,`pull`,`turn`,`call`],correctAnswer:0,explanation:`粘り強く続けるので keep at it です。`},{id:`q-keepat-2`,question:`「The teacher ( ) the students in after school.」の空所に入る語はどれですか。`,options:[`kept`,`held`,`took`,`put`],correctAnswer:0,explanation:`居残りにさせたので kept in です。`},{id:`q-keepat-3`,question:`「Keep at it!」の意味として最も近いものはどれですか。`,options:[`粘って続けて`,`それを持ち去って`,`ここに入って`,`離れて`],correctAnswer:0,explanation:`keep at は粘り強く続ける意味です。`},{id:`q-keepat-4`,question:`「The doctor kept her in the hospital.」の kept in に最も近い意味はどれですか。`,options:[`入院させておいた`,`退院させた`,`見舞った`,`紹介した`],correctAnswer:0,explanation:`中にとどめておく意味です。`},{id:`q-keepat-5`,question:`keep at と keep in の違いとして正しい説明はどれですか。`,options:[`keep at は粘り強く続ける、keep in は中にとどめる`,`keep at は中にとどめる、keep in は粘り強く続ける`,`どちらも「避ける」`,`どちらも「遅れる」`],correctAnswer:0,explanation:`続けるのが keep at、とどめるのが keep in です。`}]},{id:`go-in-go-up`,title:`go in と go up`,chapter:5,hubId:`go`,description:`go in は「中に入る」、go up は「上がる・（建物が）建つ」。in は内側へ、up は上へ向かう動きです。`,content:`## go in か go up か
+
+どちらも go のあとに副詞が付き、「移動」を表す熟語ですが、向きが違います。
+
+- **go in** … **中へ入る**。
+- **go up** … **上へ上がる**。値段が**上がる**、建物が**建つ**。
+
+| 熟語 | 中心の意味 | イメージ |
+| --- | --- | --- |
+| go **in** | 中に入る | 内側へ |
+| go **up** | 上がる・建つ | 上へ |
+
+### go in の使い分け
+
+in は「内側へ」なので、go in は「中に入る」です。It's raining. Let's go in.（雨だ、中に入ろう）のように使います。別の用法に「（情報が）頭に入る」（I read it twice, but it won't go in.）があり、否定の形でよく使われます。入る先を言うときは go into 〜 とします（go into the room）。
+
+### go up の使い分け
+
+up は「上へ」なので、go up は「上へ向かう」です。Prices have gone up recently.（最近、物価が上がった）のように、数値の上昇によく使います。ほかに、A new tower is going up near the station.（駅の近くに新しい塔が建とうとしている）のように「建設される」意味や、Fireworks went up.（花火が上がった）のような使い方もあります。
+
+### なぜ直訳で読み解けないか
+
+位置の語から素直に読めますが、**go in は中へ、go up は上へ**と整理します。物価や気温の上昇は go up で、go in では表せません。
+
+### よくある誤用
+
+⚠️ \`Prices have gone in lately.\`（誤）。上がるのは **gone up**。
+
+⚠️ \`It's cold. Let's go up the house.\`（誤）。「中に入る」は **go in**（入る先を言うなら go into the house）。
+
+🎯 判断の手順：**中へ入る→go in**、**上がる・建つ→go up**。`,keyPoints:[`go in＝中に入る／（情報が）頭に入る`,`go up＝上がる・（建物が）建つ`,`中へなら in、上へなら up`,`入る先を言うときは go into 〜`],quiz:[{id:`q-goin-1`,question:`「It's raining. Let's ( ) in.」の空所に入る語はどれですか。`,options:[`go`,`take`,`turn`,`stand`],correctAnswer:0,explanation:`中に入るので go in です。`},{id:`q-goin-2`,question:`「Prices have ( ) up recently.」の空所に入る語はどれですか。`,options:[`gone`,`come`,`run`,`held`],correctAnswer:0,explanation:`物価が上がったので gone up です。`},{id:`q-goin-3`,question:`「A new hotel is going up near the station.」の go up に最も近い意味はどれですか。`,options:[`建設される`,`取り壊される`,`売られる`,`閉まる`],correctAnswer:0,explanation:`建物が建つ用法です。`},{id:`q-goin-4`,question:`「I read it twice, but it won't go in.」の go in に最も近い意味はどれですか。`,options:[`頭に入る`,`中に入る`,`上がる`,`出発する`],correctAnswer:0,explanation:`情報が頭に入らないという意味です。`},{id:`q-goin-5`,question:`go in と go up の違いとして正しい説明はどれですか。`,options:[`go in は中へ入る、go up は上がる`,`go in は上がる、go up は中へ入る`,`どちらも「爆発する」`,`どちらも「食べる」`],correctAnswer:0,explanation:`内側が in、上向きが up です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
 
 take は「（手を伸ばして）つかむ・取る」が核となる意味です。そこから「何かを自分の領域・内側に取り込む」という比喩が幅広く枝分かれし、続く前置詞・副詞が「何を」「どこから」「どんな向きで」取り込むかを決めます。
 
