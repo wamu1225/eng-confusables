@@ -12182,7 +12182,605 @@ up は「上へ」なので、go up は「上へ向かう」です。Prices have
 
 ⚠️ \`It's cold. Let's go up the house.\`（誤）。「中に入る」は **go in**（入る先を言うなら go into the house）。
 
-🎯 判断の手順：**中へ入る→go in**、**上がる・建つ→go up**。`,keyPoints:[`go in＝中に入る／（情報が）頭に入る`,`go up＝上がる・（建物が）建つ`,`中へなら in、上へなら up`,`入る先を言うときは go into 〜`],quiz:[{id:`q-goin-1`,question:`「It's raining. Let's ( ) in.」の空所に入る語はどれですか。`,options:[`go`,`take`,`turn`,`stand`],correctAnswer:0,explanation:`中に入るので go in です。`},{id:`q-goin-2`,question:`「Prices have ( ) up recently.」の空所に入る語はどれですか。`,options:[`gone`,`come`,`run`,`held`],correctAnswer:0,explanation:`物価が上がったので gone up です。`},{id:`q-goin-3`,question:`「A new hotel is going up near the station.」の go up に最も近い意味はどれですか。`,options:[`建設される`,`取り壊される`,`売られる`,`閉まる`],correctAnswer:0,explanation:`建物が建つ用法です。`},{id:`q-goin-4`,question:`「I read it twice, but it won't go in.」の go in に最も近い意味はどれですか。`,options:[`頭に入る`,`中に入る`,`上がる`,`出発する`],correctAnswer:0,explanation:`情報が頭に入らないという意味です。`},{id:`q-goin-5`,question:`go in と go up の違いとして正しい説明はどれですか。`,options:[`go in は中へ入る、go up は上がる`,`go in は上がる、go up は中へ入る`,`どちらも「爆発する」`,`どちらも「食べる」`],correctAnswer:0,explanation:`内側が in、上向きが up です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
+🎯 判断の手順：**中へ入る→go in**、**上がる・建つ→go up**。`,keyPoints:[`go in＝中に入る／（情報が）頭に入る`,`go up＝上がる・（建物が）建つ`,`中へなら in、上へなら up`,`入る先を言うときは go into 〜`],quiz:[{id:`q-goin-1`,question:`「It's raining. Let's ( ) in.」の空所に入る語はどれですか。`,options:[`go`,`take`,`turn`,`stand`],correctAnswer:0,explanation:`中に入るので go in です。`},{id:`q-goin-2`,question:`「Prices have ( ) up recently.」の空所に入る語はどれですか。`,options:[`gone`,`come`,`run`,`held`],correctAnswer:0,explanation:`物価が上がったので gone up です。`},{id:`q-goin-3`,question:`「A new hotel is going up near the station.」の go up に最も近い意味はどれですか。`,options:[`建設される`,`取り壊される`,`売られる`,`閉まる`],correctAnswer:0,explanation:`建物が建つ用法です。`},{id:`q-goin-4`,question:`「I read it twice, but it won't go in.」の go in に最も近い意味はどれですか。`,options:[`頭に入る`,`中に入る`,`上がる`,`出発する`],correctAnswer:0,explanation:`情報が頭に入らないという意味です。`},{id:`q-goin-5`,question:`go in と go up の違いとして正しい説明はどれですか。`,options:[`go in は中へ入る、go up は上がる`,`go in は上がる、go up は中へ入る`,`どちらも「爆発する」`,`どちらも「食べる」`],correctAnswer:0,explanation:`内側が in、上向きが up です。`}]},{id:`take-aback-take-for`,title:`take aback と take for`,chapter:5,hubId:`take`,description:`take aback は「（人を）ひどく驚かせる」で、ふつう be taken aback の受け身で使います。take A for B は「A を B だと思う（多くは思い違い）」。驚きの話か、見なし方の話かが違います。`,content:`## 驚いてのけぞるのか、別のものだと思い込むのか
+
+どちらも take を使う熟語ですが、意味の向きがまったく違います。take aback は相手の気持ちを揺さぶる話、take for は相手をどう見なすかの話です。
+
+| 熟語 | 中心の意味 | よく使う形 |
+| --- | --- | --- |
+| take **aback** | ひどく驚かせる、面食らわせる | be taken aback by/at 〜 |
+| take A **for** B | A を B だと思う（思い違いが多い） | I took him for 〜 |
+
+### take aback は受け身で覚える
+
+aback は「後ろへ」という古い副詞で、思わず後ずさりするほどの驚きを表します。能動態の The news took us aback. も使えますが、実際に目にするのは受け身がほとんどです。
+
+- I was taken aback by his rude reply.（彼の失礼な返事に面食らった）
+- She seemed a little taken aback when I asked her age.（年齢を尋ねると、彼女は少し戸惑ったようだった）
+
+うれしい驚きよりも、「予想外で一瞬どう反応していいかわからない」場面に向きます。
+
+### take A for B は「〜として受け取る」
+
+for は「〜として」の意味で、take A for B は「A を B として受け取る」です。見た目や状況から**誤って**そう思った場面によく使います。
+
+- Sorry, I took you for someone else.（すみません、別の人と間違えました）
+- From her accent, I took her for a local.（なまりから、地元の人だと思った）
+- What do you take me for?（私を何だと思っているんですか）
+
+最後の文は「そんなことをする人間だと見くびらないで」という抗議の決まり文句です。
+
+### 見分けるポイント
+
+take aback のあとに「何だと思ったか」は続きません。逆に take for には必ず A と B の2つがそろいます。文の中に「〜だと思った」の B があれば take for、驚きの原因（by 〜、at 〜）があれば take aback です。
+
+### よくある誤用
+
+⚠️ \`I was taken for by the news.\`（誤）。知らせに驚いたのは **I was taken aback by the news.** です。
+
+⚠️ \`I took aback him as a teacher.\`（誤）。「先生だと思った」は **I took him for a teacher.** です。
+
+🎯 判断の手順：**驚き、戸惑い→be taken aback**、**A を B だと思い込む→take A for B**。`,keyPoints:[`take aback＝ひどく驚かせる。ふつうは be taken aback by/at の受け身`,`take A for B＝A を B だと思う（多くは思い違い）`,`What do you take me for? は「私を何だと思っているのか」という抗議`,`驚きの原因があれば aback、見なす先 B があれば for`],quiz:[{id:`q-takeaback-1`,question:`「I was completely taken ( ) by her sudden resignation.」の空所に入る適切な語はどれですか。`,options:[`for`,`aback`,`over`,`in`],correctAnswer:1,explanation:`突然の辞職に驚いたので be taken aback です。`},{id:`q-takeaback-2`,question:`「Sorry, I ( ) you for my cousin.」（すみません、いとこと間違えました）の空所に入る適切な語はどれですか。`,options:[`took`,`put`,`got`,`made`],correctAnswer:0,explanation:`「A を B だと思う」は take A for B です。`},{id:`q-takeaback-3`,question:`「What do you take me for?」の意味として最も近いものはどれですか。`,options:[`私をどこへ連れて行くのですか`,`私を何だと思っているのですか`,`私に何を持ってきたのですか`,`私をいつ迎えに来るのですか`],correctAnswer:1,explanation:`take A for B（A を B だと思う）の B を尋ねる形で、見くびられたことへの抗議になります。`},{id:`q-takeaback-4`,question:`次のうち自然な英文はどれですか。`,options:[`I took aback him for a doctor.`,`He was taken aback at the price.`,`She was taken for by the question.`,`They took us aback for tourists.`],correctAnswer:1,explanation:`値段に驚いたので be taken aback at が自然です。人を別のものと思うときは take A for B の形にします。`},{id:`q-takeaback-5`,question:`take aback と take for の違いとして正しい説明はどれですか。`,options:[`take aback は驚かせる、take for は〜だと思う`,`take aback は〜だと思う、take for は驚かせる`,`どちらも「引き継ぐ」の意味`,`どちらも「持ち帰る」の意味`],correctAnswer:0,explanation:`驚きが take aback、見なし方が take A for B です。`}]},{id:`bring-off-bring-around`,title:`bring off と bring around`,chapter:5,hubId:`bring`,description:`bring off は「（難しいことを）やり遂げる」、bring around は「（人を）説得して考えを変えさせる」「意識を取り戻させる」。成功させる相手が物事か人かで分かれます。`,content:`## 物事を成功させるのか、人をこちらへ引き戻すのか
+
+bring は「持ってくる、もたらす」が核の動詞です。off と around が付くと、どちらも「苦労して望む結果をもたらす」方向の意味になりますが、何に働きかけるかが違います。
+
+| 熟語 | 中心の意味 | 目的語 |
+| --- | --- | --- |
+| bring **off** | 難しいことをやり遂げる | 計画、試み、離れ業などの物事 |
+| bring **around** | 説得して考えを変えさせる／意識を取り戻させる | 人 |
+
+イギリス英語では bring around を bring round とも言います。
+
+### bring off は「難題を成功させる」
+
+off には「やり終えて手を離す」感覚があり、bring off は「難しいことを最後までやって成功させる」です。目的語はたいてい it などの代名詞で、bring it off の語順になります。
+
+- Nobody thought the small team could bring it off.（その小さなチームにやり遂げられるとは誰も思わなかった）
+- The goalkeeper brought off a brilliant save.（ゴールキーパーが見事なセーブを決めた）
+
+同じ意味の pull off と並べて覚えると、「無理そうなことをうまくやる」場面が思い浮かびやすくなります。
+
+### bring around は「人の向きを回してこちらへ」
+
+around は「ぐるりと回って」です。bring around は、人の向きを回してこちら側へ連れてくるイメージで、そこから2つの意味に分かれます。
+
+- It took weeks, but we finally brought him around to our plan.（何週間もかかったが、ついに彼を私たちの案に賛成させた）
+- The nurse brought her around with a splash of cold water.（看護師が冷たい水をかけて彼女の意識を戻させた）
+
+考えを変えさせる意味では、bring 人 around to 〜（人を〜に賛成させる）の形がよく使われます。本人が自分で考えを変えたり意識が戻ったりする場合は、bring ではなく come around を使います。
+
+### 見分けるポイント
+
+目的語が「計画、試み」なら bring off、「人」なら bring around です。成功の中身が出来事なのか、人の気持ちや意識なのかで選びます。
+
+### よくある誤用
+
+⚠️ \`We finally brought him off to our plan.\`（誤）。人を説得して賛成させるのは **brought him around to our plan** です。
+
+⚠️ \`She came him around to her idea.\`（誤）。相手を説得したのなら **She brought him around to her idea.** です。come around は本人が考えを変えるときに使います。
+
+🎯 判断の手順：**難しいことを成功させる→bring off**、**人を説得する、意識を戻させる→bring around**、**自分が考えを変える→come around**。`,keyPoints:[`bring off＝難しいことをやり遂げる（bring it off）`,`bring around＝人を説得して考えを変えさせる／意識を取り戻させる（英 bring round）`,`物事を成功させるなら off、人に働きかけるなら around`,`本人が考えを変える、意識が戻るのは come around`],quiz:[{id:`q-bringoff-1`,question:`「It was a risky plan, but they managed to bring it ( ).」の空所に入る適切な語はどれですか。`,options:[`around`,`off`,`up`,`down`],correctAnswer:1,explanation:`難しい計画をやり遂げたので bring it off です。`},{id:`q-bringoff-2`,question:`「She eventually brought her parents ( ) to the idea of studying abroad.」の空所に入る適切な語はどれですか。`,options:[`off`,`around`,`out`,`back`],correctAnswer:1,explanation:`両親を説得して留学に賛成させたので bring 人 around to 〜 です。`},{id:`q-bringoff-3`,question:`「The paramedics quickly brought the fainted man around.」の brought around に最も近い意味はどれですか。`,options:[`説得した`,`意識を戻させた`,`連れ帰った`,`育てた`],correctAnswer:1,explanation:`気を失った人が相手なので「意識を取り戻させる」の意味です。`},{id:`q-bringoff-4`,question:`「（自分で）考えを変えて賛成する」を表すのはどれですか。`,options:[`bring off`,`bring around`,`come around`,`bring up`],correctAnswer:2,explanation:`本人が考えを変えるのは come around です。bring around は他人を説得する側の言い方です。`},{id:`q-bringoff-5`,question:`bring off と bring around の違いとして正しい説明はどれですか。`,options:[`bring off は物事を成功させる、bring around は人を説得する`,`bring off は人を説得する、bring around は物事を成功させる`,`どちらも「延期する」の意味`,`どちらも「育てる」の意味`],correctAnswer:0,explanation:`難題の成功が bring off、人の考えや意識をこちらへ戻すのが bring around です。`}]},{id:`call-at-call-by`,title:`call at と call by`,chapter:5,hubId:`call`,description:`call at は「（列車や船が）〜に停車する、寄港する」「（人が場所を）短く訪ねる」で、場所を目的語にとります。call by は「通りがかりにちょっと立ち寄る」で、目的語なしで使うのが基本です。`,content:`## 場所を名指しして寄るのか、途中でふらりと寄るのか
+
+どちらも「どこかに短く立ち寄る」意味で、和訳だけでは区別がつきません。違いは文の形と寄り方です。
+
+| 熟語 | 中心の意味 | 文の形 |
+| --- | --- | --- |
+| call **at** ＋場所 | （列車や船が）停車する、寄港する／（人が）その場所を訪ねる | 場所の目的語が必要 |
+| call **by** | 通りがかりにちょっと立ち寄る | 目的語なしが基本 |
+
+### call at は「その地点で止まる」
+
+at は「一点」を示す前置詞なので、call at の直後には寄る場所がきます。駅のアナウンスや時刻表でよく見る言い方です。
+
+- This train calls at Kyoto and Shin-Osaka.（この列車は京都と新大阪に停車します）
+- The cruise ship called at three ports.（そのクルーズ船は3つの港に寄港した）
+- I called at the post office on my way home.（帰り道に郵便局に寄った）
+
+### call by は「ついでに寄る」
+
+by は「そばを通って」です。call by は、目的地へ向かう途中にそばを通ったついでに顔を出す感覚です。
+
+- I'll call by after work to pick up the book.（仕事のあとに本を取りに寄ります）
+- She called by on her way to the station.（彼女は駅へ行く途中に立ち寄った）
+
+drop by や stop by とほぼ同じ意味で、気軽な訪問に使います。
+
+### call on との違い
+
+同じ call のハブにある call on も「訪ねる」の意味を持ちますが、後ろに来るのは**人**です。I called on my aunt.（おばを訪ねた）は人を訪問すること、I called at my aunt's house.（おばの家に寄った）は場所に寄ることです。人なら on、場所なら at、どちらも言わないなら by と、後ろの語で3つを振り分けられます。
+
+### 見分けるポイント
+
+文に寄る**場所の名前**が続くなら call at、「ついでに寄る」ことだけを言うなら call by です。乗り物の停車は call at で表します。
+
+### よくある誤用
+
+⚠️ \`This train calls by Nagoya.\`（誤）。列車の停車駅は **calls at Nagoya** です。
+
+⚠️ \`I'll call at after lunch.\`（誤）。at のあとには場所が必要です。場所を言わずに「寄る」なら **I'll call by after lunch.** です。
+
+🎯 判断の手順：**場所を名指しする、乗り物の停車→call at**、**通りがかりに気軽に寄る→call by**。`,keyPoints:[`call at＋場所＝（列車や船が）停車する、寄港する／その場所を訪ねる`,`call by＝通りがかりにちょっと立ち寄る（drop by に近い）`,`場所の名前が続けば at、寄ることだけを言うなら by`,`列車の停車駅は calls at 〜`],quiz:[{id:`q-callat-1`,question:`「This express only ( ) at major stations.」の空所に入る適切な語はどれですか。`,options:[`calls`,`drops`,`comes`,`goes`],correctAnswer:0,explanation:`列車が駅に停車するのは call at です。`},{id:`q-callat-2`,question:`「I'll call ( ) on my way home to say hello.」の空所に入る適切な語はどれですか。`,options:[`at`,`by`,`for`,`off`],correctAnswer:1,explanation:`帰り道についでに寄るので call by です。at なら後ろに場所が必要です。`},{id:`q-callat-3`,question:`「The ship called at Naha.」の意味として正しいものはどれですか。`,options:[`那覇に電話した`,`那覇に寄港した`,`那覇を呼び出した`,`那覇行きを中止した`],correctAnswer:1,explanation:`船が港に寄るのは call at です。`},{id:`q-callat-4`,question:`次のうち自然な英文はどれですか。`,options:[`This train calls by Sendai.`,`Could you call at tomorrow?`,`She called by to return my umbrella.`,`The bus calls by at the station.`],correctAnswer:2,explanation:`傘を返しについでに寄ったので called by が自然です。停車駅は calls at 〜 で表します。`},{id:`q-callat-5`,question:`call at と call by の違いとして正しい説明はどれですか。`,options:[`call at は場所を名指しして寄る、call by はついでに寄る`,`call at はついでに寄る、call by は場所を名指しして寄る`,`どちらも「電話をかけ直す」の意味`,`どちらも「中止する」の意味`],correctAnswer:0,explanation:`at は場所の一点、by は通りがかりを表します。`}]},{id:`put-down-to-put-up-to`,title:`put down to と put up to`,chapter:5,hubId:`put`,description:`put A down to B は「A の原因を B だと考える」、put 人 up to 〜 は「人をそそのかして（悪いことを）させる」。原因の話か、けしかける話かが違います。`,content:`## 原因の欄に書き込むのか、人をけしかけるのか
+
+どちらも put に2語が付く3語の熟語で、目的語が put のすぐあとに入ります。形はそっくりですが、意味は別物です。
+
+| 熟語 | 中心の意味 | 形 |
+| --- | --- | --- |
+| put A **down to** B | A の原因を B だと考える | A に出来事、B に原因 |
+| put 人 **up to** 〜 | 人をそそのかして〜させる | 〜はたいてい悪いこと、いたずら |
+
+### put down to は「理由の欄に書き込む」
+
+put down には「書き留める」の意味があり、put A down to B は「A の理由の欄に B と書く」イメージです。
+
+- I put my headache down to lack of sleep.（頭痛は寝不足のせいだと思った）
+- He puts his success down to sheer hard work.（彼は自分の成功をひたすら努力したおかげだと考えている）
+- What do you put the drop in sales down to?（売り上げが落ちたのは何が原因だと思いますか）
+
+よい結果にも悪い結果にも使えます。attribute A to B（A を B のせいにする）をくだけた形にした言い方と考えると覚えやすいです。
+
+### put up to は「人を押し上げてやらせる」
+
+put 人 up to 〜 は「人を〜するところまで押し上げる」イメージで、多くはいたずらや悪事をけしかける場面です。受け身でもよく使います。
+
+- Who put you up to this?（誰にそそのかされたの）
+- I think his older brother put him up to the prank.（兄がそのいたずらをやらせたのだと思う）
+
+本人の考えではなく、裏に誰かがいることを示すのが要点です。
+
+### 見分けるポイント
+
+文に「理由、原因」があれば put down to、「誰がやらせたか」があれば put up to です。put up to の 〜 には this や it、悪ふざけなどがきます。
+
+### よくある誤用
+
+⚠️ \`I put my mistake up to tiredness.\`（誤）。疲れのせいにするのは **put my mistake down to tiredness** です。
+
+⚠️ \`His friends put him down to the prank.\`（誤）。いたずらをけしかけたのなら **put him up to the prank** です。
+
+🎯 判断の手順：**A の原因を B と考える→put A down to B**、**人をけしかけて悪いことをさせる→put 人 up to 〜**。`,keyPoints:[`put A down to B＝A の原因を B だと考える`,`put 人 up to 〜＝人をそそのかして（悪いことを）させる`,`原因の話なら down to、誰がやらせたかの話なら up to`,`Who put you up to this? は「誰にそそのかされたの」`],quiz:[{id:`q-putdownto-1`,question:`「She put her good grades ( ) to regular practice.」の空所に入る適切な語はどれですか。`,options:[`up`,`down`,`off`,`on`],correctAnswer:1,explanation:`良い成績の原因を日々の練習だと考えたので put A down to B です。`},{id:`q-putdownto-2`,question:`「Who put you ( ) to this joke?」の空所に入る適切な語はどれですか。`,options:[`down`,`up`,`in`,`out`],correctAnswer:1,explanation:`「誰にそそのかされたのか」なので put 人 up to 〜 です。`},{id:`q-putdownto-3`,question:`「I put his bad mood down to the heat.」の意味として正しいものはどれですか。`,options:[`彼の不機嫌を暑さのせいだと思った`,`暑さで彼の不機嫌を抑えた`,`暑さを理由に彼をけしかけた`,`暑さについて書き留めた`],correctAnswer:0,explanation:`put A down to B は「A の原因を B だと考える」です。`},{id:`q-putdownto-4`,question:`「彼は友人たちにそそのかされた」を表す英文はどれですか。`,options:[`He was put down to it by his friends.`,`He was put up to it by his friends.`,`He put it down by his friends.`,`He put up with it by his friends.`],correctAnswer:1,explanation:`そそのかすのは put up to で、受け身にすると be put up to it by 〜 です。`},{id:`q-putdownto-5`,question:`put down to と put up to の違いとして正しい説明はどれですか。`,options:[`put down to は原因を考える、put up to はそそのかす`,`put down to はそそのかす、put up to は原因を考える`,`どちらも「我慢する」の意味`,`どちらも「延期する」の意味`],correctAnswer:0,explanation:`理由の欄に書き込むのが down to、人を押し上げてやらせるのが up to です。`}]},{id:`hold-down-hold-forth`,title:`hold down と hold forth`,chapter:5,hubId:`hold`,description:`hold down は「押さえつける」「（費用を）低く抑える」「（仕事を）続ける」、hold forth は「長々と持論を述べる」。下に押さえるのか、言葉を前へ出し続けるのかが違います。`,content:`## 押さえ込むのか、しゃべり続けるのか
+
+hold は「つかんだ状態を保つ」が核の動詞です。down が付くと「下に保つ」、forth が付くと「前へ言葉を出し続ける」になります。
+
+| 熟語 | 中心の意味 | 目的語 |
+| --- | --- | --- |
+| hold **down** | 押さえつける／低く抑える／（仕事を）続ける | キー、人、物価や費用、a job |
+| hold **forth** | 長々と持論を述べる | なし（話題は on/about 〜） |
+
+### hold down の3つの使い方
+
+down は「下に」なので、hold down の基本は「下に押さえて動かないようにする」です。
+
+- Hold down the Shift key and press A.（シフトキーを押したまま A を押してください）
+- The company is trying to hold down costs.（その会社は費用を抑えようとしている）
+- He couldn't hold down a job for more than a few months.（彼は数か月以上仕事が続かなかった）
+
+3つ目の「仕事を続ける」は、職を手放さずに押さえておくイメージです。can't や manage to と一緒に使うことが多く、仕事を続けること自体が楽ではない場面を表します。
+
+目的語が it や them などの代名詞のときは、hold it down のように hold と down のあいだに挟みます。hold down it とは言いません。
+
+### hold forth は「前へ言葉を出し続ける」
+
+forth は「前へ、外へ」の意味で、hold forth は目的語をとらずに「人前で長々としゃべる」です。話題は on や about で示します。
+
+- At dinner, my uncle held forth on politics for an hour.（夕食の席で叔父は1時間も政治について語り続けた）
+
+聞き手がうんざりしている様子を含むことが多く、ほめ言葉にはなりません。
+
+### 見分けるポイント
+
+目的語（キー、費用、仕事）があれば hold down、目的語がなく「話す」場面なら hold forth です。
+
+### よくある誤用
+
+⚠️ \`She held forth her job for ten years.\`（誤）。仕事を続けたのは **held down her job** です。
+
+⚠️ \`He held down about his trip all evening.\`（誤）。旅行の話を長々としたのなら **held forth about his trip** です。
+
+🎯 判断の手順：**押さえる、低く抑える、仕事を保つ→hold down**、**長々と持論を語る→hold forth**。`,keyPoints:[`hold down＝押さえつける／費用などを低く抑える／仕事を続ける（hold down a job）`,`hold forth＝長々と持論を述べる（on/about 〜）。うんざりした響きを含む`,`目的語があれば down、目的語がなく話す場面なら forth`,`仕事を続けるのは held down her job`],quiz:[{id:`q-holddown-1`,question:`「Press and ( ) down the power button for five seconds.」の空所に入る適切な語はどれですか。`,options:[`hold`,`take`,`put`,`go`],correctAnswer:0,explanation:`ボタンを押したままにするのは hold down です。`},{id:`q-holddown-2`,question:`「He held ( ) about his favorite films all night.」の空所に入る適切な語はどれですか。`,options:[`down`,`forth`,`back`,`up`],correctAnswer:1,explanation:`好きな映画について長々と語ったので hold forth です。`},{id:`q-holddown-3`,question:`「It's hard to hold down a job while studying full-time.」の hold down a job に最も近い意味はどれですか。`,options:[`仕事を続ける`,`仕事を断る`,`仕事を探す`,`仕事を減らす`],correctAnswer:0,explanation:`hold down a job は職を手放さずに続けることです。`},{id:`q-holddown-4`,question:`次のうち自然な英文はどれですか。`,options:[`She held forth the price low.`,`The professor held forth on modern art.`,`He held down on the topic for hours.`,`They held forth the door.`],correctAnswer:1,explanation:`話題を on で示して長々と語るのが hold forth です。`},{id:`q-holddown-5`,question:`hold down と hold forth の違いとして正しい説明はどれですか。`,options:[`どちらも「延期する」の意味`,`hold down は長々と語る、hold forth は押さえる`,`hold down は押さえる、hold forth は長々と語る`,`どちらも「辞職する」の意味`],correctAnswer:2,explanation:`下に押さえるのが down、言葉を前へ出し続けるのが forth です。`}]},{id:`stand-aside-stand-down`,title:`stand aside と stand down`,chapter:5,hubId:`stand`,description:`どちらも「職を退く」の意味がありますが、stand aside は「人に道を譲って身を引く」、stand down は「役職から降りる、辞任する」。stand aside には「脇へよける」、stand down には「警戒態勢を解く」の意味もあります。`,content:`## 譲るために脇へよけるのか、役職から降りるのか
+
+社長や候補者が「退く」場面では、stand aside も stand down も使えます。和訳が同じになるぶん、どこに重心があるかを押さえておくと選びやすくなります。
+
+| 熟語 | 体の動き | 職を退く場面の重心 | ほかの意味 |
+| --- | --- | --- | --- |
+| stand **aside** | 横へよけて道をあける | 後任に道を譲る | 関わらずに傍観する |
+| stand **down** | 壇や席から降りる | 役職や立候補から降りる | （証人が）証言台を下がる／（部隊が）警戒態勢を解く |
+
+### stand aside は「道をあける」
+
+aside は「わきへ」です。体の動きでは、通る人のために横へよけることを表します。
+
+- Please stand aside and let the stretcher through.（担架を通すので脇へよけてください）
+- The founder stood aside to make way for a younger leader.（創業者は若い指導者に道を譲るため身を引いた）
+
+職を退く意味でも、「誰かに場所を明け渡す」ことに重心があります。そこから、手を出さずに見ている意味にもなり、Don't just stand aside.（傍観していないで）のように批判的に使うこともあります。
+
+### stand down は「その場所から降りる」
+
+down は「下へ」です。演壇や証言台から降りるイメージで、地位や役目から正式に降りることを表します。
+
+- The minister stood down after the scandal.（大臣は不祥事のあと辞任した）
+- She decided to stand down as a candidate.（彼女は立候補を取りやめることにした）
+- The troops were ordered to stand down.（部隊に警戒態勢を解くよう命令が出た）
+
+ニュースでは resign とほぼ同じ意味で使われます。as や from で、降りる役職を示します。
+
+### 見分けるポイント
+
+**後任や他人のために場所をあける**ことを言いたいなら stand aside、**役職から降りる**という事実を言いたいなら stand down です。体の動きの「よける」は aside だけ、「警戒を解く」は down だけです。
+
+### よくある誤用
+
+⚠️ \`Please stand down so the doctor can get through.\`（誤）。医師を通すために脇へよけるのは **stand aside** です。
+
+⚠️ \`The soldiers were ordered to stand aside after the threat passed.\` は「脇へよけろ」と読まれます。警戒態勢を解くのは **stand down** です。
+
+🎯 判断の手順：**脇へよける、後任に譲る、傍観する→stand aside**、**役職や立候補から降りる、警戒を解く→stand down**。`,keyPoints:[`stand aside＝脇へよける／後任に道を譲って身を引く／傍観する`,`stand down＝役職や立候補から降りる（as/from 〜）／警戒態勢を解く`,`職を退く場面はどちらも可。譲ることを言うなら aside、降りることを言うなら down`,`人を通すためによけるのは aside だけ`],quiz:[{id:`q-standaside-1`,question:`「Could you stand ( ) and let the wheelchair pass?」の空所に入る適切な語はどれですか。`,options:[`down`,`aside`,`for`,`in`],correctAnswer:1,explanation:`車いすを通すために横へよけるので stand aside です。`},{id:`q-standaside-2`,question:`「The CEO will stand ( ) at the end of the year.」（CEO は年末で退任する）の空所に入る語として最も一般的なものはどれですか。`,options:[`down`,`out`,`up`,`for`],correctAnswer:0,explanation:`役職から降りるのは stand down です。後任に譲る含みを強めたいなら stand aside も使えます。`},{id:`q-standaside-3`,question:`「The troops were told to stand down.」の stand down に最も近い意味はどれですか。`,options:[`警戒態勢を解く`,`突撃する`,`脇へよける`,`整列する`],correctAnswer:0,explanation:`部隊について使う stand down は、警戒態勢を解くことです。`},{id:`q-standaside-4`,question:`「Don't just stand ( ) while others do all the work.」（他の人に任せて傍観していないで）の空所に入る適切な語はどれですか。`,options:[`down`,`up`,`aside`,`in`],correctAnswer:2,explanation:`関わらずに見ているだけなのは stand aside です。`},{id:`q-standaside-5`,question:`stand aside と stand down の違いとして正しい説明はどれですか。`,options:[`どちらも「目立つ」の意味`,`stand aside は役職から降りる、stand down は脇へよける`,`stand aside は道を譲る、stand down は役職から降りる`,`どちらも「代わりを務める」の意味`],correctAnswer:2,explanation:`aside は横へよけて譲る、down はその場所から降りる、です。`}]},{id:`look-in-on-look-out-onto`,title:`look in on と look out onto`,chapter:5,hubId:`look`,description:`look in on は「（人の）様子を見にちょっと立ち寄る」、look out onto は「（窓や部屋が）〜に面している、〜が見える」。主語が人か、窓や部屋かが違います。`,content:`## 人が様子を見に寄るのか、窓が外に面しているのか
+
+in と out は反対語なので対に見えますが、この2つは意味の上でほとんど重なりません。最初に確かめるべきは主語です。
+
+| 熟語 | 中心の意味 | 主語 | 後ろに来るもの |
+| --- | --- | --- | --- |
+| look **in on** | 様子を見にちょっと立ち寄る | 人 | 人、ペット、場所 |
+| look **out onto** | 〜に面している、〜が見える | 窓、部屋、建物 | 庭、通り、景色 |
+
+### look in on は「中をのぞいて確かめる」
+
+look in は「中をのぞく」、on は「その相手に」の意味で、look in on 〜 は「〜のところに寄って様子を確かめる」です。病気の人、高齢の家族、留守中のペットなど、気にかけている相手によく使います。
+
+- Could you look in on my cat while I'm away?（留守のあいだ猫の様子を見てもらえますか）
+- The nurse looks in on him twice a day.（看護師が1日に2回彼の様子を見に来る）
+
+長居する訪問ではなく、短く顔を出す感覚です。
+
+### look out onto は「外の景色に向いている」
+
+look out は「外を見る」で、onto は「〜に向かって」です。主語が窓や部屋になり、「そこから〜が見える」「〜に面している」の意味になります。広く見渡せるときは look out over 〜 とも言います。
+
+- Our bedroom looks out onto the garden.（寝室は庭に面している）
+- The hotel room looked out over the bay.（ホテルの部屋から湾が見渡せた）
+
+人が外を眺める動作ではなく、建物の向きや眺めを説明する言い方です。
+
+### 見分けるポイント
+
+主語が**人**で、相手を気づかって訪ねるなら look in on。主語が**窓、部屋、家**で、向きや眺めを説明するなら look out onto です。
+
+### よくある誤用
+
+⚠️ \`My room looks in on the park.\`（誤）。部屋が公園に面しているのは **My room looks out onto the park.** です。
+
+⚠️ \`I'll look out onto Grandma after school.\`（誤）。祖母の様子を見に寄るのは **look in on Grandma** です。
+
+🎯 判断の手順：**人を気づかって短く訪ねる→look in on**、**窓や部屋の向き、眺め→look out onto（over）**。`,keyPoints:[`look in on＝（人やペットの）様子を見にちょっと立ち寄る`,`look out onto＝（窓や部屋が）〜に面している。見渡すなら look out over`,`主語が人なら in on、窓や部屋なら out onto`,`部屋が公園に面しているのは looks out onto the park`],quiz:[{id:`q-lookinon-1`,question:`「Could you look ( ) on my grandmother this weekend?」の空所に入る適切な語はどれですか。`,options:[`out`,`in`,`up`,`over`],correctAnswer:1,explanation:`祖母の様子を見に寄るので look in on です。`},{id:`q-lookinon-2`,question:`「The kitchen window looks out ( ) the backyard.」の空所に入る適切な語はどれですか。`,options:[`onto`,`in`,`off`,`by`],correctAnswer:0,explanation:`窓が裏庭に面しているので look out onto です。`},{id:`q-lookinon-3`,question:`「The nurse looked in on the patients.」の意味として正しいものはどれですか。`,options:[`患者たちを見下した`,`患者たちの様子を見に寄った`,`患者たちを見送った`,`患者たちを調べ上げた`],correctAnswer:1,explanation:`look in on は様子を見にちょっと立ち寄ることです。`},{id:`q-lookinon-4`,question:`次のうち自然な英文はどれですか。`,options:[`Our apartment looks in on the river.`,`I'll look out onto your dog tomorrow.`,`The office looks out over the harbor.`,`She looked in on the sea from her window.`],correctAnswer:2,explanation:`事務所から港が見渡せるので looks out over が自然です。`},{id:`q-lookinon-5`,question:`look in on と look out onto の違いとして正しい説明はどれですか。`,options:[`look in on は人が様子を見に寄る、look out onto は窓や部屋が面している`,`look in on は窓が面している、look out onto は人が寄る`,`どちらも「気をつけて」という警告`,`どちらも「調べる」の意味`],correctAnswer:0,explanation:`主語が人なら look in on、窓や部屋なら look out onto です。`}]},{id:`come-round-come-to`,title:`come round と come to`,chapter:5,hubId:`come`,description:`どちらも「意識を取り戻す」の意味があります。come round はさらに「考えを変えて賛成する」「家に遊びに来る」、come to は「合計〜になる」「（考えが）ふと浮かぶ」へ広がります。`,content:`## 同じ「意識が戻る」から、どこへ枝分かれするか
+
+気を失った人が目を覚ます場面では、come round も come to も使えます。紛らわしいのは、この共通の意味から先の枝分かれです。アメリカ英語では come round の代わりに come around を使うのがふつうです。
+
+| 意味 | come **round** | come **to** |
+| --- | --- | --- |
+| 意識を取り戻す | ○ | ○ |
+| 考えを変えて賛成する | ○（come round to 〜） | × |
+| 家に遊びに来る | ○ | × |
+| 合計〜になる | × | ○（come to＋金額） |
+| （考えが）ふと浮かぶ | × | ○（It came to me.） |
+
+### 意識が戻る場面の形
+
+- She came round an hour after the operation.（彼女は手術の1時間後に意識が戻った）
+- When he came to, he was lying on the floor.（気がつくと彼は床に倒れていた）
+
+come to のこの意味では、to のあとに何も続きません。文末や when 節の終わりに to がぽつんと残る形が目印です。
+
+### come round は「ぐるりと回ってこちらへ」
+
+round は「ぐるりと回って」です。考えが回ってこちら側に来れば「賛成する」、人が回って来れば「家に寄る」になります。
+
+- He was against the plan at first, but he came round to it.（彼は最初その案に反対だったが、やがて賛成した）
+- Why don't you come round for dinner on Friday?（金曜日に夕食を食べに来ませんか）
+
+### come to は「〜に行き着く」
+
+to は到達点です。数字が行き着けば「合計〜になる」、考えが自分に届けば「ふと思いつく」になります。
+
+- The bill came to 8,000 yen.（勘定は合計8,000円になった）
+- His name didn't come to me until later.（彼の名前はあとになってようやく思い出した）
+
+### よくある誤用
+
+⚠️ \`The total came round to 5,000 yen.\`（誤）。合計は **came to 5,000 yen** です。
+
+⚠️ \`She finally came to my idea.\` では「考えを変えて賛成した」の意味になりません。**came round to my idea** です。
+
+🎯 判断の手順：**意識が戻る→どちらも可**、**考えを変える、遊びに来る→come round**、**合計、思いつく→come to**。`,keyPoints:[`意識を取り戻すのは come round も come to も可（米 come around）`,`come round＝考えを変えて賛成する（round to 〜）／家に遊びに来る`,`come to＝合計〜になる／（考えが）ふと浮かぶ`,`意識が戻る come to は後ろに何も続かない（When he came to, ...）`],quiz:[{id:`q-comeround-1`,question:`「The meal for four came ( ) 12,000 yen.」の空所に入る適切な語はどれですか。`,options:[`round`,`to`,`off`,`by`],correctAnswer:1,explanation:`合計金額を言うのは come to です。`},{id:`q-comeround-2`,question:`「She didn't like the idea at first, but she slowly came ( ) to it.」の空所に入る適切な語はどれですか。`,options:[`to`,`round`,`off`,`across`],correctAnswer:1,explanation:`考えを変えて賛成するのは come round to 〜 です。`},{id:`q-comeround-3`,question:`「When I came to, I was in a hospital bed.」の came to に最も近い意味はどれですか。`,options:[`合計になった`,`意識が戻った`,`到着した`,`思いついた`],correctAnswer:1,explanation:`to のあとに何も続かない came to は「意識が戻った」です。`},{id:`q-comeround-4`,question:`「意識を取り戻す」の意味で使える組み合わせはどれですか。`,options:[`come round と come to`,`come off と come to`,`come round と come by`,`come across と come to`],correctAnswer:0,explanation:`come round（米 come around）と come to はどちらも意識が戻る意味で使えます。`},{id:`q-comeround-5`,question:`come round と come to の違いとして正しい説明はどれですか。`,options:[`come round は考えを変える、遊びに来るにも使い、come to は合計、思いつくにも使う`,`come round は合計にも使い、come to は遊びに来るにも使う`,`どちらも「偶然見つける」の意味`,`どちらも「延期する」の意味`],correctAnswer:0,explanation:`round は回ってこちらへ、to は行き着く先、と考えると枝分かれを覚えやすくなります。`}]},{id:`go-about-go-around`,title:`go about と go around`,chapter:5,hubId:`go`,description:`go about は「（仕事や問題に）取りかかる」「いつもどおり続ける」、go around は「回る」「全員に行き渡る」。うわさや病気が広まる意味ではどちらも使えます。`,content:`## 取りかかるのか、ぐるりと行き渡るのか
+
+about と around はどちらも「あたりを、周りを」を表すため、go about と go around は「うわさが広まる」などで意味が重なります。差がつくのは、重ならない部分です。
+
+| 意味 | go **about** | go **around** |
+| --- | --- | --- |
+| （仕事や問題に）取りかかる | ○（go about 〜ing） | × |
+| いつもどおり続ける | ○（go about one's business） | × |
+| 全員に行き渡る | × | ○（enough to go around） |
+| ぐるぐる回る | × | ○ |
+| うわさや病気が広まる | ○ | ○ |
+
+### go about は「取り組み方」
+
+go about は、仕事や問題に「どう手をつけるか」を言うときの定番です。how と一緒によく使います。
+
+- How should I go about applying for a visa?（ビザの申請はどうやって進めればいいですか）
+- Everyone went about their work as if nothing had happened.（みんな何事もなかったかのように仕事を続けた）
+
+2つ目の文のように、go about one's business（work）で「いつもどおりのことを続ける」も表します。
+
+### go around は「回る、行き渡る」
+
+go around は「周りを一周する」が中心で、そこから「全員に回るだけの量がある」の意味になります。
+
+- Are there enough handouts to go around?（資料は全員に行き渡る数がありますか）
+- The wheels kept going around.（車輪は回り続けた）
+
+### 両方使える場面
+
+There's a cold going around the office.（職場で風邪がはやっている）のように、うわさや病気が人から人へ広まる意味では go about も go around も使えます。go around telling everyone（みんなに言いふらして回る）のような「〜して回る」も両方に見られます。
+
+### よくある誤用
+
+⚠️ \`How should I go around solving this?\`（誤）。解決への取りかかり方は **go about solving this** です。
+
+⚠️ \`There isn't enough cake to go about.\`（誤）。全員に行き渡るのは **enough cake to go around** です。
+
+🎯 判断の手順：**取りかかる、いつもどおり続ける→go about**、**回る、行き渡る→go around**、**広まる→どちらも可**。`,keyPoints:[`go about＝取りかかる（How do I go about 〜ing?）／いつもどおり続ける`,`go around＝回る／全員に行き渡る（enough to go around）`,`うわさや病気が広まる意味はどちらも可`,`取りかかり方を尋ねるのは go about、行き渡るのは go around`],quiz:[{id:`q-goabout-1`,question:`「I want to start a blog, but I don't know how to go ( ) it.」の空所に入る適切な語はどれですか。`,options:[`around`,`about`,`over`,`off`],correctAnswer:1,explanation:`取りかかり方を言うのは go about です。`},{id:`q-goabout-2`,question:`「We ordered three pizzas, but there weren't enough to go ( ).」の空所に入る適切な語はどれですか。`,options:[`about`,`around`,`by`,`down`],correctAnswer:1,explanation:`全員に行き渡るのは go around です。`},{id:`q-goabout-3`,question:`「They went about their daily routine.」の意味として正しいものはどれですか。`,options:[`日課を言いふらした`,`いつもどおり日課をこなした`,`日課をやめた`,`日課を見直した`],correctAnswer:1,explanation:`go about one's routine は、いつもどおりのことを続ける意味です。`},{id:`q-goabout-4`,question:`「うわさが広まっている」の意味で使えるのはどれですか。`,options:[`go about だけ`,`go around だけ`,`どちらも使える`,`どちらも使えない`],correctAnswer:2,explanation:`うわさや病気が広まる意味では go about も go around も使えます。`},{id:`q-goabout-5`,question:`go about と go around の違いとして正しい説明はどれですか。`,options:[`go about は取りかかる、go around は行き渡る`,`go about は行き渡る、go around は取りかかる`,`どちらも「爆発する」の意味`,`どちらも「我慢する」の意味`],correctAnswer:0,explanation:`取り組み方が go about、一周して行き渡るのが go around です。`}]},{id:`step-on-it-step-forward`,title:`step on it と step forward`,chapter:5,hubId:`step`,description:`step on it は「急ぐ、（車を）飛ばす」、step forward は「名乗り出る、進んで申し出る」。急げと促すのか、自分から前へ出るのかが違います。`,content:`## 急げと促すのか、自分から前へ出るのか
+
+どちらも足の動きから生まれた熟語ですが、意味はまったく別の方向へ広がっています。
+
+| 熟語 | 中心の意味 | 使う場面 |
+| --- | --- | --- |
+| step **on it** | 急ぐ、車を飛ばす | 命令文で「急いで」と促す（くだけた言い方） |
+| step **forward** | 名乗り出る、進んで申し出る | 証人、志願者、支援者 |
+
+### step on it は「アクセルを踏み込む」
+
+step on は「〜を踏む」です。it をアクセルだと考えると覚えやすく、そこから車に限らず「急いで」の意味でも使います。
+
+- Step on it, or we'll miss the flight!（急いで、飛行機に乗り遅れるよ）
+- The taxi driver stepped on it when he heard we were late.（遅れていると聞いて、運転手は車を飛ばした）
+
+くだけた言い方なので、改まった場面での依頼には向きません。it をほかの語に替えると、ただの「踏む」に戻ります（step on a nail で「くぎを踏む」）。この熟語の it は省けないため、Step on! だけでは「急いで」の意味になりません。
+
+### step forward は「一歩前へ出る」
+
+列の中から一歩前へ出て「私がやります」と手を挙げる場面が元のイメージです。
+
+- Several parents stepped forward to help with the event.（何人かの保護者がイベントの手伝いを申し出た）
+- The police asked witnesses to step forward.（警察は目撃者に名乗り出るよう呼びかけた）
+
+情報の提供や手助けを自分から申し出ることを表します。同じハブの step in（介入する）は、すでに起きている事態に割って入ることで、step forward は呼びかけに応じて自分から出てくることです。
+
+### よくある誤用
+
+⚠️ \`Step forward, the shop closes in five minutes!\`（誤）。急がせるのは **Step on it!** です。
+
+⚠️ \`No one stepped on it to claim the prize.\`（誤）。名乗り出るのは **stepped forward** です。
+
+🎯 判断の手順：**急げと促す→step on it**、**自分から名乗り出る、申し出る→step forward**。`,keyPoints:[`step on it＝急ぐ、車を飛ばす（くだけた命令文で使う）`,`step forward＝名乗り出る、進んで申し出る`,`it をほかの語に替えると、ただの「踏む」（step on a nail）`,`step in は事態に割って入る、step forward は自分から申し出る`],quiz:[{id:`q-steponit-1`,question:`「We're late. Step ( ) it!」の空所に入る適切な語はどれですか。`,options:[`on`,`in`,`up`,`down`],correctAnswer:0,explanation:`「急いで」は Step on it! です。`},{id:`q-steponit-2`,question:`「Nobody stepped ( ) to take responsibility.」の空所に入る適切な語はどれですか。`,options:[`on`,`forward`,`off`,`aside`],correctAnswer:1,explanation:`責任を引き受けると名乗り出る人がいなかったので step forward です。`},{id:`q-steponit-3`,question:`「The taxi driver stepped on it.」の意味として正しいものはどれですか。`,options:[`車を飛ばした`,`それを踏みつぶした`,`名乗り出た`,`車を降りた`],correctAnswer:0,explanation:`step on it は「アクセルを踏み込む」から「急ぐ、飛ばす」の意味です。`},{id:`q-steponit-4`,question:`「警察は目撃者に名乗り出るよう求めた」を表すのはどれですか。`,options:[`The police asked witnesses to step on it.`,`The police asked witnesses to step forward.`,`The police asked witnesses to step back.`,`The police asked witnesses to step aside.`],correctAnswer:1,explanation:`名乗り出るのは step forward です。`},{id:`q-steponit-5`,question:`step on it と step forward の違いとして正しい説明はどれですか。`,options:[`step on it は急ぐ、step forward は名乗り出る`,`step on it は名乗り出る、step forward は急ぐ`,`どちらも「辞任する」の意味`,`どちらも「介入する」の意味`],correctAnswer:0,explanation:`アクセルを踏むのが step on it、一歩前へ出るのが step forward です。`}]},{id:`carry-over-carry-back`,title:`carry over と carry back`,chapter:5,hubId:`carry`,description:`carry over は「（次へ）持ち越す、延期する」「（習慣などが別の場面に）持ち込まれる」、carry back は「（音やにおいが人の心を）過去へ連れ戻す」。先へ運ぶのか、昔へ運ぶのかの対です。`,content:`## 先へ持ち越すのか、昔へ連れ戻すのか
+
+carry は「持って運ぶ」が核の動詞です。over は「境目を越えて向こうへ」、back は「元のところへ」で、運ぶ先が次の時期や別の場面なのか、過去なのかで分かれます。
+
+| 熟語 | 運ぶ先 | 中心の意味 |
+| --- | --- | --- |
+| carry **over** | 次の時期、別の場面 | 持ち越す、延期する／（習慣が）持ち込まれる |
+| carry **back** | 過去の記憶 | （人を）昔へ連れ戻す |
+
+### carry over は「境目を越えて持っていく」
+
+- The meeting ran out of time, so the last item was carried over to next week.（時間が足りず、最後の議題は翌週に持ち越された）
+- Unused vacation days can be carried over into the next year.（使わなかった休暇は翌年に繰り越せる）
+- Habits from your first job often carry over into later work.（最初の職場での習慣は、その後の仕事にも持ち込まれやすい）
+
+人が何かを持ち越す使い方（目的語あり）と、習慣や影響がひとりでに持ち込まれる使い方（目的語なし）の両方があります。行き先は to や into で示します。
+
+### carry back は「心を昔へ運ぶ」
+
+- That song always carries me back to my high school days.（あの歌を聞くといつも高校時代に引き戻される）
+- The smell of the classroom carried her back thirty years.（教室のにおいで彼女は30年前に引き戻された）
+
+主語には音楽、におい、写真など、記憶を呼び起こすものがきます。日本語の「〜を思い出させる」に近い言い方です。物を「運んで元へ戻す」という文字どおりの意味でも使えます。
+
+### 見分けるポイント
+
+運ぶ先が**未来や別の場面**なら carry over、**過去**なら carry back です。延期や繰り越しの話に back は使いません。
+
+### よくある誤用
+
+⚠️ \`The game was carried back to Sunday.\`（誤）。試合の延期は **carried over to Sunday** です（put off や postpone も使えます）。
+
+⚠️ \`This photo carries me over to my childhood.\`（誤）。昔に引き戻すのは **carries me back to my childhood** です。
+
+🎯 判断の手順：**次へ持ち越す、別の場面に持ち込まれる→carry over**、**音やにおいが昔へ引き戻す→carry back**。`,keyPoints:[`carry over＝持ち越す、延期する、繰り越す／（習慣が）別の場面に持ち込まれる（into 〜）`,`carry back＝（音やにおいが）人を昔へ連れ戻す（carry 人 back to 〜）`,`未来や別の場面へ運ぶなら over、過去へ運ぶなら back`,`延期の意味に back は使わない`],quiz:[{id:`q-carryover-1`,question:`「Any unused budget will be carried ( ) to next year.」の空所に入る適切な語はどれですか。`,options:[`back`,`over`,`off`,`out`],correctAnswer:1,explanation:`予算を翌年に繰り越すので carry over です。`},{id:`q-carryover-2`,question:`「The smell of rain carried me ( ) to my childhood.」の空所に入る適切な語はどれですか。`,options:[`over`,`back`,`off`,`on`],correctAnswer:1,explanation:`においが子どもの頃へ引き戻したので carry back です。`},{id:`q-carryover-3`,question:`「Good study habits often carry over into adult life.」の carry over に最も近い意味はどれですか。`,options:[`持ち込まれる`,`運び去られる`,`やり遂げられる`,`思い出させる`],correctAnswer:0,explanation:`習慣が別の場面に持ち込まれる、目的語なしの carry over です。`},{id:`q-carryover-4`,question:`「議題を次回に持ち越す」を表すのはどれですか。`,options:[`carry the item back to the next meeting`,`carry the item over to the next meeting`,`carry the item off`,`carry the item through`],correctAnswer:1,explanation:`次の時期へ持ち越すのは carry over です。`},{id:`q-carryover-5`,question:`carry over と carry back の違いとして正しい説明はどれですか。`,options:[`どちらも「実行する」の意味`,`carry over は昔へ連れ戻す、carry back は持ち越す`,`carry over は先へ持ち越す、carry back は昔へ連れ戻す`,`どちらも「夢中にさせる」の意味`],correctAnswer:2,explanation:`over は境目を越えて先へ、back は元の過去へ、です。`}]},{id:`get-around-to-get-on-with`,title:`get around to と get on with`,chapter:5,hubId:`get`,description:`get around to は「（先延ばしにしていたことに）ようやく手をつける」、get on with は「（中断していたことを）続ける」「（人と）うまくやる」。手をつけるまでの話か、続ける話かが違います。`,content:`## ようやく手をつけるのか、そのまま続けるのか
+
+どちらも「やるべきことに向き合う」場面で使うため混同しやすい熟語です。違いは、作業がまだ始まっていないのか、すでに始まっているのかです。イギリス英語では get around to を get round to とも言います。
+
+| 熟語 | 中心の意味 | 作業の段階 | もう1つの意味 |
+| --- | --- | --- | --- |
+| get **around to** 〜 | ようやく〜に手をつける | まだ始めていない | なし |
+| get **on with** 〜 | （中断せず）〜を続ける | すでに始めている | （人と）うまくやっていく |
+
+### get around to は「回り道の末にたどり着く」
+
+around は「ぐるりと回って」です。ほかのことをしているうちに後回しになっていた用事に、回り回ってようやくたどり着くイメージです。to のあとは名詞か動詞の ing 形がきます。
+
+- I finally got around to cleaning my room.（ようやく部屋の掃除に手をつけた）
+- I've been meaning to call her, but I haven't got around to it yet.（彼女に電話しようと思いながら、まだできていない）
+
+否定文や finally と一緒に使うことが多く、「やろうと思っていたのに」という気持ちがにじみます。
+
+### get on with は「先へ進める」
+
+on は「続けて」の意味です。get on with 〜 は、話が脱線したり邪魔が入ったりしたあとに、本題の作業に戻って進めることです。
+
+- Stop chatting and get on with your work.（おしゃべりをやめて仕事を続けなさい）
+- Let's get on with the meeting.（会議を先に進めましょう）
+
+目的語に人がくると、「〜とうまくやっていく、仲がよい」の意味になります。
+
+- She gets on well with her new classmates.（彼女は新しいクラスメートと仲よくやっている）
+
+### よくある誤用
+
+⚠️ \`I haven't got on with fixing the bike yet.\`（誤）。後回しにしていてまだ手をつけていないのは **haven't got around to fixing the bike** です。
+
+⚠️ \`Stop talking and get around to your homework.\` は不自然です。中断をやめて作業を続けさせるなら **get on with your homework** です。
+
+🎯 判断の手順：**後回しにしていたことにようやく着手→get around to**、**作業を続ける、先へ進める→get on with**、**人と仲よくやる→get on with 人**。`,keyPoints:[`get around to＝後回しにしていたことにようやく手をつける（英 get round to）`,`get on with＝中断せずに続ける、先へ進める`,`get on with＋人＝〜とうまくやっていく`,`まだ始めていないなら around to、始めているなら on with`],quiz:[{id:`q-getaroundto-1`,question:`「I've wanted to read that book for months, but I never got ( ) to it.」の空所に入る適切な語はどれですか。`,options:[`on`,`around`,`off`,`over`],correctAnswer:1,explanation:`後回しにしていて手をつけられなかったので get around to です。`},{id:`q-getaroundto-2`,question:`「Enough talking. Let's get on ( ) the job.」の空所に入る適切な語はどれですか。`,options:[`to`,`with`,`at`,`for`],correctAnswer:1,explanation:`本題の作業に戻って続けるのは get on with です。`},{id:`q-getaroundto-3`,question:`「He doesn't get on with his boss.」の意味として正しいものはどれですか。`,options:[`彼は上司とうまくいっていない`,`彼は上司に追いつけない`,`彼は上司を待たせていない`,`彼は上司に手をつけていない`],correctAnswer:0,explanation:`get on with＋人は「〜とうまくやっていく」です。`},{id:`q-getaroundto-4`,question:`次のうち自然な英文はどれですか。`,options:[`I finally got on with to replying to your email.`,`I finally got around to replying to your email.`,`I finally got around with replying to your email.`,`I finally got on to with replying to your email.`],correctAnswer:1,explanation:`後回しにしていた返信にようやく手をつけたので got around to replying です。`},{id:`q-getaroundto-5`,question:`get around to と get on with の違いとして正しい説明はどれですか。`,options:[`get around to はようやく手をつける、get on with は続ける`,`get around to は続ける、get on with はようやく手をつける`,`どちらも「逃げ切る」の意味`,`どちらも「乗り越える」の意味`],correctAnswer:0,explanation:`まだ始めていない用事に着手するのが around to、進めるのが on with です。`}]},{id:`set-down-set-upon`,title:`set down と set upon`,chapter:5,hubId:`set`,description:`set down は「書き留める」「（乗客を）降ろす」「（規則を）定める」、set upon は「（人に）襲いかかる」でふつう受け身で使います。静かに下に置くのか、上から襲いかかるのかが違います。`,content:`## 静かに置くのか、上から襲いかかるのか
+
+set は「ある位置にきちんと置く」が核の動詞です。down が付くと「下に置く」、upon が付くと「相手の上に（攻撃を）置く」になり、穏やかさがまるで違う2つの熟語に分かれます。
+
+| 熟語 | 中心の意味 | 目的語 | 態 |
+| --- | --- | --- | --- |
+| set **down** | 書き留める／（乗客を）降ろす／（規則を）定める | 考え、乗客、規則 | 能動、受け身とも |
+| set **upon** | 襲いかかる | 人 | ふつう受け身（be set upon by 〜） |
+
+### set down の3つの使い方
+
+down は「下に」です。紙の上に下ろせば「書き留める」、車から地面に下ろせば「降ろす」、規則として据えれば「定める」になります。
+
+- She set down her thoughts in a diary.（彼女は自分の考えを日記に書き留めた）
+- The bus set us down near the museum.（バスは私たちを博物館の近くで降ろした）
+- The rules are set down in the handbook.（規則は手引書に定められている）
+
+荷物などを文字どおり「下に置く」意味でも使えます。
+
+### set upon は「襲いかかる」
+
+upon は「〜の上に」で、set upon は相手の上に飛びかかるイメージです。犬や暴漢に襲われる場面で、受け身の be set upon by 〜 の形で使うのが一般的です。
+
+- He was set upon by a group of thieves on his way home.（彼は帰り道で泥棒の一団に襲われた）
+- The postman was set upon by a large dog.（郵便配達員が大きな犬に襲われた）
+
+襲うほどではなくても、人が大勢でどっと詰め寄る場面にも使えます（The singer was set upon by fans.）。
+
+### 見分けるポイント
+
+文の雰囲気が**記録、降車、規則**なら set down、**攻撃や包囲**なら set upon です。set upon の主語には襲われた人がくることが多い点も目印になります。
+
+### よくある誤用
+
+⚠️ \`Please set upon your name and address.\`（誤）。名前と住所を書き留めるのは **set down your name and address**（ふつうは write down）です。
+
+⚠️ \`He was set down by a dog in the park.\`（誤）。犬に襲われたのは **was set upon by a dog** です。
+
+🎯 判断の手順：**書き留める、降ろす、定める→set down**、**襲いかかる→be set upon by 〜**。`,keyPoints:[`set down＝書き留める／（乗客を）降ろす／（規則を）定める`,`set upon＝襲いかかる。ふつう be set upon by 〜 の受け身`,`記録や規則の話なら down、攻撃の話なら upon`,`犬に襲われたのは was set upon by a dog`],quiz:[{id:`q-setdown-1`,question:`「The conditions of the contract are set ( ) in writing.」の空所に入る適切な語はどれですか。`,options:[`upon`,`down`,`off`,`about`],correctAnswer:1,explanation:`契約条件が書面に定められているので set down です。`},{id:`q-setdown-2`,question:`「The tourists were set ( ) by pickpockets in the crowd.」の空所に入る適切な語はどれですか。`,options:[`down`,`upon`,`aside`,`out`],correctAnswer:1,explanation:`すりに襲われたので be set upon by 〜 です。`},{id:`q-setdown-3`,question:`「The taxi set me down at the station.」の set down に最も近い意味はどれですか。`,options:[`降ろした`,`襲った`,`書き留めた`,`遅らせた`],correctAnswer:0,explanation:`乗客を降ろす意味の set down です。`},{id:`q-setdown-4`,question:`次のうち自然な英文はどれですか。`,options:[`Please set upon your answers on this sheet.`,`He was set upon by two men in the alley.`,`The rules were set upon in the guidebook.`,`She was set down by a wild dog.`],correctAnswer:1,explanation:`路地で2人の男に襲われたので was set upon by が自然です。`},{id:`q-setdown-5`,question:`set down と set upon の違いとして正しい説明はどれですか。`,options:[`set down は書き留める、降ろす、set upon は襲いかかる`,`set down は襲いかかる、set upon は書き留める`,`どちらも「出発する」の意味`,`どちらも「取っておく」の意味`],correctAnswer:0,explanation:`下に置くのが down、相手の上に飛びかかるのが upon です。`}]},{id:`run-across-run-along`,title:`run across と run along`,chapter:5,hubId:`run`,description:`run across は「（人や物に）偶然出くわす、たまたま見つける」、run along は「あっちへ行きなさい」と子どもなどを追い払う言い方です。どちらも文字どおり「走って横切る、沿って走る」の意味もあります。`,content:`## 偶然見つけるのか、あっちへ行かせるのか
+
+どちらも run に前置詞が付いた形で、文字どおりの「走る」意味と熟語の意味の両方があります。熟語の意味はまったく別物です。
+
+| 熟語 | 文字どおりの意味 | 熟語の意味 | 典型的な形 |
+| --- | --- | --- | --- |
+| run **across** | 走って横切る | 偶然出くわす、たまたま見つける | run across＋人や物 |
+| run **along** | 〜に沿って走る | （子どもなどに）あっちへ行きなさい | Run along now.（命令文） |
+
+### run across は「行く手を横切ったものに出会う」
+
+across は「横切って」です。進んでいるうちに、たまたま行く手を横切ったものに出会う、と考えると覚えやすい熟語です。
+
+- I ran across an old friend at the airport.（空港で昔の友人にばったり会った）
+- She ran across some interesting photos while cleaning the attic.（屋根裏を片付けていて面白い写真を見つけた）
+
+同じ意味の come across と言い換えられます。探していたわけではないのが要点です。
+
+### run along は「あっちへ行っていなさい」
+
+run along は、大人が子どもに「もう行っていいよ」「あっちで遊んでいなさい」と言うときの決まり文句で、命令文で使います。大人どうしで使うと、相手を子ども扱いしているように響きます。
+
+- Run along now, children. I need to talk to your father.（さあ、あっちへ行っていなさい。お父さんと話があるの）
+
+文字どおりの意味では、run along the river（川沿いを走る）のように、後ろに道や川などが続きます。
+
+### 見分けるポイント
+
+後ろに**出会った人や見つけた物**が続けば run across の熟語、**命令文で目的語がなければ** run along の熟語です。後ろに道や川が続くときは、どちらも文字どおりの意味を疑います。
+
+### よくある誤用
+
+⚠️ \`I ran along an old letter in the drawer.\`（誤）。引き出しで古い手紙をたまたま見つけたのは **ran across an old letter** です。
+
+⚠️ \`Run across now, kids!\`（誤）。子どもを追い払うのは **Run along now, kids!** です。
+
+🎯 判断の手順：**人や物に偶然出会う→run across**、**子どもに「あっちへ行きなさい」→run along**。`,keyPoints:[`run across＝人や物に偶然出くわす、たまたま見つける（come across と同じ）`,`run along＝子どもなどに「あっちへ行きなさい」と言う命令文`,`どちらも文字どおり「走って横切る」「沿って走る」の意味もある`,`大人に Run along. と言うと子ども扱いに響く`],quiz:[{id:`q-runacross-1`,question:`「I ran ( ) this article while searching for something else.」の空所に入る適切な語はどれですか。`,options:[`along`,`across`,`after`,`down`],correctAnswer:1,explanation:`別のものを探していてたまたま見つけたので run across です。`},{id:`q-runacross-2`,question:`「Run ( ) now, kids. The grown-ups need to talk.」の空所に入る適切な語はどれですか。`,options:[`across`,`along`,`into`,`over`],correctAnswer:1,explanation:`子どもを「あっちへ行っていなさい」と促すのは run along です。`},{id:`q-runacross-3`,question:`「I ran across my teacher at the supermarket.」の意味として正しいものはどれですか。`,options:[`スーパーで先生にばったり会った`,`スーパーで先生を追いかけた`,`スーパーで先生を走って追い越した`,`スーパーで先生から逃げた`],correctAnswer:0,explanation:`run across＋人は偶然出くわす意味です。`},{id:`q-runacross-4`,question:`run across と言い換えられる熟語はどれですか。`,options:[`come across`,`come along`,`run out`,`run over`],correctAnswer:0,explanation:`「偶然出くわす、たまたま見つける」は come across も同じ意味です。`},{id:`q-runacross-5`,question:`run across と run along の違いとして正しい説明はどれですか。`,options:[`run across は偶然出会う、run along は「あっちへ行きなさい」`,`run across は「あっちへ行きなさい」、run along は偶然出会う`,`どちらも「立候補する」の意味`,`どちらも「使い果たす」の意味`],correctAnswer:0,explanation:`行く手を横切ったものに出会うのが across、子どもを促すのが along です。`}]},{id:`turn-against-turn-on`,title:`turn against と turn on（人に）`,chapter:5,hubId:`turn`,description:`turn against は「（だんだん）反感を持つようになる」「（人を）敵に回させる」、turn on＋人は「（急に）食ってかかる、襲いかかる」。気持ちが向きを変えるのか、いきなり攻撃に転じるのかが違います。`,content:`## 気持ちが離れていくのか、いきなり牙をむくのか
+
+どちらも「味方だった人が敵になる」場面で使うため、まとめて覚えると混乱します。違いは、変化の速さと、それが気持ちなのか行動なのかです。turn on には「（電気などを）つける」の意味もありますが、ここでは後ろに人がくる用法を比べます。
+
+| 熟語 | 中心の意味 | 変化の速さ | 形 |
+| --- | --- | --- | --- |
+| turn **against** 〜 | 反感を持つようになる、敵対する | 時間をかけて | turn against 人／turn A against B |
+| turn **on** 人 | 急に食ってかかる、襲いかかる | いきなり | turn on＋人 |
+
+### turn against は「向きを反対へ変える」
+
+against は「〜に逆らって」です。turn against は、気持ちや意見の向きが相手と反対の側へ変わることで、世論や仲間の態度がじわじわ変わる場面によく使います。
+
+- As prices kept rising, voters turned against the government.（物価が上がり続け、有権者は政府に背を向けた）
+- He tried to turn the team against their coach.（彼はチームをコーチに反発させようとした）
+
+2つ目の文のように turn A against B とすると、「A を B に敵対させる」になります。
+
+### turn on は「くるりと向き直って攻撃する」
+
+on は攻撃の的を示します。turn on＋人は、それまで普通にしていた人や動物が、くるりと向き直って急に相手を責めたり襲ったりすることです。
+
+- Without warning, she turned on me and accused me of lying.（彼女は前触れもなく私に食ってかかり、嘘つきだと責めた）
+- The dog suddenly turned on its owner.（その犬は突然飼い主に襲いかかった）
+
+言葉で責める場合にも、体で襲う場合にも使います。
+
+### 見分けるポイント
+
+**時間をかけて気持ちが離れる**なら turn against、**その場でいきなり攻撃に転じる**なら turn on です。人を「敵に回させる」使役の形は turn against だけです。
+
+### よくある誤用
+
+⚠️ \`Public opinion slowly turned on the war.\` は「戦争に襲いかかった」と読めてしまいます。世論が戦争に反対するようになったのは **turned against the war** です。
+
+⚠️ \`She turned her friends on me.\`（誤）。友人たちを私に敵対させたのなら **turned her friends against me** です。
+
+🎯 判断の手順：**だんだん反感を持つ、敵に回させる→turn against**、**急に食ってかかる、襲いかかる→turn on＋人**。`,keyPoints:[`turn against＝（だんだん）反感を持つようになる。turn A against B で「A を B に敵対させる」`,`turn on＋人＝急に食ってかかる、襲いかかる`,`時間をかけた気持ちの変化なら against、その場の攻撃なら on`,`turn on には「（電気などを）つける」の意味もあるので、後ろが人かどうかで読む`],quiz:[{id:`q-turnagainst-1`,question:`「Over the years, the fans gradually turned ( ) the club's owner.」の空所に入る適切な語はどれですか。`,options:[`on`,`against`,`into`,`up`],correctAnswer:1,explanation:`何年もかけて反感を持つようになったので turn against です。`},{id:`q-turnagainst-2`,question:`「The cornered animal suddenly turned ( ) the hunter.」の空所に入る適切な語はどれですか。`,options:[`against`,`on`,`off`,`out`],correctAnswer:1,explanation:`追い詰められた動物が急に襲いかかったので turn on です。`},{id:`q-turnagainst-3`,question:`「She tried to turn my parents against me.」の意味として正しいものはどれですか。`,options:[`彼女は両親を私に敵対させようとした`,`彼女は両親を私の味方にしようとした`,`彼女は両親に私を紹介しようとした`,`彼女は両親を私の家に連れてこようとした`],correctAnswer:0,explanation:`turn A against B は「A を B に敵対させる」です。`},{id:`q-turnagainst-4`,question:`「彼は急に私に食ってかかった」を表すのはどれですか。`,options:[`He suddenly turned against to me.`,`He suddenly turned on me.`,`He suddenly turned me on against.`,`He suddenly turned off me.`],correctAnswer:1,explanation:`その場でいきなり責めるのは turn on＋人です。`},{id:`q-turnagainst-5`,question:`turn against と turn on（人に）の違いとして正しい説明はどれですか。`,options:[`どちらも「電気をつける」の意味`,`turn against は急に襲う、turn on はだんだん反感を持つ`,`どちらも「引き返す」の意味`,`turn against はだんだん反感を持つ、turn on は急に食ってかかる`],correctAnswer:3,explanation:`時間をかけて気持ちが離れるのが against、いきなり攻撃に転じるのが on です。`}]},{id:`drop-behind-drop-round`,title:`drop behind と drop round`,chapter:5,hubId:`drop`,description:`drop behind は「（集団や予定から）遅れる、後ろへ下がる」、drop round は「（人の家に）ふらっと立ち寄る」。drop のあとの位置の語で、遅れる仲間と訪ねる仲間に分かれます。`,content:`## 後ろへ取り残されるのか、ふらっと訪ねるのか
+
+drop は「ぽとりと落ちる」が核で、熟語になると「力を入れずに、すっと位置が変わる」感覚が残ります。後ろに付く位置の語によって、意味は大きく2つの仲間に分かれます。
+
+| 仲間 | 熟語 | 中心の意味 |
+| --- | --- | --- |
+| 遅れる仲間 | drop **behind** | （集団や予定から）遅れる、後ろへ下がる |
+| 遅れる仲間 | drop back（別ページ） | 後ろへ下がる |
+| 訪ねる仲間 | drop **round** | （人の家に）ふらっと立ち寄る |
+| 訪ねる仲間 | drop by／drop in（別ページ） | ちょっと立ち寄る |
+
+### drop behind は「すっと後ろへ落ちる」
+
+behind は「後ろに」です。drop behind は、ペースについていけずに集団の後ろへ下がっていくことや、勉強や仕事が予定より遅れることを表します。
+
+- On the last lap, the runner began to drop behind.（最後の1周で、その選手は遅れ始めた）
+- He missed two weeks of school and dropped behind in math.（彼は2週間学校を休み、数学で後れを取った）
+
+何から遅れたかを言うときは in（科目や分野）や with（作業）を添えます。fall behind とほぼ同じ意味です。
+
+### drop round は「ぐるっと回って顔を出す」
+
+round は「ぐるりと回って」です。drop round は、用事のついでなどに人の家へ気軽に顔を出すことで、事前に約束するほどではない訪問に使います。
+
+- I'll drop round later to return your book.（あとで本を返しにちょっと寄ります）
+- Feel free to drop round any time.（いつでも気軽に寄ってください）
+
+drop by や drop in と同じ仲間で、round（around）は「近所を回って」の感覚が加わります。
+
+### 見分けるポイント
+
+ペースや予定に**ついていけない**話なら drop behind、**誰かの家に寄る**話なら drop round です。
+
+### よくある誤用
+
+⚠️ \`I dropped round in my studies after I got sick.\`（誤）。勉強が遅れたのは **dropped behind in my studies** です。
+
+⚠️ \`Why don't you drop behind for coffee this weekend?\`（誤）。お茶をしに寄るよう誘うのは **drop round for coffee** です。
+
+🎯 判断の手順：**集団や予定から遅れる→drop behind**、**人の家に気軽に寄る→drop round**。`,keyPoints:[`drop behind＝集団や予定から遅れる、後ろへ下がる（in/with 〜）。fall behind と同じ`,`drop round＝人の家にふらっと立ち寄る。drop by や drop in の仲間`,`ついていけない話なら behind、訪ねる話なら round`,`drop のあとの位置の語で「遅れる仲間」と「訪ねる仲間」に分かれる`],quiz:[{id:`q-dropbehind-1`,question:`「She was sick for a month and dropped ( ) in her schoolwork.」の空所に入る適切な語はどれですか。`,options:[`round`,`behind`,`in`,`off`],correctAnswer:1,explanation:`病気で勉強が遅れたので drop behind です。`},{id:`q-dropbehind-2`,question:`「Why don't you drop ( ) this evening? I've made too much curry.」の空所に入る適切な語はどれですか。`,options:[`behind`,`round`,`back`,`out`],correctAnswer:1,explanation:`家に気軽に寄るよう誘うので drop round です。`},{id:`q-dropbehind-3`,question:`「Halfway up the mountain, two hikers began to drop behind.」の drop behind に最も近い意味はどれですか。`,options:[`遅れる`,`立ち寄る`,`脱落して帰る`,`追い越す`],correctAnswer:0,explanation:`ペースについていけず後ろへ下がっていくのが drop behind です。`},{id:`q-dropbehind-4`,question:`drop behind とほぼ同じ意味の熟語はどれですか。`,options:[`fall behind`,`drop in`,`drop by`,`fall for`],correctAnswer:0,explanation:`遅れる、後れを取るは fall behind も同じ意味です。drop in と drop by は訪ねる仲間です。`},{id:`q-dropbehind-5`,question:`drop behind と drop round の違いとして正しい説明はどれですか。`,options:[`drop behind は遅れる、drop round は立ち寄る`,`drop behind は立ち寄る、drop round は遅れる`,`どちらも「やめる」の意味`,`どちらも「降ろす」の意味`],correctAnswer:0,explanation:`後ろへ下がるのが behind、ぐるっと回って顔を出すのが round です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
 
 take は「（手を伸ばして）つかむ・取る」が核となる意味です。そこから「何かを自分の領域・内側に取り込む」という比喩が幅広く枝分かれし、続く前置詞・副詞が「何を」「どこから」「どんな向きで」取り込むかを決めます。
 
