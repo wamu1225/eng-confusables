@@ -403,7 +403,7 @@ raise には「上げる」以外の意味も多く、raise a family（子を育
 
 | 語 | 向き | 中心の意味（よく使う形） | 例文 |
 | --- | --- | --- | --- |
-| borrow | 受け取る側 | （無償で一時的に）借りる／borrow … from 〜 | Can I **borrow** your pen?（ペンを借りていい？） |
+| borrow | 受け取る側 | （一時的に）借りる／borrow … from 〜 | Can I **borrow** your pen?（ペンを借りていい？） |
 | borrow | 受け取る側 | 借りた（過去の事実） | I **borrowed** this book from the library.（この本は図書館で借りた） |
 | lend | 渡す側 | （一時的に）貸す／lend 人 物 | I'll **lend** you my umbrella.（傘を貸すよ） |
 | lend | 渡す側 | 〜に貸す／lend 物 to 人 | She **lent** her bike to her brother.（弟に自転車を貸した） |
@@ -416,7 +416,7 @@ raise には「上げる」以外の意味も多く、raise a family（子を育
 
 ### お金を払って借りるとき・その場で使うとき
 
-borrow と lend は**無償で、持ち運べるものを一時的に**やり取りするときの語です。ここから外れると別の語になります。
+borrow と lend は、物を**一時的に**やり取りするときの語です。物をお金を払って借りるときと、その場で使うだけのときは別の語になります。ただし**お金**は、利子がついても borrow / lend です（borrow money from a bank、lend money at interest）。
 
 | 場面 | 使う語 | 例文 |
 | --- | --- | --- |
@@ -424,7 +424,7 @@ borrow と lend は**無償で、持ち運べるものを一時的に**やり取
 | お金を取って貸す | rent out | They **rent out** the upstairs room.（2階の部屋を貸している） |
 | 動かせないものをその場で使う | use | Can I **use** your bathroom?（トイレを借りていい？） |
 
-⚠️ 日本語では「トイレを借りる」「電話を借りる」と言いますが、その場を離れずに使うものは英語では use です。Can I borrow your bathroom? は不自然に響きます。
+⚠️ 日本語では「トイレを借りる」と言いますが、その場を離れずに使うものは英語では use です。Can I borrow your bathroom? は不自然に響きます。電話は Can I use your phone? が無難ですが、Can I borrow your phone (for a minute)? も日常的に使われます。
 
 ### よくある誤用
 
@@ -434,7 +434,7 @@ borrow と lend は**無償で、持ち運べるものを一時的に**やり取
 
 💡 活用は lend-**lent**-lent（不規則）、borrow-borrowed-borrowed（規則）。lend の l は loan（貸付）の l と結びつけると向きを取り違えにくくなります。
 
-🎯 見分け方：主語が「**受け取る人**」なら borrow、「**渡す人**」なら lend。有償なら rent、その場で使うだけなら use。`,keyPoints:[`borrow＝借りる（受け取る側）、borrow … from 〜`,`lend＝貸す（渡す側）、lend 人 物／lend 物 to 人`,`有償で借りるは rent、その場で使うだけなら use（トイレ・電話）`,`活用：lend-lent-lent（不規則）、borrow は規則`],quiz:[{id:`q-borrow-1`,question:`空所に入る適切な語はどれですか。「Can I ( ) your dictionary for a minute?（少し辞書を借りていい？）」`,options:[`lend`,`borrow`,`lent`,`borrowed`],correctAnswer:1,explanation:`主語 I が受け取る側なので borrow（借りる）。`},{id:`q-borrow-2`,question:`空所に入る適切な語はどれですか。「Could you ( ) me some money until payday?（給料日までお金を貸してくれる？）」`,options:[`borrow`,`lend`,`borrowed`,`borrowing`],correctAnswer:1,explanation:`主語 you が渡す側で、lend 人 物（lend me some money）の形なので lend。`},{id:`q-borrow-3`,question:`空所に入る適切な語はどれですか。「Can I ( ) your bathroom?（トイレを借りていい？）」`,options:[`borrow`,`lend`,`use`,`rent`],correctAnswer:2,explanation:`その場を離れずに使う設備は use。borrow は持ち運んで後で返すものに使います。`},{id:`q-borrow-4`,question:`lend の過去形はどれですか。`,options:[`lent`,`lended`,`lend`,`lont`],correctAnswer:0,explanation:`lend は不規則変化で lend-lent-lent。borrow は規則変化です。`},{id:`q-borrow-5`,question:`「A borrows a book from B.」と同じ出来事を表す文はどれですか。`,options:[`A lends a book to B.`,`B borrows a book from A.`,`A and B borrow a book.`,`B lends a book to A.`],correctAnswer:3,explanation:`A が B から借りる＝B が A に貸す。視点が逆になるだけで同じやり取りです。`}]},{id:`beside-besides`,title:`beside と besides`,chapter:2,description:`s が付くだけで意味が変わる。beside は「〜のそばに」（位置）、besides は「〜に加えて」（追加）。`,content:`## どちらを使う？
+🎯 見分け方：主語が「**受け取る人**」なら borrow、「**渡す人**」なら lend。物を有償で借りるなら rent（お金は利子つきでも borrow）、その場で使うだけなら use。`,keyPoints:[`borrow＝借りる（受け取る側）、borrow … from 〜`,`lend＝貸す（渡す側）、lend 人 物／lend 物 to 人`,`物を有償で借りるは rent（お金は利子つきでも borrow／lend）、その場で使うだけなら use（トイレなど）`,`活用：lend-lent-lent（不規則）、borrow は規則`],quiz:[{id:`q-borrow-1`,question:`空所に入る適切な語はどれですか。「Can I ( ) your dictionary for a minute?（少し辞書を借りていい？）」`,options:[`lend`,`borrow`,`lent`,`borrowed`],correctAnswer:1,explanation:`主語 I が受け取る側なので borrow（借りる）。`},{id:`q-borrow-2`,question:`空所に入る適切な語はどれですか。「Could you ( ) me some money until payday?（給料日までお金を貸してくれる？）」`,options:[`borrow`,`lend`,`borrowed`,`borrowing`],correctAnswer:1,explanation:`主語 you が渡す側で、lend 人 物（lend me some money）の形なので lend。`},{id:`q-borrow-3`,question:`空所に入る適切な語はどれですか。「Can I ( ) your bathroom?（トイレを借りていい？）」`,options:[`borrow`,`lend`,`use`,`rent`],correctAnswer:2,explanation:`その場を離れずに使う設備は use。borrow は持ち運んで後で返すものに使います。`},{id:`q-borrow-4`,question:`lend の過去形はどれですか。`,options:[`lent`,`lended`,`lend`,`lont`],correctAnswer:0,explanation:`lend は不規則変化で lend-lent-lent。borrow は規則変化です。`},{id:`q-borrow-5`,question:`「A borrows a book from B.」と同じ出来事を表す文はどれですか。`,options:[`A lends a book to B.`,`B borrows a book from A.`,`A and B borrow a book.`,`B lends a book to A.`],correctAnswer:3,explanation:`A が B から借りる＝B が A に貸す。視点が逆になるだけで同じやり取りです。`}]},{id:`beside-besides`,title:`beside と besides`,chapter:2,description:`s が付くだけで意味が変わる。beside は「〜のそばに」（位置）、besides は「〜に加えて」（追加）。`,content:`## どちらを使う？
 
 末尾の **s の有無**で、**位置**を表すか**追加**を表すかが変わります。
 
@@ -3527,7 +3527,7 @@ dye は古英語 deagian（染める）に由来する語で、「死ぬ」を�
 
 ### board を使った成句は会議・組織のイメージから広がっている
 
-board of directors（取締役会）から派生して、across the board（全面的に・一律に）という成句が生まれました。これは競馬で1着・2着・3着のどれに入っても同額の配当を得られるよう同じ金額を賭ける賭け方に由来し、掲示板（board）にレース結果が貼り出されたことから「全体にわたって」の意味に転じたとされます。on board（乗船して、転じて「仲間に加わって・賛同して」）も、船や委員会への「参加」というイメージでつながっています。
+across the board（全面的に・一律に）という成句は、取締役会（board of directors）とは関係がなく、競馬で1着・2着・3着のどれに入っても同額の配当を得られるよう同じ金額を賭ける賭け方に由来し、掲示板（board）にレース結果が貼り出されたことから「全体にわたって」の意味に転じたとされます。on board（乗船して、転じて「仲間に加わって・賛同して」）も、船や委員会への「参加」というイメージでつながっています。
 
 ### bore にはもう一つの意味がある
 
