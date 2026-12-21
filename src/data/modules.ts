@@ -4431,7 +4431,7 @@ then には the then president（当時の大統領）のように、名詞の�
 
 ### peace は pacify・Pacific（太平洋）と同じ語根
 
-peace はラテン語 pax（平和・協定）に由来し、pacify（なだめる）・Pacific（太平洋）と同じ語根を共有する。太平洋の名は、1519年にマゼランがこの海に入った際、大西洋より穏やかだったことから「Mare Pacificum（穏やかな海）」と名付けたことに由来する。
+peace はラテン語 pax（平和・協定）に由来し、pacify（なだめる）・Pacific（太平洋）と同じ語根を共有する。太平洋の名は、1520年11月にマゼランがこの海に入った際、大西洋より穏やかだったことから「Mare Pacificum（穏やかな海）」と名付けたことに由来する。
 
 ### piece はケルト語由来の珍しい語
 
@@ -9311,7 +9311,7 @@ large を使った成句に at large があり、The suspect is still at large.�
 
 ### confidant の女性形 confidante に見るフランス語由来の名残
 
-confidant はフランス語から18世紀の英語作家が作った語で、女性を指す場合は confidante という綴りも使われてきた。フランス語の文法性（男性形/女性形）の名残だが、現代英語では authoress（女性作家）などと同様、性別で語形を分ける習慣自体が廃れつつあり、confidant がどちらの性別にも使われる傾向が強まっている。
+confidant はフランス語 confident（女性形 confidente）から英語に入った語で、女性を指す場合は confidante という綴りも使われてきた。フランス語の文法性（男性形/女性形）の名残だが、現代英語では authoress（女性作家）などと同様、性別で語形を分ける習慣自体が廃れつつあり、confidant がどちらの性別にも使われる傾向が強まっている。
 
 ### confide in という動詞の語法
 
@@ -11653,9 +11653,9 @@ desirable は a desirable neighborhood（住み心地の良い地域）、a high
 
 reign はラテン語 regnum（王国・統治）、さらに rex（王）に由来し、royal・regal と同じ語根を持つ。王による統治という reign の中心義は、この語根に直接由来している。
 
-### rein は retain・restrain と同じ語根
+### rein は retain と同じ語根
 
-rein はラテン語 retinere（引き留める・抑える）に由来し、retain（保持する）・restrain（抑制する）と同じ語根を共有する。手綱で馬の動きを「引き留める」という物理的な動作が、抽象的な「保持・抑制」の語群と根でつながっている。
+rein はラテン語 retinere（引き留める・抑える）に由来し、retain（保持する）と同じ語根を共有する。手綱で馬の動きを「引き留める」という物理的な動作が、抽象的な「保持」の語とつながっている。なお restrain はラテン語 restringere（強く引き締める）系で、rein とは別系統の語である。
 
 ### the reins of power と reign supreme は語源が別
 
@@ -12562,7 +12562,7 @@ guess は北欧系の語源を持ち、「得る・つかむ」を意味する g
 
 ### maid は maiden（未婚の若い女性）の短縮形
 
-maid は maiden（未婚の若い女性）が短縮してできた語で、もとは既婚・未婚を問わず「若い女性」全般を指していた。現代の「お手伝い・メイド」という職業を表す意味は、この古い語義から専門化して残ったものである。
+maid は maiden（未婚の若い女性）が短縮してできた語で、古くは「未婚の若い女性」を指した。そこから「女性の召使い」の意味が生まれ、現代の「お手伝い・メイド」に残っている。
 
 ### make と manufacture は同じ「作る」でも語源が別
 
@@ -14269,11 +14269,11 @@ miss the boat（好機を逃す）は、もともと乗るはずの船に乗り�
 
 ### aisle と island はどちらも誤って s が入り込んだ綴り
 
-isle は「島」を意味するラテン語 insula から来ているが、本来ゲルマン語源で s を含まない語だった island・aisle にも、insula・isle との連想から誤って s が挿入された。island はもともと iland（i-「水」+ land）、aisle は元来フランス語 aile（翼）に由来する ele という綴りだったが、どちらも「島っぽい語だから s があるはず」という誤った類推で綴りに s が加わり、発音されないまま定着した。
+isle は「島」を意味するラテン語 insula が古フランス語を経て入った語で、もともと s を含む。一方 island は古英語 igland（ig「島」+ land）で、本来 s を含まない語だったが、語源を取り違えて isle との連想から s が挿入された。aisle は古フランス語 ele（のちに aile）に由来し、元はラテン語 ala（翼）系の語で「建物の側廊・翼部」を指した。こちらも綴りに s が加わったのは、isle（や island）との混同によるもので、発音されないまま定着した。
 
 ### the British Isles と aisle は無関係な語源が偶然同じ綴りの流れを辿った
 
-isle が本来の「島」の語義を保ち the British Isles のような正式な地名に使われるのに対し、aisle は「通路」というまったく別の語義でありながら、綴りの成り立ちだけは isle と同じ「誤った s の挿入」を経ている。同じ現象が2つの無関係な語に起きた珍しい例。
+isle が本来の「島」の語義を保ち the British Isles のような正式な地名に使われるのに対し、aisle は「通路」というまったく別の語義でありながら、綴りには isle との混同による s が入っている。語源の違う語が綴りだけ似通った例。
 
 ### よくある誤用
 
@@ -14500,11 +14500,11 @@ expect は be expecting（妊娠している）という婉曲表現でも使わ
 | tall | 縦に長いもの | 背が高い | He is very **tall** for his age.（年のわりに背が高い） |
 | high | 位置・程度 | 高い | The shelf is too **high** to reach.（棚が高すぎて届かない） |
 
-🎯 覚え方：**人・木・ビルの「背の高さ」は tall、山・壁・値段・位置の「高さ」は high**。建物は a tall building、山は a high mountain。※ビルの「高さ」を数値で言うときは high も使う（100m high）。
+🎯 覚え方：**人・木・ビルの「背の高さ」は tall、山・壁・値段・位置の「高さ」は high**。建物は a tall building、山は a high mountain。※ビルの「高さ」を数値で言うときは high も tall も使える（100m high／100m tall）。人の身長は six feet tall のように tall。
 
-### 数値を伴うときは high が定型
+### 数値を伴うときも tall は使える
 
-具体的な高さの数値を述べるときは、対象が人であってもビルであっても high を使うのが定型です。The tower is 100 meters high.（その塔は高さ100メートルだ）のように、be動詞のあとに数値＋high を置く形が標準で、この位置に tall を使うことはできません。tall は輪郭としての「背の高さ」を表す語で、数値表現とは相性が異なります。
+具体的な数値を添えても、人には tall が普通です。He is six feet tall.（彼は身長6フィートだ）、She is 170 centimeters tall. のように、数値＋tall の形は自然です。建物や塔では、The tower is 100 meters high.（高さ100メートル）も The tower is 100 meters tall. も使われます。ただし山には、数値があっても high（または in height）を使うのが普通です。
 
 ### tall order と tall tale という成句
 
@@ -16707,7 +16707,7 @@ give birth と give a wide berth は、どちらも give のすぐあとに来�
 
 berth は船・列車・空港など特定の場面でしか使わない語で、日常会話での出番は birth よりずっと少ないため、聞き慣れない分だけ birth に引きずられて誤記しやすくなります。
 
-berth には動詞の用法もあり、The ship berthed at pier three.（船は3番埠頭に停泊した）のように使えますが、birth を動詞として使うことはありません。birth はもっぱら名詞で、give birth to ~（〜を産む）や birth control（産児制限）のように名詞のまま複合語を作ります。
+berth には動詞の用法もあり、The ship berthed at pier three.（船は3番埠頭に停泊した）のように使えますが、birth を動詞に使う例（birth a baby「出産する」）も主に米口語にありますが、標準的には give birth to を使います。birth はふつう名詞で、give birth to ~（〜を産む）や birth control（産児制限）のように名詞のまま複合語を作ります。
 
 ### よくある誤用
 
