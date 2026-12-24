@@ -191,9 +191,9 @@ import{n as e,r as t,t as n}from"./icons-Co7Nt21q.js";import{n as r,t as i}from"
 
 ⚠️ 綴りの罠：**precede は -cede、proceed は -ceed** で終わります。英語で -ceed で終わる動詞は **proceed / exceed / succeed の3語だけ**。それ以外の「シード」は -cede（precede / recede / concede）と覚えると書き分けられます。
 
-⚠️ \`proceed\` は二重母音の -ee ですが、名詞形は **procedure**（-ce に戻る）。\`proceedure\` は誤りです。
+⚠️ 動詞の \`proceed\` は e が2つ並びますが、名詞の **procedure** は e が1つです。\`proceedure\` は誤りです。
 
-🎯 覚え方：**pre＝既に前にある（先行する）、pro＝これから前方へ動く（進む）**。`,keyPoints:[`precede（pre＝前に・-cede）＝〜より前に来る・先行する`,`proceed（pro＝前へ・-ceed）＝進む・続ける（proceed to / with 〜）`,`-ceed で終わるのは proceed / exceed / succeed の3語だけ`,`派生：precedent・precedence／procedure・process`],quiz:[{id:`q-pre-1`,question:`空所に入る適切な語はどれですか。「The ceremony was ( ) by a moment of silence.（式典は黙とうに先立たれた）」`,options:[`preceded`,`proceeded`,`precedes`,`proceeding`],correctAnswer:0,explanation:`「〜の前に来る・先行する」は precede。pre（前に）が手がかり。`},{id:`q-pre-2`,question:`空所に入る適切な語はどれですか。「After a short break, we will ( ) with the meeting.（休憩後、会議を続けます）」`,options:[`precede`,`precedes`,`preceded`,`proceed`],correctAnswer:3,explanation:`「先へ進む・続ける」は proceed（pro＝前方へ）。`},{id:`q-pre-3`,question:`precede と proceed の見分け方として正しいものはどれですか。`,options:[`precede は前へ進む、proceed は前に来る`,`precede は前に位置する（先行）、proceed は前へ動く（進む）`,`どちらも「保険をかける」`,`どちらも名詞`],correctAnswer:1,explanation:`pre＝既に前にある（先行する）、pro＝これから前方へ動く（進む）。接頭辞で区別します。`},{id:`q-pre-4`,question:`「The introduction ( ) the main chapters.（序論が本編の章に先立つ）」空所に入る語はどれですか。`,options:[`precedes`,`proceeds`,`proceed`,`preceding`],correctAnswer:0,explanation:`「〜より前に来る」は precede（三単現 precedes）。`},{id:`q-pre-5`,question:`語尾が -ceed で正しく綴られる語はどれですか。`,options:[`preceed`,`receed`,`proceed`,`conceed`],correctAnswer:2,explanation:`-ceed で終わるのは proceed / exceed / succeed の3語だけ。precede・recede・concede は -cede です。`}]},{id:`except-expect`,title:`except と expect`,chapter:1,description:`品詞が違う。except は前置詞「〜を除いて」、expect は動詞「予期する」。役割で見分けます。`,content:`## 文中の役割（品詞）で分ける
+🎯 覚え方：**pre＝既に前にある（先行する）、pro＝これから前方へ動く（進む）**。`,keyPoints:[`precede（pre＝前に・-cede）＝〜より前に来る・先行する`,`proceed（pro＝前へ・-ceed）＝進む・続ける（proceed to / with 〜）`,`-ceed で終わるのは proceed / exceed / succeed の3語だけ`,`派生：precedent・precedence／procedure・process`],quiz:[{id:`q-pre-1`,question:`空所に入る適切な語はどれですか。「The ceremony was ( ) by a moment of silence.（式典の前に黙とうがあった）」`,options:[`preceded`,`proceeded`,`precedes`,`proceeding`],correctAnswer:0,explanation:`「〜の前に来る・先行する」は precede。pre（前に）が手がかり。`},{id:`q-pre-2`,question:`空所に入る適切な語はどれですか。「After a short break, we will ( ) with the meeting.（休憩後、会議を続けます）」`,options:[`precede`,`precedes`,`preceded`,`proceed`],correctAnswer:3,explanation:`「先へ進む・続ける」は proceed（pro＝前方へ）。`},{id:`q-pre-3`,question:`precede と proceed の見分け方として正しいものはどれですか。`,options:[`precede は前へ進む、proceed は前に来る`,`precede は前に位置する（先行）、proceed は前へ動く（進む）`,`どちらも「保険をかける」`,`どちらも名詞`],correctAnswer:1,explanation:`pre＝既に前にある（先行する）、pro＝これから前方へ動く（進む）。接頭辞で区別します。`},{id:`q-pre-4`,question:`「The introduction ( ) the main chapters.（序論が本編の章に先立つ）」空所に入る語はどれですか。`,options:[`precedes`,`proceeds`,`proceed`,`preceding`],correctAnswer:0,explanation:`「〜より前に来る」は precede（三単現 precedes）。`},{id:`q-pre-5`,question:`語尾が -ceed で正しく綴られる語はどれですか。`,options:[`preceed`,`receed`,`proceed`,`conceed`],correctAnswer:2,explanation:`-ceed で終わるのは proceed / exceed / succeed の3語だけ。precede・recede・concede は -cede です。`}]},{id:`except-expect`,title:`except と expect`,chapter:1,description:`品詞が違う。except は前置詞「〜を除いて」、expect は動詞「予期する」。役割で見分けます。`,content:`## 文中の役割（品詞）で分ける
 
 **品詞がそもそも違う**ので、文の中での役割で見分けます。
 
@@ -239,7 +239,7 @@ import{n as e,r as t,t as n}from"./icons-Co7Nt21q.js";import{n as r,t as i}from"
 
 ### 保険業界だけに残る例外
 
-イギリス英語には、生命保険を insurance でなく **life assurance** と呼ぶ古い慣習が残っています。Prudential Assurance のような社名にその名残があり、「人の生死という不確実な出来事に保証を与える」という発想から assure 系の語が選ばれました。一般の火災保険・自動車保険は今も insurance と呼ぶので、assurance が使われるのは生命保険という一分野に限られます。
+イギリス英語には、生命保険を **life assurance** と呼ぶ言い方があります。Prudential Assurance のような社名にも見られます。死亡のようにいつか必ず起こる出来事に備える終身型を assurance、起こるかどうか分からない出来事に備えるものを insurance と呼び分ける、と説明されます（実際には混ぜて使われることもあります）。火災保険や自動車保険は insurance です。
 
 rest assured that ~（〜だから安心してください）という決まり文句もよく使われ、ここでは assure の過去分詞 assured が形容詞として定着しています。You can rest assured that your data is safe. のように、動詞 assure と同じく人を安心させる文脈で登場します。
 
@@ -474,13 +474,13 @@ beside the point（的外れで）という言い方もよく使われ、こち�
 
 🎯 見分け方：「**目的にかなうか**（道具・条件）」なら suitable、「**その場・礼儀にかなうか**（服装・言動・状況）」なら appropriate。重なる場面も多いですが、社会的な“ふさわしさ”を問うなら appropriate が自然です。
 
-📖 appropriate は動詞で「（資金などを）充てる・私物化する」の意味もあります（発音も変わる）。3級〜2級では形容詞の使い分けをまず押さえれば十分です。
+📖 appropriate は動詞で「（資金などを）充てる・私物化する」の意味もあります（発音も変わる）。まずは形容詞の使い分けを押さえれば十分です。
 
 ### 否定形になると重みが変わる
 
 inappropriate は unsuitable より強い否定を含み、社会的な規範を破ったというニュアンスを帯びます。inappropriate behavior（不適切な言動）は職場でのハラスメントや礼を欠く行為を指すのに対し、unsuitable candidate（不向きな候補者）は単に条件に合わないという事実を述べているだけで、道徳的な非難は含みません。
 
-suitable は動詞 suit（似合う・都合がよい）と語根を共有しており、Does this time suit you?（この時間で都合はいいですか）のように suit 単独でも「合う」を表せます。appropriate にはこうした無接尾辞の動詞形が無く、形容詞のまま使うのが基本です。
+suitable は動詞 suit（似合う・都合がよい）と語根を共有しており、Does this time suit you?（この時間で都合はいいですか）のように suit 単独でも「合う」を表せます。appropriate にも同じ綴りの動詞がありますが、「充てる・私物化する」という別の意味で、「合う」という意味はありません。
 
 前置詞は suitable for（〜に適した）、appropriate for／to（〜にふさわしい）のどちらも取りますが、appropriate to は「その状況に固有の」というつながりをやや強く示すときに好まれます。
 
@@ -602,9 +602,9 @@ so to speak（いわば）という決まり文句は、比喩的な言い方を
 
 ⚠️ \`She said to me a lie.\` のように say と tell を取り違える誤りもあります。「うそをつく」は定型で **tell a lie**（say a lie とは言いません）。
 
-⚠️ \`I talked English with him.\` も定番の誤りです。言語名を直接とるのは **speak**（speak English）。talk は言語名を目的語にとりません。
+⚠️ \`I talked English with him.\` は不自然です。「彼と英語で話した」は **I talked with him in English.** か **I spoke English with him.** にします。talk Japanese のように talk が言語名をとる言い方もありますが、「英語を話せる」のような言語の能力は **speak**（speak English）で表します。
 
-🎯 判断の手順：目的語に**言語名**が来る→speak、**人**が直接来る→tell、**内容（that節）**だけ→say、**about / with** が続く会話→talk。`,keyPoints:[`say＝内容に焦点（say to 人。say 人 は不可）`,`tell＝人に伝える（tell 人 物／tell 人 to do）`,`talk＝自動詞（talk to/with, talk about）`,`speak＝言語を話す／speak to 人（ややフォーマル）`],quiz:[{id:`q-say-1`,question:`空所に入る適切な語はどれですか。「She ( ) me an interesting story.（私に面白い話をしてくれた）」`,options:[`said`,`talked`,`told`,`spoke`],correctAnswer:2,explanation:`後ろに人（me）＋内容（story）を直接とるのは tell。say me とは言えません。`},{id:`q-say-2`,question:`空所に入る適切な語はどれですか。「He ( ) that he would be late.（遅れると言った）」`,options:[`said`,`told`,`talked`,`spoke`],correctAnswer:0,explanation:`say (that) … で「言った内容」に焦点。that節をとり、人を直接とらない say が適切です。`},{id:`q-say-3`,question:`空所に入る適切な語はどれですか。「We ( ) about our holiday plans for an hour.（休暇の計画について1時間話した）」`,options:[`said`,`told`,`spoke about it to`,`talked`],correctAnswer:3,explanation:`talk about 〜（自動詞）で「〜について話す・会話する」。`},{id:`q-say-4`,question:`空所に入る適切な語はどれですか。「Can you ( ) French?（フランス語を話せますか）」`,options:[`say`,`tell`,`talk`,`speak`],correctAnswer:3,explanation:`「（言語を）話す」は speak。speak + 言語 の形です。`},{id:`q-say-5`,question:`say と tell の語法のちがいとして正しいものはどれですか。`,options:[`tell は後ろに人を直接とる（tell me）、say は人を直接とらない（say to me）`,`say は後ろに人を直接とる、tell は人を直接とらない`,`どちらも自動詞`,`どちらも言語名を目的語にする`],correctAnswer:0,explanation:`tell は tell + 人（tell me）、say は人を直接とらず say to 人。ここが定番の罠です。`}]},{id:`economic-economical`,title:`economic と economical`,chapter:3,description:`同じ語根で -ic か -ical か。economic は「経済の」、economical は「節約的・お得な」。`,content:`## どちらを使う？
+🎯 判断の手順：**言語の能力**を言う→speak、**人**が直接来る→tell、**内容（that節）**だけ→say、**about / with** が続く会話→talk。`,keyPoints:[`say＝内容に焦点（say to 人。say 人 は不可）`,`tell＝人に伝える（tell 人 物／tell 人 to do）`,`talk＝自動詞（talk to/with, talk about）`,`speak＝言語を話す／speak to 人（ややフォーマル）`],quiz:[{id:`q-say-1`,question:`空所に入る適切な語はどれですか。「She ( ) me an interesting story.（私に面白い話をしてくれた）」`,options:[`said`,`talked`,`told`,`spoke`],correctAnswer:2,explanation:`後ろに人（me）＋内容（story）を直接とるのは tell。say me とは言えません。`},{id:`q-say-2`,question:`空所に入る適切な語はどれですか。「He ( ) that he would be late.（遅れると言った）」`,options:[`said`,`told`,`talked`,`spoke`],correctAnswer:0,explanation:`say (that) … で「言った内容」に焦点。that節をとり、人を直接とらない say が適切です。`},{id:`q-say-3`,question:`空所に入る適切な語はどれですか。「We ( ) about our holiday plans for an hour.（休暇の計画について1時間話した）」`,options:[`said`,`told`,`spoke about it to`,`talked`],correctAnswer:3,explanation:`talk about 〜（自動詞）で「〜について話す・会話する」。`},{id:`q-say-4`,question:`空所に入る適切な語はどれですか。「Can you ( ) French?（フランス語を話せますか）」`,options:[`say`,`tell`,`talk`,`speak`],correctAnswer:3,explanation:`「（言語を）話す」は speak。speak + 言語 の形です。`},{id:`q-say-5`,question:`say と tell の語法のちがいとして正しいものはどれですか。`,options:[`tell は後ろに人を直接とる（tell me）、say は人を直接とらない（say to me）`,`say は後ろに人を直接とる、tell は人を直接とらない`,`どちらも自動詞`,`どちらも言語名を目的語にする`],correctAnswer:0,explanation:`tell は tell + 人（tell me）、say は人を直接とらず say to 人。ここが定番の罠です。`}]},{id:`economic-economical`,title:`economic と economical`,chapter:3,description:`同じ語根で -ic か -ical か。economic は「経済の」、economical は「節約的・お得な」。`,content:`## どちらを使う？
 
 語根は同じでも、**-ic** と **-ical** で意味が分かれます。
 
@@ -646,7 +646,7 @@ economical の対義語は uneconomical で、This car is uneconomical to run.�
 
 ### 冠詞にまで痕跡が残る語
 
-historic には an historic moment という古い言い方が今も残ります。h を発音しない話し方が主流だった時代の名残で、母音の前に付ける an が使われましたが、現在は h をはっきり発音するので a historic が標準です。historical にはこの古い慣習はほぼ見られません。
+historic には an historic moment という古い言い方が今も残ります。h を弱く発音する、あるいは発音しない話し方があった名残で、母音の前に付ける an が使われてきました。現在は h を発音して a historic とするのが一般的です。historical にも同じく an historical という言い方があります。
 
 作品のジャンルを表すときは historical のほうが定着しており、historical fiction（歴史小説）・historical drama（時代劇）のように「過去を舞台にした」という中立的な意味で使われます。historic fiction という言い方は一般的ではありません。
 
@@ -726,7 +726,7 @@ respectful の反対は disrespectful（失礼な）で、be disrespectful of so
 
 ### industry という名詞のほうが先に「勤勉」だった
 
-名詞 industry は元々「勤勉・精を出すこと」という意味で使われており、a man of industry（勤勉な人）のような言い方が古くからありました。「産業・製造業」という今よく使う意味は、工場が勤勉に稼働する様子から後に広がったもので、**industrious のほうが industry の古い意味に近い**という順序になっています。
+名詞 industry は元々「勤勉・精を出すこと」という意味で使われており、a man of industry（勤勉な人）のような言い方が古くからありました。「産業・製造業」という今よく使う意味は、こつこつ働くことから組織的な仕事や生産活動へと意味が広がったもので、**industrious のほうが industry の古い意味に近い**という順序になっています。
 
 イギリス英語では industrial action（労働争議・ストライキ）という言い方がよく使われ、take industrial action（争議行為に出る）のように使われます。この industrial は「工業の」という直訳では意味が通らず、労使関係という特定の文脈で覚える必要がある熟語です。
 
@@ -780,7 +780,7 @@ It was considerate of you to do ~（〜してくれるとは思いやりがあ�
 
 effective には「（規則・契約が）発効して」という意味もあり、effective from April 1（4月1日発効）・effective immediately（即時発効）のように使われます。この用法は結果の良し悪しでなく、**いつから有効になるか**という時期を示すもので、efficient には対応する使い方がありません。
 
-ビジネス用語では cost-effective（費用対効果が良い）が定着表現として広く使われますが、cost-efficient は日常的にはあまり使われません。費用の話をするときは、無駄のなさより「払った分に見合う結果が出るか」に焦点が置かれるため、effective 系の語のほうが好まれます。
+ビジネス用語では cost-effective（費用対効果が良い）が定着表現として広く使われます。cost-efficient（費用の無駄がない）という言い方もありますが、cost-effective のほうがよく使われます。
 
 効率を表す名詞 efficiency は物理学でも使われ、機関の効率を熱効率（thermal efficiency）と呼ぶように、エネルギーの入力に対する出力の比率という工学的な意味も持ちます。effectiveness にはこうした数値化された技術用語としての用法はありません。
 
@@ -806,7 +806,7 @@ effective には「（規則・契約が）発効して」という意味もあ�
 
 personnel はフランス語をそのまま取り入れた借用語で、後ろにアクセントが来るのもフランス語式の発音が残っているためです。personal は古くから英語に定着した形容詞で英語式に前アクセントになっており、綴りが一文字違うだけの2語が、実は取り込まれた時代も経路も別だったことになります。
 
-personnel は不可算名詞として扱われ、personnels という複数形は存在しません。military personnel（軍関係者）・medical personnel（医療従事者）のように「〜に従事する人々全体」を指す集合名詞として使われます。
+personnel は「職員たち」の意味では複数扱いの集合名詞で、ふつう personnels という形にはしません（人事部の意味では単数扱いもされます）。military personnel（軍関係者）・medical personnel（医療従事者）のように「〜に従事する人々全体」を指す集合名詞として使われます。
 
 かつては人事部を Personnel Department と呼びましたが、現在は Human Resources（HR）という呼び方が主流になっています。personnel file（人事記録）・personnel management（人事管理）のような複合語には今も personnel が残っていますが、部署名としては HR に置き換わりつつあります。
 
@@ -856,12 +856,9 @@ complain には complain of ~（〜を訴える）という語法もあり、He 
 
 🎯 接尾辞で覚える：**-ative＝（想像する）能力がある（豊か）**、**-ary＝実在しない（架空）**、**-able＝（想像）できる**。
 
-### imaginable は名詞のあとに置かれることが多い
-
-imaginable は every imaginable excuse（考えうる限りのあらゆる言い訳）のように、修飾する名詞の後ろに置かれる語順が定番です。imaginative・imaginary が名詞の前に来る普通の形容詞なのに対し、imaginable は every・any・the best など**最上級や全称の語と組んで名詞の直後に付く**という独特の使われ方をします。
-
-数学の imaginary number（虚数）は、実際に存在しない値という意味から転用された専門用語で、architecture（建築）のimaginative designと同じ語根から出ながら、日常の「空想」とはかけ離れた分野で使われています。
-
+### imaginable は every や最上級と組む
+imaginable は every や最上級と組んで「考えられる限りの」と強調するのが定番です。every imaginable excuse（考えうる限りのあらゆる言い訳）のように名詞の前にも、the best solution imaginable（考えうる最高の解決策）のように名詞のあとにも置けます。
+imaginary は数学の imaginary number（虚数）のように、専門用語にも使われます。
 imaginative の対義語 unimaginative（発想が乏しい）は創作物や企画への評価によく使われ、an unimaginative solution（ありきたりな解決策）のように新しさの欠如を指摘する場面で登場します。
 
 ### よくある誤用
@@ -888,7 +885,7 @@ imaginative の対義語 unimaginative（発想が乏しい）は創作物や企
 
 会話では I literally died laughing.（笑い死ぬかと思った）のように、literally が誇張の強調語として使われることがあります。実際には死んでいないので本来の「文字どおり」とは矛盾しますが、この用法は広く定着しており、辞書にも口語的用法として記載されています。
 
-literate は identity のように -cy を付けて名詞化でき、literacy（識字・読み書き能力）に加え、computer-literate（パソコンに強い）・media-literate（メディアを読み解く力がある）のように**特定分野への精通**を表す複合語にも広がっています。この拡張用法は literal・literary には見られません。
+literate の名詞形は literacy（識字・読み書き能力）です。また、computer-literate（パソコンに強い）・media-literate（メディアを読み解く力がある）のように**特定分野への精通**を表す複合語にも広がっています。この拡張用法は literal・literary には見られません。
 
 反対語はそれぞれ形が違い、literate の反対は illiterate（読み書きができない）、literal の反対は figurative（比喩的な）で、否定の接頭辞を付ける illiterate とは作り方が異なります。
 
@@ -1486,7 +1483,7 @@ eat crow（自分の非を認めて屈辱を味わう）は、カラスが不味
 
 ### quite は修飾する形容詞によって強さが変わる
 
-quite good（まあまあ良い）のように、程度に幅のある形容詞の前では quite は「そこそこ・まずまず」という控えめな意味になります。ところが quite amazing（実に素晴らしい）・quite impossible（まったく不可能）のように、程度に幅のない極端な形容詞の前では、quite は逆に「完全に・まったく」という強い意味に変わります。
+quite good（イギリス英語で「まあまあ良い」。アメリカ英語では「かなり良い」）のように、程度に幅のある形容詞の前では quite は「そこそこ・まずまず」という控えめな意味になります。ところが quite amazing（実に素晴らしい）・quite impossible（まったく不可能）のように、程度に幅のない極端な形容詞の前では、quite は逆に「完全に・まったく」という強い意味に変わります。
 
 この違いは日本語の「かなり」だけでは訳しきれないので、修飾している形容詞が**段階的に変化しうる語か、それとも極端で二択の語か**を見て強さを判断する必要があります。
 
@@ -1522,7 +1519,7 @@ then には the then president（当時の大統領）のように、名詞の�
 
 ⚠️ \`We finished dinner, than we watched a movie.\`（誤）。「それから」という時の順序を表す語は **then**。than は比較「〜より」を表す語で、比較級を伴わない場面では使いません。
 
-⚠️ \`She runs faster then her older brother.\`（誤）。「〜より」という比較を表す語は **than**。then は「そのとき・それから」を表す語なので、比較級のあとには使えません。`,keyPoints:[`than /ðæn/＝比較「〜より」（比較級とセット）`,`then /ðen/＝「そのとき・それから・それなら」（時・順序・帰結）`,`母音 a（than）と e（then）の一字違い`],quiz:[{id:`q-than-1`,question:`空所に入る適切な語はどれですか。「This book is more useful ( ) that one.（この本はあの本より役に立つ）」`,options:[`then`,`that`,`than`,`thin`],correctAnswer:2,explanation:`比較「〜より」は than。more とセットです。`},{id:`q-than-2`,question:`空所に入る適切な語はどれですか。「First mix the flour, ( ) add the eggs.（まず粉を混ぜ、それから卵を加える）」`,options:[`then`,`than`,`that`,`than`],correctAnswer:0,explanation:`順序「それから」は then です。`},{id:`q-than-3`,question:`比較級とともに使い「〜より」を表すのはどちらですか。`,options:[`than`,`then`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`比較の「〜より」は than。then は時・順序を表します。`},{id:`q-than-4`,question:`空所に入る適切な語はどれですか。「If it rains, ( ) we will stay home.（雨なら、そのときは家にいる）」`,options:[`then`,`than`,`that`,`than`],correctAnswer:0,explanation:`条件の帰結「そのときは・それなら」は then です。`},{id:`q-than-5`,question:`空所に入る適切な語はどれですか。「He runs faster ( ) I do.（彼は私より速く走る）」`,options:[`then`,`that`,`than`,`thin`],correctAnswer:2,explanation:`faster（比較級）とともに「〜より」は than です。`}]},{id:`fewer-less`,title:`fewer と less`,chapter:2,description:`「より少ない」の使い分け。fewer は数えられる名詞（可算・複数）、less は数えられない名詞（不可算・量）に使う。`,content:`## 数えられるかどうかで見分ける
+⚠️ \`She runs faster then her older brother.\`（誤）。「〜より」という比較を表す語は **than**。then は「そのとき・それから」を表す語なので、比較級のあとには使えません。`,keyPoints:[`than /ðæn/＝比較「〜より」（比較級とセット）`,`then /ðen/＝「そのとき・それから・それなら」（時・順序・帰結）`,`母音 a（than）と e（then）の一字違い`],quiz:[{id:`q-than-1`,question:`空所に入る適切な語はどれですか。「This book is more useful ( ) that one.（この本はあの本より役に立つ）」`,options:[`then`,`that`,`than`,`thin`],correctAnswer:2,explanation:`比較「〜より」は than。more とセットです。`},{id:`q-than-2`,question:`空所に入る適切な語はどれですか。「First mix the flour, ( ) add the eggs.（まず粉を混ぜ、それから卵を加える）」`,options:[`then`,`than`,`that`,`thin`],correctAnswer:0,explanation:`順序「それから」は then です。`},{id:`q-than-3`,question:`比較級とともに使い「〜より」を表すのはどちらですか。`,options:[`than`,`then`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`比較の「〜より」は than。then は時・順序を表します。`},{id:`q-than-4`,question:`空所に入る適切な語はどれですか。「If it rains, ( ) we will stay home.（雨なら、そのときは家にいる）」`,options:[`then`,`than`,`that`,`thin`],correctAnswer:0,explanation:`条件の帰結「そのときは・それなら」は then です。`},{id:`q-than-5`,question:`空所に入る適切な語はどれですか。「He runs faster ( ) I do.（彼は私より速く走る）」`,options:[`then`,`that`,`than`,`thin`],correctAnswer:2,explanation:`faster（比較級）とともに「〜より」は than です。`}]},{id:`fewer-less`,title:`fewer と less`,chapter:2,description:`「より少ない」の使い分け。fewer は数えられる名詞（可算・複数）、less は数えられない名詞（不可算・量）に使う。`,content:`## 数えられるかどうかで見分ける
 
 どちらも「**より少ない**」ですが、**後ろの名詞が可算か不可算か**で使い分けます。
 
@@ -1871,7 +1868,7 @@ angle はラテン語 angulus（角・曲がり角）に由来し、体の「曲
 | thr**ough** | /θruː/ | 前置詞：〜を通って | We walked **through** the park.（公園を通り抜けた） |
 | th**orough** | /ˈθʌrə/ | 形容詞：徹底的な | She did a **thorough** cleaning.（彼女は徹底的に掃除した） |
 
-🎯 覚え方：**through は「スルー」＝通り抜ける前置詞**。thorough は tho-rough で o がふたつ、「（ろくろく＝徹底して）」と形容詞。名詞を修飾していれば thorough。
+🎯 覚え方：**through は「スルー」＝通り抜ける前置詞**。thorough は o がふたつの「徹底的な」という形容詞で、名詞を修飾していれば thorough。
 
 ### through には形容詞の用法もある
 
@@ -2119,7 +2116,7 @@ diary はラテン語 diarium（一日の記録）、さらに dies（日）に�
 
 ⚠️ \`I'm allergic to diary products.\`（誤）。「乳製品」は **dairy**。diary は「日記・予定帳」で、乳製品の意味はありません。
 
-⚠️ \`She keeps a dairy and writes in it every night.\`（誤）。「日記」は **diary**。dairy は酪農・乳製品の語なので、書き留める話には使えません。`,keyPoints:[`diary /ˈdaɪəri/＝日記（day の記録）`,`dairy /ˈdɛəri/＝乳製品・酪農`,`中ほどの ai（diary）と ir（dairy）が逆`],quiz:[{id:`q-diary-1`,question:`空所に入る適切な語はどれですか。「I keep a ( ) to record my thoughts.（考えを記録するため日記をつけている）」`,options:[`dairy`,`daily`,`diary`,`dially`],correctAnswer:2,explanation:`「日記」は diary /ˈdaɪəri/ です。`},{id:`q-diary-2`,question:`「乳製品・酪農」という意味の語はどれですか。`,options:[`diary`,`daily`,`dairy`,`dairyy`],correctAnswer:2,explanation:`「乳製品・酪農」は dairy /ˈdɛəri/ です。`},{id:`q-diary-3`,question:`空所に入る適切な語はどれですか。「The ( ) farm produces fresh milk.（その酪農場は新鮮な牛乳を出す）」`,options:[`diary`,`daily`,`dairy`,`diare`],correctAnswer:2,explanation:`「酪農（場）」は dairy farm です。`},{id:`q-diary-4`,question:`3音節（ダイアリー）で「日記」を意味するのはどちらですか。`,options:[`diary`,`dairy`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`diary /ˈdaɪəri/（3音節）＝日記。dairy は2音節で乳製品です。`},{id:`q-diary-5`,question:`空所に入る適切な語はどれですか。「Write the meeting time in your ( ).（会議の時間を予定帳に書いて）」`,options:[`dairy`,`daily`,`diary`,`diarry`],correctAnswer:2,explanation:`「予定帳・日記」は diary です。`}]},{id:`council-counsel`,title:`council と counsel`,chapter:1,description:`同音 /ˈkaʊnsəl/。council「評議会・議会」（名詞）、counsel「助言（する）・弁護人」（名詞・動詞）。`,content:`## 品詞・意味で見分ける
+⚠️ \`She keeps a dairy and writes in it every night.\`（誤）。「日記」は **diary**。dairy は酪農・乳製品の語なので、書き留める話には使えません。`,keyPoints:[`diary /ˈdaɪəri/＝日記（day の記録）`,`dairy /ˈdɛəri/＝乳製品・酪農`,`中ほどの ai（diary）と ir（dairy）が逆`],quiz:[{id:`q-diary-1`,question:`空所に入る適切な語はどれですか。「I keep a ( ) to record my thoughts.（考えを記録するため日記をつけている）」`,options:[`dairy`,`daily`,`diary`,`dially`],correctAnswer:2,explanation:`「日記」は diary /ˈdaɪəri/ です。`},{id:`q-diary-2`,question:`「乳製品・酪農」という意味の語はどれですか。`,options:[`diary`,`daily`,`dairy`,`daisy`],correctAnswer:2,explanation:`「乳製品・酪農」は dairy /ˈdɛəri/ です。`},{id:`q-diary-3`,question:`空所に入る適切な語はどれですか。「The ( ) farm produces fresh milk.（その酪農場は新鮮な牛乳を出す）」`,options:[`diary`,`daily`,`dairy`,`diare`],correctAnswer:2,explanation:`「酪農（場）」は dairy farm です。`},{id:`q-diary-4`,question:`3音節（ダイアリー）で「日記」を意味するのはどちらですか。`,options:[`diary`,`dairy`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`diary /ˈdaɪəri/（3音節）＝日記。dairy は2音節で乳製品です。`},{id:`q-diary-5`,question:`空所に入る適切な語はどれですか。「Write the meeting time in your ( ).（会議の時間を予定帳に書いて）」`,options:[`dairy`,`daily`,`diary`,`diarry`],correctAnswer:2,explanation:`「予定帳・日記」は diary です。`}]},{id:`council-counsel`,title:`council と counsel`,chapter:1,description:`同音 /ˈkaʊnsəl/。council「評議会・議会」（名詞）、counsel「助言（する）・弁護人」（名詞・動詞）。`,content:`## 品詞・意味で見分ける
 
 **council と counsel はほぼ同じ発音 /ˈkaʊnsəl/**。末尾 **-cil と -sel**、意味で決めます。
 
@@ -2137,9 +2134,9 @@ diary はラテン語 diarium（一日の記録）、さらに dies（日）に�
 
 法廷では counsel for the defense（弁護側代理人）・counsel for the prosecution（検察側代理人）のように、counsel が弁護士団を集合的に指す硬い表現として使われます。councilにはこの法廷用語としての意味はありません。
 
-council のメンバーは councillor（議員・評議員）と綴り、counsel から相談を受ける counselor（カウンセラー・相談員）とは l の数（councillor は l がふたつ、counselor は l がひとつ）で見分けられます。
+council のメンバーは councillor（米式は councilor、議員）、相談に乗る人は counselor（英式は counsellor、カウンセラー）です。l の数は英米で変わるので、見分けるときは coun のあとが **cil** か **sel** かを見ます。
 
-さらに紛らわしい同音語として consul（領事）があり、外国に駐在してその国との外交・領事業務を行う公務員を指します。council（議会）・counsel（助言）・consul（領事）は発音がほぼ同じ三つ子で、文脈の話題（自治体か、助言か、外交か）でしか判別できません。
+綴りの似た語に consul（領事）があります。外国に駐在して領事業務を行う公務員のことで、発音は /ˈkɒnsəl/（米 /ˈkɑːnsəl/）と、council・counsel とは母音が違います。
 
 ### よくある誤用
 
@@ -2223,7 +2220,7 @@ study は「勉強する」という**過程**、learn は「身につく」と�
 
 一台の車に 300 万円という数字がついているとき、店から見ればそれは price です。値札に書かれ、交渉して上下する数字を指します。同じ車を買う側から見ると、300 万円は cost になります。自分の側から出ていくもの、という視点です。
 
-この「出ていくもの」はお金に限りません。cost は時間や健康や人間関係にも使えます。at the cost of one's health なら健康を引き換えにした、という意味で、ここに price は入りません。逆に at any price は「いくら払ってでも」から転じて、犠牲をいとわない決意を表します。**視点がどちら側にあるか**を見れば、慣用句もつながって覚えられます。
+この「出ていくもの」はお金に限りません。cost は時間や健康や人間関係にも使えます。at the cost of one's health なら健康を引き換えにした、という意味です。price を使った at the price of 〜 という言い方もあります。逆に at any price は「いくら払ってでも」から転じて、犠牲をいとわない決意を表します。**視点がどちら側にあるか**を見れば、慣用句もつながって覚えられます。
 
 動詞になると差はもっとはっきりします。This car costs 3 million yen とは言えますが、prices は「値をつける」という別の動作です。
 
@@ -2231,7 +2228,7 @@ study は「勉強する」という**過程**、learn は「身につく」と�
 
 ⚠️ \`This trip will price us a lot of money.\`（誤）。「（金額が）かかる」という動詞は **cost**。price は「値をつける」という別の動作を表すので、「費用がかかる」の意味では使えません。
 
-⚠️ \`The cost of this bag is written on the tag.\`（誤・不自然）。値札に書かれた「売値」は **price**。cost は買う側から見た「かかる費用」を表す語なので、値札の表示にはpriceが自然です。`,keyPoints:[`price＝名詞「価格・売値（値札の値段）」。at any price/a price tag`,`cost＝名詞「費用」／動詞「（金額が）かかる」（cost-cost-cost）。at the cost of/cost-effective`,`「〜かかる」と動詞なら cost`],quiz:[{id:`q-price-1`,question:`空所に入る適切な語はどれですか。「How much does this ( )?（これはいくらかかりますか）」`,options:[`cost`,`price`,`prices`,`costly`],correctAnswer:0,explanation:`「（金額が）かかる」は動詞 cost です。`},{id:`q-price-2`,question:`空所に入る適切な語はどれですか。「The ( ) of oil is rising.（石油の価格が上がっている）」`,options:[`price`,`cost`,`costs`,`priced`],correctAnswer:0,explanation:`「価格・売値」は名詞 price です。`},{id:`q-price-3`,question:`動詞で「（金額が）かかる」を表すのはどちらですか。`,options:[`cost`,`price`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`It costs ... のように動詞で使うのは cost です。`},{id:`q-price-4`,question:`cost の活用として正しいものはどれですか。`,options:[`cost-costed-costed`,`cost-cost-cost`,`cost-costs-cost`,`cost-cast-cost`],correctAnswer:1,explanation:`（金額がかかる意味の）cost は cost-cost-cost です。`},{id:`q-price-5`,question:`空所に入る適切な語はどれですか。「They lowered the ( ) to attract buyers.（買い手を引き込むため値段を下げた）」`,options:[`price`,`cost`,`costs`,`costly`],correctAnswer:0,explanation:`売り手がつける「売値」は price です。`}]},{id:`travel-trip-journey`,title:`travel と trip と journey`,chapter:2,description:`「旅」の3語。travel は移動全般（動詞・不可算）、trip は往復の（短い）旅行、journey は（長い）片道の道のり。`,content:`## 数えられるか・往復かで見分ける
+⚠️ \`The cost of this bag is written on the tag.\`（誤・不自然）。値札に書かれた「売値」は **price**。cost は買う側から見た「かかる費用」を表す語なので、値札の表示にはpriceが自然です。`,keyPoints:[`price＝名詞「価格・売値（値札の値段）」。at any price/a price tag`,`cost＝名詞「費用」／動詞「（金額が）かかる」（cost-cost-cost）。at the cost of/cost-effective`,`「〜かかる」と動詞なら cost`],quiz:[{id:`q-price-1`,question:`空所に入る適切な語はどれですか。「How much does this ( )?（これはいくらかかりますか）」`,options:[`cost`,`price`,`prices`,`costly`],correctAnswer:0,explanation:`「（金額が）かかる」は動詞 cost です。`},{id:`q-price-2`,question:`空所に入る適切な語はどれですか。「The ( ) on the tag says 50 dollars.（値札の価格は50ドルだ）」`,options:[`price`,`cost`,`costs`,`priced`],correctAnswer:0,explanation:`値札に書かれた「価格・売値」は名詞 price です。`},{id:`q-price-3`,question:`動詞で「（金額が）かかる」を表すのはどちらですか。`,options:[`cost`,`price`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`It costs ... のように動詞で使うのは cost です。`},{id:`q-price-4`,question:`cost の活用として正しいものはどれですか。`,options:[`cost-costed-costed`,`cost-cost-cost`,`cost-costs-cost`,`cost-cast-cost`],correctAnswer:1,explanation:`（金額がかかる意味の）cost は cost-cost-cost です。`},{id:`q-price-5`,question:`空所に入る適切な語はどれですか。「The seller lowered the asking ( ).（売り手は希望価格を下げた）」`,options:[`price`,`cost`,`costs`,`costly`],correctAnswer:0,explanation:`asking price で「売り手の希望価格」。売り手がつける値は price です。`}]},{id:`travel-trip-journey`,title:`travel と trip と journey`,chapter:2,description:`「旅」の3語。travel は移動全般（動詞・不可算）、trip は往復の（短い）旅行、journey は（長い）片道の道のり。`,content:`## 数えられるか・往復かで見分ける
 
 いずれも「旅・移動」ですが、使い方が分かれます。
 
@@ -2249,7 +2246,7 @@ study は「勉強する」という**過程**、learn は「身につく」と�
 
 ### travel の語源は拷問器具 tripalium に遡る
 
-travel は元をたどると古フランス語 travail（労苦・苦しい努力）に由来し、さらにラテン語 tripalium（三本の杭からなる拷問具）にまで遡る。中世の移動が命がけの苦難を伴ったことが、この語の成立に影を落としている。日常語の travel からは想像しにくいが、travail（産みの苦しみ・激しい労苦）は今も英語に残る同根語である。
+travel は元をたどると古フランス語 travail（労苦・苦しい努力）に由来し、さらにラテン語 tripalium（三本の杭からなる拷問具）にまで遡るとされる。中世の移動が命がけの苦難を伴ったことが、この語の成立に影を落としている。日常語の travel からは想像しにくいが、travail（産みの苦しみ・激しい労苦）は今も英語に残る同根語である。
 
 ### journey はフランス語で「一日分の道のり」
 
@@ -2315,9 +2312,8 @@ succeed には「成功する」と「後を継ぐ」という二つの意味が
 
 SF作品で頻出する「並行世界」は、アメリカ英語では alternate universe、イギリス英語では alternative universe と表記が割れる。アメリカ英語では alternate が alternative の意味領域に踏み込んで使われる場面が多く、両語の境界がイギリス英語ほど厳密でないことを示す一例である。
 
-### 語源：alter「二つのうちの他方」から分かれた歴史
-
-どちらの語もラテン語 alter（二つのうちの他方）に由来する。alternate は「交互に行う」を意味する alternare から中英語期に借用され、「一つおきに起こる」という周期的な意味を保持した。一方 alternative は16世紀に「二つの選択肢の間で選ぶ」という意味を表すために新しく作られた語で、alternate よりも遅れて英語に定着した。
+### 語源はどちらもラテン語 alter
+どちらの語もラテン語 alter（二つのうちの他方）にさかのぼります。alternate は「交互に行う」を意味するラテン語 alternare から来ていて、「一つおきに起こる」という意味を保っています。alternative は「二つのうちのどちらか」を表し、英語では16世紀から使われています。
 
 ### よくある誤用
 
@@ -2497,7 +2493,7 @@ third・fourth・fifth と序数を並べたとき、そこに forth が並ぶ�
 
 ⚠️ \`Engineers worked for months to device a solution to the power problem.\`（誤）。「考案する」という動詞は **devise**（-se、/z/）。device は名詞「装置・工夫」を表す語なので、動詞の位置には使えません。
 
-⚠️ \`She bought a new devise to monitor her sleep patterns.\`（誤）。「装置・機器」という名詞は **device**（-ce、/s/）。devise は動詞「考案する」を表す語なので、名詞の位置には使えません。`,keyPoints:[`device /dɪˈvaɪs/＝名詞「装置・機器」（-ce、/s/）`,`devise /dɪˈvaɪz/＝動詞「考案する」（-se、/z/）`,`advice/advise と同じ -ce 名詞／-se 動詞`],quiz:[{id:`q-device-1`,question:`空所に入る適切な語はどれですか。「Engineers ( ) a way to save energy.（技術者は省エネの方法を考案した）」`,options:[`device`,`deviced`,`devices`,`devise`],correctAnswer:3,explanation:`動詞「考案する」は devise です。`},{id:`q-device-2`,question:`「装置・機器」という意味の名詞はどれですか。`,options:[`devise`,`devices'`,`device`,`devising`],correctAnswer:2,explanation:`名詞「装置」は device /dɪˈvaɪs/ です。`},{id:`q-device-3`,question:`空所に入る適切な語はどれですか。「A smartphone is a useful ( ).（スマホは便利な機器だ）」`,options:[`devise`,`devised`,`device`,`devising`],correctAnswer:2,explanation:`名詞「機器・装置」は device です。`},{id:`q-device-4`,question:`語尾が濁る音 /z/ で、動詞「考案する」なのはどちらですか。`,options:[`device`,`devise`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`devise /dɪˈvaɪz/（動詞）。device /dɪˈvaɪs/（名詞）です。`},{id:`q-device-5`,question:`空所に入る適切な語はどれですか。「She ( ) a clever system for sorting mail.（彼女は郵便を仕分ける巧みな仕組みを考え出した）」`,options:[`device`,`devices`,`devicing`,`devised`],correctAnswer:3,explanation:`動詞 devise の過去 devised「考案した」です。`}]},{id:`breath-breathe`,title:`breath と breathe`,chapter:3,description:`名詞と動詞。breath /brɛθ/「息」（名詞）、breathe /briːð/「呼吸する」（動詞）。母音と語尾の音が違う。`,content:`## 品詞と発音で見分ける
+⚠️ \`She bought a new devise to monitor her sleep patterns.\`（誤）。「装置・機器」という名詞は **device**（-ce、/s/）。devise は動詞「考案する」を表す語なので、名詞の位置には使えません。`,keyPoints:[`device /dɪˈvaɪs/＝名詞「装置・機器」（-ce、/s/）`,`devise /dɪˈvaɪz/＝動詞「考案する」（-se、/z/）`,`advice/advise と同じ -ce 名詞／-se 動詞`],quiz:[{id:`q-device-1`,question:`空所に入る適切な語はどれですか。「Engineers ( ) a way to save energy.（技術者は省エネの方法を考案した）」`,options:[`device`,`deviced`,`devices`,`devise`],correctAnswer:3,explanation:`動詞「考案する」は devise です。`},{id:`q-device-2`,question:`「装置・機器」という意味の名詞はどれですか。`,options:[`devise`,`devised`,`device`,`devising`],correctAnswer:2,explanation:`名詞「装置」は device /dɪˈvaɪs/ です。`},{id:`q-device-3`,question:`空所に入る適切な語はどれですか。「A smartphone is a useful ( ).（スマホは便利な機器だ）」`,options:[`devise`,`devised`,`device`,`devising`],correctAnswer:2,explanation:`名詞「機器・装置」は device です。`},{id:`q-device-4`,question:`語尾が濁る音 /z/ で、動詞「考案する」なのはどちらですか。`,options:[`device`,`devise`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`devise /dɪˈvaɪz/（動詞）。device /dɪˈvaɪs/（名詞）です。`},{id:`q-device-5`,question:`空所に入る適切な語はどれですか。「She ( ) a clever system for sorting mail.（彼女は郵便を仕分ける巧みな仕組みを考え出した）」`,options:[`device`,`devices`,`devicing`,`devised`],correctAnswer:3,explanation:`動詞 devise の過去 devised「考案した」です。`}]},{id:`breath-breathe`,title:`breath と breathe`,chapter:3,description:`名詞と動詞。breath /brɛθ/「息」（名詞）、breathe /briːð/「呼吸する」（動詞）。母音と語尾の音が違う。`,content:`## 品詞と発音で見分ける
 
 **e のあるなし（breath / breathe）** で名詞・動詞が分かれ、発音も変わります。
 
@@ -3093,9 +3089,9 @@ success 自体は名詞専用で、形容詞として「成功した」を表し
 
 ### よくある誤用
 
-⚠️ \`After years of hard work, he finally succeeded a successful business.\`（誤）。「成功する」は動詞 **succeed**（succeed in doing）。success は名詞「成功」を表す語なので、動詞の位置に置くことはできません。
+⚠️ \`After years of hard work, he finally success in starting his own business.\`（誤）。「成功する」は動詞 **succeed**（succeed in doing）。success は名詞「成功」を表す語なので、動詞の位置に置くことはできません。
 
-⚠️ \`The new product was a great succeed for the company this year.\`（誤）。「成功（という結果・状態）」は名詞 **success**。succeed は動詞「成功する」を表す語なので、a のあとの名詞の位置には使えません。`,keyPoints:[`success /səkˈsɛs/＝名詞「成功」（形容詞は successful）`,`succeed /səkˈsiːd/＝動詞「成功する・後を継ぐ」`,`succeed in doing で「〜に成功する」`],quiz:[{id:`q-success-1`,question:`空所に入る適切な語はどれですか。「If you keep trying, you will ( ).（努力を続ければ成功する）」`,options:[`success`,`successful`,`succeeds'`,`succeed`],correctAnswer:3,explanation:`動詞「成功する」は succeed です。`},{id:`q-success-2`,question:`「成功」という意味の名詞はどれですか。`,options:[`succeed`,`successful`,`succeeding`,`success`],correctAnswer:3,explanation:`名詞「成功」は success /səkˈsɛs/ です。`},{id:`q-success-3`,question:`空所に入る適切な語はどれですか。「Her business was a big ( ).（彼女の事業は大きな成功だった）」`,options:[`succeed`,`successful`,`succeeded`,`success`],correctAnswer:3,explanation:`名詞「成功」は success です。`},{id:`q-success-4`,question:`動詞「成功する・後を継ぐ」を表すのはどちらですか。`,options:[`success`,`succeed`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`動詞は succeed。success は名詞です。`},{id:`q-success-5`,question:`空所に入る適切な語はどれですか。「They ( ) in reducing costs.（彼らはコスト削減に成功した）」`,options:[`success`,`successful`,`successes`,`succeeded`],correctAnswer:3,explanation:`succeed in doing「〜に成功する」の過去 succeeded です。`}]},{id:`farther-further`,title:`farther と further`,chapter:2,description:`farther は主に「（物理的な距離）より遠く」、further は「（程度・追加）さらに」＋距離にも使える。`,content:`## 距離か、程度・追加かで見分ける
+⚠️ \`The new product was a great succeed for the company this year.\`（誤）。「成功（という結果・状態）」は名詞 **success**。succeed は動詞「成功する」を表す語なので、a のあとの名詞の位置には使えません。`,keyPoints:[`success /səkˈsɛs/＝名詞「成功」（形容詞は successful）`,`succeed /səkˈsiːd/＝動詞「成功する・後を継ぐ」`,`succeed in doing で「〜に成功する」`],quiz:[{id:`q-success-1`,question:`空所に入る適切な語はどれですか。「If you keep trying, you will ( ).（努力を続ければ成功する）」`,options:[`success`,`successful`,`successfully`,`succeed`],correctAnswer:3,explanation:`動詞「成功する」は succeed です。`},{id:`q-success-2`,question:`「成功」という意味の名詞はどれですか。`,options:[`succeed`,`successful`,`succeeding`,`success`],correctAnswer:3,explanation:`名詞「成功」は success /səkˈsɛs/ です。`},{id:`q-success-3`,question:`空所に入る適切な語はどれですか。「Her business was a big ( ).（彼女の事業は大きな成功だった）」`,options:[`succeed`,`successful`,`succeeded`,`success`],correctAnswer:3,explanation:`名詞「成功」は success です。`},{id:`q-success-4`,question:`動詞「成功する・後を継ぐ」を表すのはどちらですか。`,options:[`success`,`succeed`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`動詞は succeed。success は名詞です。`},{id:`q-success-5`,question:`空所に入る適切な語はどれですか。「They ( ) in reducing costs.（彼らはコスト削減に成功した）」`,options:[`success`,`successful`,`successes`,`succeeded`],correctAnswer:3,explanation:`succeed in doing「〜に成功する」の過去 succeeded です。`}]},{id:`farther-further`,title:`farther と further`,chapter:2,description:`farther は主に「（物理的な距離）より遠く」、further は「（程度・追加）さらに」＋距離にも使える。`,content:`## 距離か、程度・追加かで見分ける
 
 どちらも far の比較級ですが、使い分けの目安があります。
 
@@ -3125,7 +3121,7 @@ further には動詞の用法があり、further your career（キャリアを�
 
 ⚠️ \`We need farther information before we make a decision.\`（誤・不自然）。「さらなる（情報・程度）」は **further**。farther は主に物理的な距離に使う語なので、情報のような抽象的な対象には合いません。
 
-⚠️ \`He wants to farther his career by studying abroad.\`（誤）。「（キャリアなどを）促進する」という動詞は **further**。farther には動詞の用法が無いので、この意味では使えません。`,keyPoints:[`farther＝主に物理的な距離「より遠くに」`,`further＝程度・追加「さらに・追加の」（距離にも可）`,`抽象的な「これ以上」は further`],quiz:[{id:`q-farther-1`,question:`空所に入る適切な語はどれですか。「If you have any ( ) questions, please ask.（さらに質問があれば聞いて）」`,options:[`farther`,`further`,`far`,`farthest`],correctAnswer:1,explanation:`「追加の・さらなる（質問）」は further です。`},{id:`q-farther-2`,question:`主に「（物理的に）より遠く」を表すのはどちらですか。`,options:[`further`,`farther`,`どちらも同じ`,`どちらも違う`],correctAnswer:1,explanation:`物理的な距離は farther（far が入る）が基本です。`},{id:`q-farther-3`,question:`空所に入る適切な語はどれですか。「We can't walk any ( ); I'm exhausted.（もうこれ以上歩けない、へとへとだ）」`,options:[`further`,`far`,`furthest`,`farther`],correctAnswer:3,explanation:`物理的な距離「これ以上遠く」は farther が自然です（further も可）。`},{id:`q-farther-4`,question:`空所に入る適切な語はどれですか。「The matter needs ( ) discussion.（その件はさらなる議論が必要だ）」`,options:[`farther`,`further`,`far`,`farthest`],correctAnswer:1,explanation:`抽象的な「さらなる（議論）」は further です。`},{id:`q-farther-5`,question:`「さらに・追加の（程度）」に使うのはどちらですか。`,options:[`farther`,`further`,`どちらも同じ`,`どちらも違う`],correctAnswer:1,explanation:`程度・追加は further。物理的距離は farther が基本です。`}]},{id:`reach-arrive`,title:`reach と arrive`,chapter:2,description:`自動詞か他動詞か。reach は他動詞で「（場所）に着く」（reach + 場所）、arrive は自動詞で at/in を伴う（arrive at/in）。`,content:`## 前置詞が要るかどうかで見分ける
+⚠️ \`He wants to farther his career by studying abroad.\`（誤）。「（キャリアなどを）促進する」という動詞は **further**。farther には動詞の用法が無いので、この意味では使えません。`,keyPoints:[`farther＝主に物理的な距離「より遠くに」`,`further＝程度・追加「さらに・追加の」（距離にも可）`,`抽象的な「これ以上」は further`],quiz:[{id:`q-farther-1`,question:`空所に入る適切な語はどれですか。「If you have any ( ) questions, please ask.（さらに質問があれば聞いて）」`,options:[`farther`,`further`,`far`,`farthest`],correctAnswer:1,explanation:`「追加の・さらなる（質問）」は further です。`},{id:`q-farther-2`,question:`主に「（物理的に）より遠く」を表すのはどちらですか。`,options:[`further`,`farther`,`どちらも同じ`,`どちらも違う`],correctAnswer:1,explanation:`物理的な距離は farther（far が入る）が基本です。`},{id:`q-farther-3`,question:`空所に入る適切な語はどれですか。「We can't walk any ( ); I'm exhausted.（もうこれ以上歩けない、へとへとだ）」`,options:[`farthest`,`far`,`furthest`,`farther`],correctAnswer:3,explanation:`「これ以上遠く」という比較級が必要です。farther が物理的な距離を表します（further も使われます）。`},{id:`q-farther-4`,question:`空所に入る適切な語はどれですか。「The matter needs ( ) discussion.（その件はさらなる議論が必要だ）」`,options:[`farther`,`further`,`far`,`farthest`],correctAnswer:1,explanation:`抽象的な「さらなる（議論）」は further です。`},{id:`q-farther-5`,question:`「さらに・追加の（程度）」に使うのはどちらですか。`,options:[`farther`,`further`,`どちらも同じ`,`どちらも違う`],correctAnswer:1,explanation:`程度・追加は further。物理的距離は farther が基本です。`}]},{id:`reach-arrive`,title:`reach と arrive`,chapter:2,description:`自動詞か他動詞か。reach は他動詞で「（場所）に着く」（reach + 場所）、arrive は自動詞で at/in を伴う（arrive at/in）。`,content:`## 前置詞が要るかどうかで見分ける
 
 どちらも「到着する」ですが、**あとに前置詞が要るか**が違います。
 
@@ -3335,7 +3331,7 @@ conscience は a guilty conscience（やましい良心）・a clear conscience�
 
 ⚠️ \`He had a guilty conscious about lying to his best friend.\`（誤）。「良心」は名詞 **conscience**（-ence）。conscious は「意識のある」を表す形容詞なので、良心という名詞の位置には使えません。
 
-⚠️ \`After the accident, she wasn't fully conscience for several minutes.\`（誤）。「意識のある」は形容詞 **conscious**（-ous）。conscience は「良心」を表す名詞なので、意識の状態を形容することはできません。`,keyPoints:[`conscious /ˈkɒnʃəs/＝形容詞「意識のある・気づいている」`,`conscience /ˈkɒnʃəns/＝名詞「良心」`,`-ous は形容詞、-ence は名詞`],quiz:[{id:`q-conscious-1`,question:`空所に入る適切な語はどれですか。「Her ( ) would not let her lie.（良心が彼女に嘘をつかせなかった）」`,options:[`conscious`,`consciously`,`consciences'`,`conscience`],correctAnswer:3,explanation:`名詞「良心」は conscience です。`},{id:`q-conscious-2`,question:`「意識のある・気づいている」という意味の形容詞はどれですか。`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`形容詞「意識のある」は conscious /ˈkɒnʃəs/ です。`},{id:`q-conscious-3`,question:`空所に入る適切な語はどれですか。「The patient was still ( ) after the fall.（転倒後も患者は意識があった）」`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`「意識のある」は conscious です。`},{id:`q-conscious-4`,question:`名詞「良心」を表すのはどちらですか。`,options:[`conscious`,`conscience`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`「良心」は名詞 conscience。conscious は形容詞です。`},{id:`q-conscious-5`,question:`空所に入る適切な語はどれですか。「Are you ( ) of the time?（時間を意識している？）」`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`be conscious of ~「〜に気づいている」の conscious です。`}]},{id:`moral-morale`,title:`moral と morale`,chapter:1,description:`e の有無とアクセント。moral /ˈmɒrəl/「道徳的な・教訓」、morale /məˈræl/「士気・やる気」。`,content:`## 末尾 e とアクセントで見分ける
+⚠️ \`After the accident, she wasn't fully conscience for several minutes.\`（誤）。「意識のある」は形容詞 **conscious**（-ous）。conscience は「良心」を表す名詞なので、意識の状態を形容することはできません。`,keyPoints:[`conscious /ˈkɒnʃəs/＝形容詞「意識のある・気づいている」`,`conscience /ˈkɒnʃəns/＝名詞「良心」`,`-ous は形容詞、-ence は名詞`],quiz:[{id:`q-conscious-1`,question:`空所に入る適切な語はどれですか。「Her ( ) would not let her lie.（良心が彼女に嘘をつかせなかった）」`,options:[`conscious`,`consciously`,`conscientious`,`conscience`],correctAnswer:3,explanation:`名詞「良心」は conscience です。`},{id:`q-conscious-2`,question:`「意識のある・気づいている」という意味の形容詞はどれですか。`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`形容詞「意識のある」は conscious /ˈkɒnʃəs/ です。`},{id:`q-conscious-3`,question:`空所に入る適切な語はどれですか。「The patient was still ( ) after the fall.（転倒後も患者は意識があった）」`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`「意識のある」は conscious です。`},{id:`q-conscious-4`,question:`名詞「良心」を表すのはどちらですか。`,options:[`conscious`,`conscience`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`「良心」は名詞 conscience。conscious は形容詞です。`},{id:`q-conscious-5`,question:`空所に入る適切な語はどれですか。「Are you ( ) of the time?（時間を意識している？）」`,options:[`conscience`,`conscious`,`consciences`,`conscientious`],correctAnswer:1,explanation:`be conscious of ~「〜に気づいている」の conscious です。`}]},{id:`moral-morale`,title:`moral と morale`,chapter:1,description:`e の有無とアクセント。moral /ˈmɒrəl/「道徳的な・教訓」、morale /məˈræl/「士気・やる気」。`,content:`## 末尾 e とアクセントで見分ける
 
 **末尾 e のあるなし**とアクセント位置で別語になります。
 
@@ -3377,7 +3373,7 @@ moral に e を一つ足すだけで、単語は個人の倫理から集団の�
 
 ### void と同じ語根から生まれた avoid
 
-avoid はラテン語 vacuus（空の）に由来する void（無効にする・空にする）と同じ語根を持ち、もとは「（場所を）空にする・立ち去る」という意味だった。そこから「（好ましくないものが起きる場所を）自分から空ける＝避ける」という現代の意味に発展した。voidable（無効にしうる）という法律用語にも同じ語根が残っている。
+avoid は void（空の・無効にする）と同じく「空っぽの」を表すラテン語にさかのぼり、もとは「（場所を）空にする・立ち去る」という意味だった。そこから「（好ましくないものが起きる場所を）自分から空ける＝避ける」という現代の意味に発展した。voidable（無効にしうる）という法律用語にも同じ語根が残っている。
 
 ### prevent はラテン語で「先に来る」を意味した
 
@@ -3385,13 +3381,13 @@ prevent はラテン語 praevenire（pre-「前に」+ venire「来る」）に�
 
 ### preventable disease という医療用語
 
-prevent の形容詞形 preventable は preventable disease（予防可能な病気）のように公衆衛生の分野で頻出する。avoid にも avoidable という同型の形容詞はあるが、医療・疫学の専門文脈では prevent 系の語がほぼ一貫して使われる。
+prevent の形容詞形 preventable は preventable disease（予防可能な病気）のように公衆衛生の分野でよく使われます。avoid の形容詞形 avoidable もこの分野で使われ、avoidable mortality（回避可能な死亡）は、予防できる死亡と治療で防げる死亡を合わせた統計の用語です。
 
 ### よくある誤用
 
 ⚠️ \`The heavy rain avoided us from going out that day.\`（誤）。「（人が）〜するのを妨げる」は **prevent**（prevent 人 from doing）。avoid は自分がそれを避けるという意味の語なので、他人の行動を妨げる用法では使いません。
 
-⚠️ \`I try to prevent eating too much sugar every day.\`（誤）。「（自分が）〜するのを避ける」は **avoid**（avoid doing）。prevent は通常「人 from doing」の形をとる語なので、単独で doing を続けるのは avoid の形です。`,keyPoints:[`avoid＝（自分が）避ける（avoid doing）`,`prevent＝防ぐ・妨げる（prevent 人 from doing）`,`語法：avoid doing／prevent ~ from doing`],quiz:[{id:`q-avoid-1`,question:`空所に入る適切な語はどれですか。「Seatbelts ( ) drivers from serious injury.（シートベルトは運転者の重傷を防ぐ）」`,options:[`avoid`,`prevent`,`avoided`,`prevents'`],correctAnswer:1,explanation:`prevent 人 from ~「〜を防ぐ・妨げる」の prevent です。`},{id:`q-avoid-2`,question:`空所に入る適切な語はどれですか。「Try to ( ) making the same mistake.（同じ間違いをするのを避けて）」`,options:[`prevent`,`avoid`,`prevented`,`prevents`],correctAnswer:1,explanation:`avoid doing「〜するのを避ける」の avoid です。`},{id:`q-avoid-3`,question:`「prevent 人 from doing」の形をとるのはどちらですか。`,options:[`avoid`,`prevent`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`prevent ~ from doing。avoid は avoid doing です。`},{id:`q-avoid-4`,question:`空所に入る適切な語はどれですか。「Wash your hands to ( ) infection.（感染を防ぐため手を洗って）」`,options:[`avoid`,`prevent`,`avoided`,`avoiding`],correctAnswer:1,explanation:`「（感染が起きるのを）防ぐ」は prevent です（avoid も可だが「防ぐ」は prevent が中心）。`},{id:`q-avoid-5`,question:`あとに動名詞（doing）を直接とって「〜するのを避ける」となるのはどちらですか。`,options:[`prevent`,`avoid`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`avoid doing。prevent は prevent ~ from doing です。`}]},{id:`big-large`,title:`big と large`,chapter:2,description:`big は大きさ・重要さ全般（口語的）、large は主にサイズ・量・数（ややフォーマル）。多くは置き換え可能だが相性がある。`,content:`## 大きさの種類と語感で見分ける
+⚠️ \`I try to prevent eating too much sugar every day.\`（誤）。「（自分が）〜するのを避ける」は **avoid**（avoid doing）。prevent は通常「人 from doing」の形をとる語なので、単独で doing を続けるのは avoid の形です。`,keyPoints:[`avoid＝（自分が）避ける（avoid doing）`,`prevent＝防ぐ・妨げる（prevent 人 from doing）`,`語法：avoid doing／prevent ~ from doing`],quiz:[{id:`q-avoid-1`,question:`空所に入る適切な語はどれですか。「Seatbelts ( ) drivers from serious injury.（シートベルトは運転者の重傷を防ぐ）」`,options:[`avoid`,`prevent`,`avoided`,`avoiding`],correctAnswer:1,explanation:`prevent 人 from ~「〜を防ぐ・妨げる」の prevent です。`},{id:`q-avoid-2`,question:`空所に入る適切な語はどれですか。「Try to ( ) making the same mistake.（同じ間違いをするのを避けて）」`,options:[`prevent`,`avoid`,`prevented`,`prevents`],correctAnswer:1,explanation:`avoid doing「〜するのを避ける」の avoid です。`},{id:`q-avoid-3`,question:`「prevent 人 from doing」の形をとるのはどちらですか。`,options:[`avoid`,`prevent`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`prevent ~ from doing。avoid は avoid doing です。`},{id:`q-avoid-4`,question:`空所に入る適切な語はどれですか。「Vaccines help ( ) the disease from spreading.（ワクチンは病気が広がるのを防ぐ助けになる）」`,options:[`avoid`,`prevent`,`avoided`,`avoiding`],correctAnswer:1,explanation:`「（もの）が〜するのを防ぐ」は prevent ~ from doing です。avoid はこの形をとりません。`},{id:`q-avoid-5`,question:`あとに動名詞（doing）を直接とって「〜するのを避ける」となるのはどちらですか。`,options:[`prevent`,`avoid`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`avoid doing。prevent は prevent ~ from doing です。`}]},{id:`big-large`,title:`big と large`,chapter:2,description:`big は大きさ・重要さ全般（口語的）、large は主にサイズ・量・数（ややフォーマル）。多くは置き換え可能だが相性がある。`,content:`## 大きさの種類と語感で見分ける
 
 どちらも「大きい」ですが、語感と相性に差があります。
 
@@ -3611,9 +3607,8 @@ male はラテン語 masculus（mas「男性」の指小形）に由来し、mas
 
 🎯 覚え方：**decent は「まとも（形容詞）」でアクセント前**、descent は「下る・家系（名詞）」でアクセント後ろ（ascent＝上昇と対）。下降・血統なら descent。
 
-### a person of decent descent という語呂合わせが英語圏でも知られている
-
-decent と descent は発音が近いため、a person of decent descent（まともな家柄の人）という語呂合わせが英語の言葉遊びとして知られています。descent が「家系・血統」を意味するのは、動詞 descend（降りる・（先祖から）下って来る）から、世代を下って自分に至る系譜というイメージで名詞化されたためです。
+### descent は descend の名詞
+descent は動詞 descend（降りる・下る）の名詞です。descend には be descended from ~（〜の子孫である）という形もあり、先祖から自分へと世代を下ってくるイメージから、descent は「家系・血統」も表します。
 
 ### descent は物理的な下降にも系譜にも使える二面性
 
@@ -3645,9 +3640,8 @@ decent は excellent（優秀な）ほど強くはなく、「十分にまとも
 
 **salary 系**：形容詞 **salaried**（給与制の・月給の＝a salaried employee）は、salary の中心の意味そのものです。**wage 系**：複合語 **a living wage**（生活できる最低限の賃金）、慣用句 **wage war**（（戦争・キャンペーンを）遂行する）は、wage が動詞としても使われることを示す表現です。
 
-### salary の語源はローマ兵士への「塩の手当」
-
-salary はラテン語 salarium（塩の手当）に由来し、さらに sal（塩）から派生した語である。ローマ時代、兵士に塩を買うための手当が支給されていたことに由来するとされ（塩そのもので支払われたという説は史料上の裏付けが弱いとされる）、成句 worth one's salt（その塩に見合う働きをする＝有能である）にも同じ塩の連想が残っている。
+### salary の語源は「塩」につながる
+salary はラテン語 salarium に由来し、sal（塩）から派生した語です。ローマの兵士が塩を買う手当を受けた、あるいは塩そのもので支払われた、という話が広く知られていますが、古代の史料でははっきり確かめられません。成句 worth one's salt（給料に見合う働きをする＝有能な）にも塩の連想が残っています。
 
 ### wage は gage・wager と同じ語根
 
@@ -3887,7 +3881,7 @@ allowed は be allowed to do（〜することが許されている）という�
 | imply | 話し手 | ほのめかす | His silence **implied** disagreement.（彼の沈黙は反対を暗に示した） |
 | infer | 聞き手 | 推測する | From her tone, I **inferred** she was upset.（口調から動揺していると推測した） |
 
-🎯 覚え方：**imply は「中に込めて出す（in＋ply）＝ほのめかす」送り手**、infer は「中から引き出す（in＋fer）＝推測する」受け手。言う側は imply、読み取る側は infer。
+🎯 覚え方：**imply は「中に包み込んで出す（im＋ply）＝ほのめかす」送り手**、infer は包まれた中身を読み取る受け手。言う側は imply、読み取る側は infer。
 
 ### 「投げる側」と「受け取る側」で覚える
 
@@ -3905,7 +3899,7 @@ imply の名詞形は implication（含意・暗示）、infer の名詞形は i
 
 ⚠️ \`From the evidence, the detective implied that the butler was guilty.\`（誤・不自然）。証拠から「推測する」のは聞き手側の行為 **infer**。imply は話し手・文章がほのめかす側の語なので、刑事が証拠から結論を導く場面には合いません。
 
-⚠️ \`His tone of voice inferred that he was annoyed, even though he said nothing.\`（誤）。声の調子が「ほのめかす」のは **imply**。infer は聞き手が推測する側の語なので、態度や口調そのものが主語になる文には使いません。`,keyPoints:[`imply＝（話し手が）ほのめかす・暗に示す`,`infer＝（聞き手が）推測する・読み取る`,`送り手は imply、受け手は infer`],quiz:[{id:`q-imply-1`,question:`空所に入る適切な語はどれですか。「Readers can ( ) the theme from the story.（読者は物語からテーマを読み取れる）」`,options:[`imply`,`infer`,`implies`,`inferred'`],correctAnswer:1,explanation:`受け手が「推測する・読み取る」は infer です。`},{id:`q-imply-2`,question:`話し手が「ほのめかす・暗に示す」を表すのはどちらですか。`,options:[`imply`,`infer`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`ほのめかす（送り手）は imply。推測する（受け手）は infer です。`},{id:`q-imply-3`,question:`空所に入る適切な語はどれですか。「Are you ( ) that I lied?（私が嘘をついたとほのめかしているの？）」`,options:[`inferring`,`inferred`,`infer`,`implying`],correctAnswer:3,explanation:`話し手が「ほのめかす」は imply（進行形 implying）です。`},{id:`q-imply-4`,question:`空所に入る適切な語はどれですか。「We ( ) from the data that sales rose.（データから売上が伸びたと推測した）」`,options:[`implied`,`imply`,`implies`,`inferred`],correctAnswer:3,explanation:`データから「推測する」は infer（過去 inferred）です。`},{id:`q-imply-5`,question:`聞き手・読み手が「結論を引き出す」のはどちらですか。`,options:[`imply`,`infer`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`結論を引き出す（受け手）は infer です。`}]},{id:`refuse-reject`,title:`refuse と reject`,chapter:2,description:`refuse は「（申し出・依頼）を断る」（refuse to do も）、reject は「（案・応募・品）を拒絶・却下する」。`,content:`## 断り方の強さ・対象で見分ける
+⚠️ \`His tone of voice inferred that he was annoyed, even though he said nothing.\`（誤）。声の調子が「ほのめかす」のは **imply**。infer は聞き手が推測する側の語なので、態度や口調そのものが主語になる文には使いません。`,keyPoints:[`imply＝（話し手が）ほのめかす・暗に示す`,`infer＝（聞き手が）推測する・読み取る`,`送り手は imply、受け手は infer`],quiz:[{id:`q-imply-1`,question:`空所に入る適切な語はどれですか。「Readers can ( ) the theme from the story.（読者は物語からテーマを読み取れる）」`,options:[`imply`,`infer`,`implies`,`inferring`],correctAnswer:1,explanation:`受け手が「推測する・読み取る」は infer です。`},{id:`q-imply-2`,question:`話し手が「ほのめかす・暗に示す」を表すのはどちらですか。`,options:[`imply`,`infer`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`ほのめかす（送り手）は imply。推測する（受け手）は infer です。`},{id:`q-imply-3`,question:`空所に入る適切な語はどれですか。「Are you ( ) that I lied?（私が嘘をついたとほのめかしているの？）」`,options:[`inferring`,`inferred`,`infer`,`implying`],correctAnswer:3,explanation:`話し手が「ほのめかす」は imply（進行形 implying）です。`},{id:`q-imply-4`,question:`空所に入る適切な語はどれですか。「We ( ) from the data that sales rose.（データから売上が伸びたと推測した）」`,options:[`implied`,`imply`,`implies`,`inferred`],correctAnswer:3,explanation:`データから「推測する」は infer（過去 inferred）です。`},{id:`q-imply-5`,question:`聞き手・読み手が「結論を引き出す」のはどちらですか。`,options:[`imply`,`infer`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`結論を引き出す（受け手）は infer です。`}]},{id:`refuse-reject`,title:`refuse と reject`,chapter:2,description:`refuse は「（申し出・依頼）を断る」（refuse to do も）、reject は「（案・応募・品）を拒絶・却下する」。`,content:`## 断り方の強さ・対象で見分ける
 
 どちらも「断る・拒む」ですが、対象や語法に差があります。
 
@@ -3921,11 +3915,11 @@ imply の名詞形は implication（含意・暗示）、infer の名詞形は i
 
 ### 語源から見た意志の向き
 
-refuse はラテン語 refundere（注ぎ戻す）に由来し、差し出されたものを「押し返す・受け取らない」という一方的な拒絶のイメージを持ちます。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。同じ「re-（戻す）」を含みながら、注ぐ動作と投げる動作という異なる原義が、受け取らない refuse と審査して落とす reject の違いに対応しています。
+refuse はラテン語 refundere（注ぎ戻す）に由来し、差し出されたものを「押し返す・受け取らない」というイメージがあるとされます。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。
 
 ### refuse は物にも人にも使える柔軟さがある
 
-refuse は refuse a gift（贈り物を受け取らない）、refuse an offer（申し出を断る）のように、抽象的な申し出だけでなく具体的な物にも使えます。reject もplant reject a graft（移植片を拒絶する）のように医学用語（拒絶反応＝rejection）としても使われ、この場合は身体が異物を「受け入れない」という判定のニュアンスが生きています。
+refuse は refuse a gift（贈り物を受け取らない）、refuse an offer（申し出を断る）のように、抽象的な申し出だけでなく具体的な物にも使えます。reject は The body rejected the transplanted kidney.（体が移植された腎臓を拒絶した）のように医学でも使われ（拒絶反応＝rejection）、この場合は身体が異物を「受け入れない」という判定のニュアンスが生きています。
 
 ### 名詞形が示す結果の重さ
 
@@ -3955,7 +3949,7 @@ notice は動詞だけでなく「通知・掲示・予告」を表す名詞と�
 
 ### realize にはもう一つの意味がある
 
-realize には「実現する」という意味もあり、He finally realized his dream of opening a restaurant.（彼はついにレストランを開くという夢を実現した）のように、理解する対象が「事実」ではなく「望み・計画」のときにこの意味になります。頭の中で「分かる」realize と、現実の形にする「実現する」realize は同じ語がになっている二つの顔です。
+realize には「実現する」という意味もあり、He finally realized his dream of opening a restaurant.（彼はついにレストランを開くという夢を実現した）のように、理解する対象が「事実」ではなく「望み・計画」のときにこの意味になります。頭の中で「分かる」realize と、現実の形にする「実現する」realize は同じ語が持つ二つの顔です。
 
 ### 綴りの英米差
 
@@ -4182,7 +4176,7 @@ new はラテン語 novus、ギリシャ語 neos、サンスクリット語 nava
 | home 系 | house 系 |
 | --- | --- |
 | homework 宿題 | housework 家事 |
-| homesick 郷愁 | housewife 主婦 |
+| homesick ホームシックの | housewife 主婦 |
 | hometown 故郷 | full house 満員 |
 | at home くつろぐ | White House |
 
@@ -4228,7 +4222,7 @@ receive の名詞は receipt（領収書、受領）、accept の名詞は accep
 
 ⚠️ \`She received the job offer after thinking it over for a week.\`（誤・不自然）。意志を持って「受け入れる・承諾する」は **accept**。receive は単に届いたものを手にすることを表す語なので、熟考して承諾した決断を述べる文脈には弱すぎます。
 
-⚠️ \`I accepted a letter from my grandmother in the mail yesterday.\`（誤）。郵便で「届いたものを受け取る」は **receive**。accept は意志を持って受け入れることを表す語なので、単に手紙が届いた事実を述べる文脈には強すぎます。`,keyPoints:[`receive＝（届いたもの）を受け取る（受動的）`,`accept＝（申し出・贈り物）を受け入れる・承諾する（意志的）`,`受け取っても承諾しないことがある＝receive ≠ accept`],quiz:[{id:`q-receive-1`,question:`空所に入る適切な語はどれですか。「He decided to ( ) the job offer.（彼は内定を受け入れることにした）」`,options:[`receive`,`received`,`accept`,`receives`],correctAnswer:2,explanation:`意志を持って「受け入れる・承諾する」は accept です。`},{id:`q-receive-2`,question:`空所に入る適切な語はどれですか。「Did you ( ) my email this morning?（今朝、私のメールを受け取った？）」`,options:[`accept`,`accepted`,`accepts`,`receive`],correctAnswer:3,explanation:`届いたものを「受け取る」は receive です。`},{id:`q-receive-3`,question:`意志を持って「承諾して受け入れる」を表すのはどちらですか。`,options:[`accept`,`receive`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`承諾は accept。単に受け取るは receive です。`},{id:`q-receive-4`,question:`空所に入る適切な語はどれですか。「She ( ) many gifts but returned some.（多くの贈り物を受け取ったが、いくつか返した）」`,options:[`received`,`accepted`,`accepts`,`accepting`],correctAnswer:0,explanation:`「（届いて）手にした」は receive。承諾とは別です。`},{id:`q-receive-5`,question:`「（届いたものを）受動的に受け取る」を表すのはどちらですか。`,options:[`accept`,`receive`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`受動的に受け取るのは receive。承諾は accept です。`}]},{id:`practical-practicable`,title:`practical と practicable`,chapter:3,description:`practical「実用的な・現実的な」（役に立つ・地に足のついた）、practicable「実行可能な」（実際にやれる）。`,content:`## 「役立つ」か「実行できる」かで見分ける
+⚠️ \`I accepted a letter from my grandmother in the mail yesterday.\`（誤）。郵便で「届いたものを受け取る」は **receive**。accept は意志を持って受け入れることを表す語なので、単に手紙が届いた事実を述べる文脈には強すぎます。`,keyPoints:[`receive＝（届いたもの）を受け取る（受動的）`,`accept＝（申し出・贈り物）を受け入れる・承諾する（意志的）`,`受け取っても承諾しないことがある＝receive ≠ accept`],quiz:[{id:`q-receive-1`,question:`空所に入る適切な語はどれですか。「He decided to ( ) the job offer.（彼は内定を受け入れることにした）」`,options:[`receive`,`received`,`accept`,`receives`],correctAnswer:2,explanation:`意志を持って「受け入れる・承諾する」は accept です。`},{id:`q-receive-2`,question:`空所に入る適切な語はどれですか。「Did you ( ) my email this morning?（今朝、私のメールを受け取った？）」`,options:[`accept`,`accepted`,`accepts`,`receive`],correctAnswer:3,explanation:`届いたものを「受け取る」は receive です。`},{id:`q-receive-3`,question:`意志を持って「承諾して受け入れる」を表すのはどちらですか。`,options:[`accept`,`receive`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`承諾は accept。単に受け取るは receive です。`},{id:`q-receive-4`,question:`空所に入る適切な語はどれですか。「She ( ) many gifts, but she did not accept all of them.（多くの贈り物を受け取ったが、すべてを受け入れたわけではない）」`,options:[`received`,`receive`,`receiving`,`receipt`],correctAnswer:0,explanation:`「（届いて）手にした」は receive（過去形 received）。承諾して受け入れる accept とは別です。`},{id:`q-receive-5`,question:`「（届いたものを）受動的に受け取る」を表すのはどちらですか。`,options:[`accept`,`receive`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`受動的に受け取るのは receive。承諾は accept です。`}]},{id:`practical-practicable`,title:`practical と practicable`,chapter:3,description:`practical「実用的な・現実的な」（役に立つ・地に足のついた）、practicable「実行可能な」（実際にやれる）。`,content:`## 「役立つ」か「実行できる」かで見分ける
 
 似ていますが焦点が違います。
 
@@ -4454,9 +4448,9 @@ warn は見た目どおりの動詞で、warn-warned-warned と規則的に活�
 
 allow は古フランス語 alouer の段階で、ラテン語 allaudare（称賛する）と allocare（割り当てる）という**別々の2つの動詞**が混同・合流してできた語である。「称賛する→承認して割り当てる→許可する」という意味の連鎖が、現代の「許す」と「（allowance のように）割り当てる・与える」という2つの意味の両方に痕跡を残している。
 
-### let はかつて「妨げる」という正反対の意味も持っていた
+### 「妨げる」という意味の let もある
 
-let は9世紀から「妨げる・邪魔する」という、現在とは正反対の意味でも使われてきた語で、without let or hindrance（何の妨げもなく）という法律文書の定型句にその名残がある。1つの語が正反対の2つの意味を持つ「自己対義語（contronym）」の代表例で、テニスの「レット」（ネットに触れて無効になること）にも同じ語源が残っている。
+without let or hindrance（何の妨げもなく）という法律文書の定型句の let は「妨げ」という意味で、「許す」の let とは正反対です。この let は古英語 lettan（妨げる・遅らせる）に由来し、「許す」の let（古英語 lætan）とはもともと別の語でした。綴りと発音が同じ形になったため、1つの語が反対の意味を持つように見えます。テニスの「レット」（打ち直し）は、この「妨げ」の let です。
 
 ### permit は mission・transmit と同じ語根
 
@@ -4488,15 +4482,14 @@ reputation（評判）のように earn にも gain にも付く名詞では、e
 
 gain には gain ground（形勢を盛り返す・優勢になる）、gain access（アクセス権を得る）、gain speed（速度を増す）のように、努力の対価という意味を経由せず、単に何かが増えたり近づいたりすることを表す用法があります。The train is gaining speed.（列車は加速している）を earn で言い換えることはできません。
 
-### earned run のような専門用語にも痕跡が残る
-
-野球の earned run（自責点）は、守備側のミスによらず打者が「働いて」得点を許した場合を指す統計用語で、earn の「対価としてもたらされた」という核の意味がそのまま専門用語に転用された例です。unearned run（守備側のミスによる失点）と対になっており、gain では表せない区別です。
+### earned run という野球の用語
+野球の earned run（自責点のもとになる得点）は、守備の失策によらずに記録された失点を指します。失策がからんだ失点は unearned run（非自責点）と呼び、投手の責任とは分けて数えます。ここでは earn が「投手の投球の結果として取られた」という意味合いで使われています。
 
 ### よくある誤用
 
 ⚠️ \`She earned five kilograms over the winter after eating more than usual.\`（誤）。体重が「増える」は **gain**（gain weight）。earn は労働・努力の対価として「稼ぐ」を表す語なので、体重の増加には使いません。
 
-⚠️ \`He gained a good salary working long hours at the company.\`（誤）。労働の対価として「稼ぐ」は **earn**。gain は量・程度が増えることを表す語なので、給料を得る対価的な意味には弱すぎます。`,keyPoints:[`earn＝（労働・努力の対価で）稼ぐ・得る（earn money/respect）`,`gain＝（量・程度を）増やして得る（gain weight/experience/speed）`,`対価は earn、増加・獲得は gain`],quiz:[{id:`q-earn-1`,question:`空所に入る適切な語はどれですか。「You may ( ) weight if you eat too much.（食べ過ぎると体重が増えるかも）」`,options:[`earn`,`earned`,`gain`,`earns`],correctAnswer:2,explanation:`量が「増える」は gain（gain weight）です。`},{id:`q-earn-2`,question:`空所に入る適切な語はどれですか。「She works hard to ( ) a living.（彼女は生計を立てるため懸命に働く）」`,options:[`gain`,`gained`,`gains`,`earn`],correctAnswer:3,explanation:`労働の対価で「稼ぐ」は earn（earn a living）です。`},{id:`q-earn-3`,question:`「（量・程度を）増やして得る・獲得する」を表すのはどちらですか。`,options:[`gain`,`earn`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`増やして得るのは gain。努力の対価は earn です。`},{id:`q-earn-4`,question:`空所に入る適切な語はどれですか。「Over the years he ( ) their trust.（長年かけて彼は信頼を勝ち取った）」`,options:[`gained`,`earn`,`gains`,`earned`],correctAnswer:3,explanation:`努力で「勝ち取る・値する」信頼は earn（earn trust）が中心です（gain も可）。`},{id:`q-earn-5`,question:`空所に入る適切な語はどれですか。「The plane began to ( ) altitude.（飛行機は高度を上げ始めた）」`,options:[`earn`,`earned`,`gain`,`earns`],correctAnswer:2,explanation:`程度が「増す（高度を上げる）」は gain altitude です。`}]},{id:`other-another`,title:`other と another`,chapter:2,description:`another＝an＋other で「もう一つの（単数・可算）」、other は「他の」（複数名詞や the とともに）。`,content:`## 単数か複数か・the が付くかで見分ける
+⚠️ \`He gained a good salary working long hours at the company.\`（誤）。労働の対価として「稼ぐ」は **earn**。gain は量・程度が増えることを表す語なので、給料を得る対価的な意味には弱すぎます。`,keyPoints:[`earn＝（労働・努力の対価で）稼ぐ・得る（earn money/respect）`,`gain＝（量・程度を）増やして得る（gain weight/experience/speed）`,`対価は earn、増加・獲得は gain`],quiz:[{id:`q-earn-1`,question:`空所に入る適切な語はどれですか。「You may ( ) weight if you eat too much.（食べ過ぎると体重が増えるかも）」`,options:[`earn`,`earned`,`gain`,`earns`],correctAnswer:2,explanation:`量が「増える」は gain（gain weight）です。`},{id:`q-earn-2`,question:`空所に入る適切な語はどれですか。「She works hard to ( ) a living.（彼女は生計を立てるため懸命に働く）」`,options:[`gain`,`gained`,`gains`,`earn`],correctAnswer:3,explanation:`労働の対価で「稼ぐ」は earn（earn a living）です。`},{id:`q-earn-3`,question:`「（量・程度を）増やして得る・獲得する」を表すのはどちらですか。`,options:[`gain`,`earn`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`増やして得るのは gain。努力の対価は earn です。`},{id:`q-earn-4`,question:`空所に入る適切な語はどれですか。「Over the years he ( ) their trust.（長年かけて彼は信頼を勝ち取った）」`,options:[`earning`,`earn`,`gains`,`earned`],correctAnswer:3,explanation:`長年の努力で信頼を「勝ち取った」は earn の過去形 earned です。`},{id:`q-earn-5`,question:`空所に入る適切な語はどれですか。「The plane began to ( ) altitude.（飛行機は高度を上げ始めた）」`,options:[`earn`,`earned`,`gain`,`earns`],correctAnswer:2,explanation:`程度が「増す（高度を上げる）」は gain altitude です。`}]},{id:`other-another`,title:`other と another`,chapter:2,description:`another＝an＋other で「もう一つの（単数・可算）」、other は「他の」（複数名詞や the とともに）。`,content:`## 単数か複数か・the が付くかで見分ける
 
 同じ「他の」ですが、形が違います。
 
@@ -4742,7 +4735,7 @@ amount は動詞では amount to の形をとり、The bill amounted to 12,000 y
 
 ⚠️ \`We need to reduce the amount of plastic bottles we use.\`（誤・不自然）。bottles は可算名詞なので「数」を表す **number**（the number of plastic bottles）が適切。amount は不可算名詞に使う語なので、数えられる物の多さには合いません。
 
-⚠️ \`The number of rainfall this month was higher than usual.\`（誤）。rainfall は不可算名詞なので「量」を表す **amount**（the amount of rainfall）が適切。number は可算名詞の数を表す語なので、量を表す文脈には合いません。`,keyPoints:[`amount＝（不可算の）量（an amount of water）`,`number＝（可算の）数（a number of people）`,`判断の鍵：後ろの名詞が数えられるか（fewer/less と同じ）`],quiz:[{id:`q-amount-1`,question:`空所に入る適切な語はどれですか。「A large ( ) of tourists visit each year.（毎年多数の観光客が訪れる）」`,options:[`amount`,`amounts`,`number`,`numbers'`],correctAnswer:2,explanation:`tourists は可算・複数なので number（a number of ~）です。`},{id:`q-amount-2`,question:`空所に入る適切な語はどれですか。「They wasted a huge ( ) of money.（彼らは多額の金を浪費した）」`,options:[`number`,`amount`,`numbers`,`amounted`],correctAnswer:1,explanation:`money は不可算なので amount（an amount of ~）です。`},{id:`q-amount-3`,question:`可算名詞（複数）に付いて「数」を表すのはどちらですか。`,options:[`number`,`amount`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`可算・複数には number。不可算には amount です。`},{id:`q-amount-4`,question:`空所に入る適切な語はどれですか。「The ( ) of rainfall was above average.（降水量は平年を上回った）」`,options:[`number`,`amount`,`numbers`,`amounts`],correctAnswer:1,explanation:`rainfall は不可算なので amount です。`},{id:`q-amount-5`,question:`空所に入る適切な語はどれですか。「A small ( ) of errors were found.（少数の誤りが見つかった）」`,options:[`amount`,`amounts`,`number`,`amounted`],correctAnswer:2,explanation:`errors は可算・複数なので number です。`}]},{id:`much-many`,title:`much と many`,chapter:2,description:`数えられるかで使い分ける。much は「（不可算に）多くの」、many は「（可算に）多くの」。`,content:`## 数えられるかで見分ける
+⚠️ \`The number of rainfall this month was higher than usual.\`（誤）。rainfall は不可算名詞なので「量」を表す **amount**（the amount of rainfall）が適切。number は可算名詞の数を表す語なので、量を表す文脈には合いません。`,keyPoints:[`amount＝（不可算の）量（an amount of water）`,`number＝（可算の）数（a number of people）`,`判断の鍵：後ろの名詞が数えられるか（fewer/less と同じ）`],quiz:[{id:`q-amount-1`,question:`空所に入る適切な語はどれですか。「A large ( ) of tourists visit each year.（毎年多数の観光客が訪れる）」`,options:[`amount`,`amounts`,`number`,`numbering`],correctAnswer:2,explanation:`tourists は可算・複数なので number（a number of ~）です。`},{id:`q-amount-2`,question:`空所に入る適切な語はどれですか。「They wasted a huge ( ) of money.（彼らは多額の金を浪費した）」`,options:[`number`,`amount`,`numbers`,`amounted`],correctAnswer:1,explanation:`money は不可算なので amount（an amount of ~）です。`},{id:`q-amount-3`,question:`可算名詞（複数）に付いて「数」を表すのはどちらですか。`,options:[`number`,`amount`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`可算・複数には number。不可算には amount です。`},{id:`q-amount-4`,question:`空所に入る適切な語はどれですか。「The ( ) of rainfall was above average.（降水量は平年を上回った）」`,options:[`number`,`amount`,`numbers`,`amounts`],correctAnswer:1,explanation:`rainfall は不可算なので amount です。`},{id:`q-amount-5`,question:`空所に入る適切な語はどれですか。「A small ( ) of errors were found.（少数の誤りが見つかった）」`,options:[`amount`,`amounts`,`number`,`amounted`],correctAnswer:2,explanation:`errors は可算・複数なので number です。`}]},{id:`much-many`,title:`much と many`,chapter:2,description:`数えられるかで使い分ける。much は「（不可算に）多くの」、many は「（可算に）多くの」。`,content:`## 数えられるかで見分ける
 
 どちらも「多くの」ですが、**後ろの名詞が不可算か可算か**で使い分けます。
 
@@ -4792,7 +4785,7 @@ a few は基本的に「少しある」という意味ですが、quite a few（
 
 ### few and far between という空間的イメージの成句
 
-few and far between（まれにしか起こらない・数が少なく間隔も広い）は、17世紀にはすでに「点在する家がまばらである」という文字どおりの意味で使われていた表現です。「数が少ない（few）」と「間隔が広い（far between）」という2つの要素が組み合わさることで、時間的にも空間的にも「めったにない」という希少さを強調する成句として定着しました。
+few and far between（まれにしか起こらない・数が少なく間隔も広い）は、「数が少ない（few）」と「間隔が広い（far between）」という2つの要素を組み合わせた成句です。時間的にも空間的にも「めったにない」という希少さを強調します。
 
 ### little のもう一つの顔＝形容詞としての「小さい」
 
@@ -5026,13 +5019,13 @@ injure はラテン語 in-（否定）+ jus（正しいこと・法）に由来�
 
 ### hurt は「衝突する」を意味する古フランス語が語源
 
-hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フランス語では heurter）に由来し、さらに遡るとフランク語で「雄羊」を意味する語につながる。頭突きするように「ぶつかる」という物理的な衝撃のイメージが、「（心身を）傷つける」という現代の意味の土台にある。
+hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フランス語では heurter）に由来し、フランク語で「雄羊」を意味する語につながるとする説もあります。頭突きするように「ぶつかる」という物理的な衝撃のイメージが、「（心身を）傷つける」という現代の意味の土台にある。
 
 ### よくある誤用
 
 ⚠️ \`I wounded my knee while jogging.\`（誤）。運動中の故障を言うなら **hurt**（または injure）my knee。wound は武器・刃物などで傷を負わせる場面に使う語で、ジョギング中の痛めには使いません。
 
-⚠️ \`He was injure in the crash.\`（誤）。受け身は **injured**（be injured）。injure は原形なので、過去分詞にしないと「負傷した」の意味になりません。`,keyPoints:[`hurt＝一般的に痛める・傷つける（体も心も・hurt-hurt-hurt）`,`injure＝事故・競技で負傷させる（injury）`,`wound＝武器・刃物で傷を負わせる（戦争・攻撃）`],quiz:[{id:`q-hurt-1`,question:`空所に入る適切な語はどれですか。「Three soldiers were ( ) by gunfire.（3人の兵士が銃撃で負傷した）」`,options:[`hurt`,`injured`,`hurts`,`wounded`],correctAnswer:3,explanation:`武器（銃）による負傷は wound（受け身 wounded）が典型です。`},{id:`q-hurt-2`,question:`空所に入る適切な語はどれですか。「Several players were ( ) during the match.（試合中に数人の選手が負傷した）」`,options:[`injured`,`wounded`,`hurt`,`wounds`],correctAnswer:0,explanation:`スポーツ・事故の負傷は injure（injured）が自然です。`},{id:`q-hurt-3`,question:`最も一般的に「痛める・（心も）傷つける」を表すのはどれですか。`,options:[`hurt`,`injure`,`wound`,`どれも同じ`],correctAnswer:0,explanation:`一般的な「痛める・傷つける」は hurt です。`},{id:`q-hurt-4`,question:`空所に入る適切な語はどれですか。「Her cruel words really ( ) him.（彼女の冷たい言葉は彼をひどく傷つけた）」`,options:[`hurt`,`wounded`,`injured`,`injures`],correctAnswer:0,explanation:`心を「傷つける」は hurt が自然です。`},{id:`q-hurt-5`,question:`刃物・銃など武器による「負傷」に典型的に使うのはどれですか。`,options:[`hurt`,`injure`,`wound`,`どれも同じ`],correctAnswer:2,explanation:`武器による負傷は wound です。`}]},{id:`come-go`,title:`come と go`,chapter:2,description:`向きが逆。come は話し手（や聞き手）の方へ「来る・行く」、go はそこから離れて「行く」。`,content:`## だれの方へ向かうかで見分ける
+⚠️ \`He was injure in the crash.\`（誤）。受け身は **injured**（be injured）。injure は原形なので、過去分詞にしないと「負傷した」の意味になりません。`,keyPoints:[`hurt＝一般的に痛める・傷つける（体も心も・hurt-hurt-hurt）`,`injure＝事故・競技で負傷させる（injury）`,`wound＝武器・刃物で傷を負わせる（戦争・攻撃）`],quiz:[{id:`q-hurt-1`,question:`武器による負傷を表すのに最も典型的な語を選んでください。「Three soldiers were ( ) by gunfire.（3人の兵士が銃撃で負傷した）」`,options:[`hurt`,`injured`,`hurts`,`wounded`],correctAnswer:3,explanation:`武器（銃）による負傷は wound（受け身 wounded）が典型です。`},{id:`q-hurt-2`,question:`空所に入る適切な語はどれですか。「Several players were ( ) during the match.（試合中に数人の選手が負傷した）」`,options:[`injured`,`wounded`,`injure`,`wounds`],correctAnswer:0,explanation:`スポーツ・事故の負傷は injure（injured）が自然です。`},{id:`q-hurt-3`,question:`最も一般的に「痛める・（心も）傷つける」を表すのはどれですか。`,options:[`hurt`,`injure`,`wound`,`どれも同じ`],correctAnswer:0,explanation:`一般的な「痛める・傷つける」は hurt です。`},{id:`q-hurt-4`,question:`空所に入る適切な語はどれですか。「Her cruel words really ( ) him.（彼女の冷たい言葉は彼をひどく傷つけた）」`,options:[`hurt`,`hurted`,`hurting`,`injure`],correctAnswer:0,explanation:`心を「傷つける」は hurt が自然です。`},{id:`q-hurt-5`,question:`刃物・銃など武器による「負傷」に典型的に使うのはどれですか。`,options:[`hurt`,`injure`,`wound`,`どれも同じ`],correctAnswer:2,explanation:`武器による負傷は wound です。`}]},{id:`come-go`,title:`come と go`,chapter:2,description:`向きが逆。come は話し手（や聞き手）の方へ「来る・行く」、go はそこから離れて「行く」。`,content:`## だれの方へ向かうかで見分ける
 
 移動の向きが逆です。**基準（話し手・聞き手のいる所）に近づくか離れるか**で使い分けます。
 
@@ -5327,7 +5320,7 @@ expect は be expecting（妊娠している）という婉曲表現でも使わ
 
 ### よくある誤用
 
-⚠️ \`I wish to see you at the meeting tomorrow, since you already confirmed you'll attend.\`（誤・不自然）。出席が確定している、実現可能なことを望むなら **hope**。wish は実現しにくい願いや仮定法で使う語なので、確実な予定を望む文脈には弱すぎます。
+⚠️ \`I wish to see you at the meeting tomorrow, since you already confirmed you'll attend.\`（不自然）。出席が決まっている相手に「会えるのを楽しみにしている」と言うなら **hope**。wish to do は「〜したい」のとてもかたい言い方で、面会を求めるような響きになります。
 
 ⚠️ \`I hope I could speak five languages like my grandfather.\`（誤）。実現しにくい願いには **wish**（wish + 過去形）。hope は実現可能なことに使う語なので、この仮定的な願望には合いません。`,keyPoints:[`hope＝実現可能なことを望む（hope to do／hope that ~）`,`wish＝実現しにくい願い（wish + 過去＝仮定法）`,`expect＝根拠があり起こると予期する`],quiz:[{id:`q-hope-1`,question:`空所に入る適切な語はどれですか。「I ( ) I were taller.（もっと背が高ければなあ）」`,options:[`hope`,`wish`,`expect`,`hoped`],correctAnswer:1,explanation:`実現しにくい願い（仮定法 were）は wish です。`},{id:`q-hope-2`,question:`空所に入る適切な語はどれですか。「I ( ) to see you again soon.（またすぐ会えるといいな）」`,options:[`wish`,`expect`,`hope`,`wished`],correctAnswer:2,explanation:`実現可能なことを望むのは hope（hope to do）です。`},{id:`q-hope-3`,question:`「（根拠があって）起こると予期する」を表すのはどれですか。`,options:[`hope`,`wish`,`expect`,`どれも同じ`],correctAnswer:2,explanation:`起こると見込むのは expect です。`},{id:`q-hope-4`,question:`空所に入る適切な語はどれですか。「Sales are ( ) to rise next quarter.（来四半期は売上が伸びると見込まれる）」`,options:[`hoped`,`expected`,`wished`,`hoping`],correctAnswer:1,explanation:`根拠のある見込みは expect（受け身 expected）です。`},{id:`q-hope-5`,question:`仮定法（wish + 主語 + 過去）で「実現しにくい願い」を表すのはどれですか。`,options:[`hope`,`expect`,`wish`,`どれも同じ`],correctAnswer:2,explanation:`wish は仮定法を伴い「〜だったらいいのに」を表します。`}]},{id:`tall-high`,title:`tall と high`,chapter:2,description:`tall は「（人・木・細長いものが）背が高い」、high は「（位置・程度が）高い／地面から高い所にある」。`,content:`## 何の高さかで見分ける
 
@@ -5424,7 +5417,7 @@ forgetful は日常会話で「うっかり屋」という軽い意味でも使�
 どちらも動詞 bear の過去分詞ですが、意味で使い分けます（発音はどちらも /bɔːrn/）。
 
 - **born** … 「**生まれる**」の意味の受け身専用。**be born**（生まれる）。I was born in 2000.
-- **borne** … それ以外の bear（**運ぶ・支える・耐える・（実を）結ぶ**）の過去分詞。have borne, air-borne（空気で運ばれる）。
+- **borne** … それ以外の bear（**運ぶ・支える・耐える・（実を）結ぶ**）の過去分詞。have borne, airborne（空気で運ばれる）。
 
 | 語 | 用途 | 中心の意味 | 例文 |
 | --- | --- | --- | --- |
@@ -5435,7 +5428,7 @@ forgetful は日常会話で「うっかり屋」という軽い意味でも使�
 
 ### 複合語では必ず borne が使われる
 
-airborne（空気で運ばれる・空中の）、waterborne（水を媒介とする）、foodborne（食物由来の）、tick-borne（マダニ媒介の）のような「〜によって運ばれる・媒介される」を表す複合形容詞は、すべて borne を使います。foodborne illness（食中毒）のように病気の伝播経路を表す専門用語にも使われ、born と書き間違えると意味が変わってしまう点に注意が必要です。
+airborne（空気で運ばれる・空中の）、waterborne（水を媒介とする）、foodborne（食物由来の）、tick-borne（マダニ媒介の）のような「〜によって運ばれる・媒介される」を表す複合形容詞は、すべて borne を使います。foodborne illness（食べ物を介してかかる病気）のように病気の伝播経路を表す専門用語にも使われ、born と書き間違えると意味が変わってしまう点に注意が必要です。
 
 ### born and bred という定型句の使われ方
 
@@ -5449,7 +5442,7 @@ borne by ~（〜によって負担された）という形は、The cost was bor
 
 ⚠️ \`All the travel expenses were born by the company during the business trip.\`（誤）。「（費用などを）負担した」という意味の bear の過去分詞は **borne**（e が付く）。born は「生まれる（be born）」専用の語なので、費用の負担を表すことはできません。
 
-⚠️ \`She was borne in a small village in the mountains.\`（誤）。「生まれる」は be born 専用の **born**。borne は bear のそれ以外（運ぶ・耐える・負担する）の過去分詞なので、出生を表す文脈には使えません。`,keyPoints:[`born＝「生まれる（be born）」の意味専用`,`borne＝bear のそれ以外（運ぶ・耐える・負担する・実らせる）の過去分詞`,`発音は同じ /bɔːrn/、意味で使い分ける`],quiz:[{id:`q-born-1`,question:`空所に入る適切な語はどれですか。「He was ( ) in a small village.（彼は小さな村で生まれた）」`,options:[`borne`,`born`,`bore`,`bearing`],correctAnswer:1,explanation:`「生まれる」は be born（born 専用）です。`},{id:`q-born-2`,question:`空所に入る適切な語はどれですか。「The expenses have been ( ) by the city.（費用は市が負担してきた）」`,options:[`born`,`bore`,`bearing`,`borne`],correctAnswer:3,explanation:`「負担された・担われた」は bear の過去分詞 borne です。`},{id:`q-born-3`,question:`「生まれる（be born）」の意味だけに使うのはどちらですか。`,options:[`borne`,`born`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`「生まれる」は born。それ以外は borne です。`},{id:`q-born-4`,question:`空所に入る適切な語はどれですか。「Diseases can be air-( ).（病気は空気で運ばれることがある）」`,options:[`born`,`bore`,`bearing`,`borne`],correctAnswer:3,explanation:`「運ばれる」は borne（air-borne＝空気で運ばれる）です。`},{id:`q-born-5`,question:`「運ぶ・耐える・負担する」の過去分詞はどちらですか。`,options:[`born`,`borne`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`それらは borne。born は「生まれる」専用です。`}]},{id:`stake-steak`,title:`stake と steak`,chapter:4,description:`同音 /steɪk/。stake「杭・賭け金・利害」（名詞）、steak「ステーキ（肉）」（名詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`She was borne in a small village in the mountains.\`（誤）。「生まれる」は be born 専用の **born**。borne は bear のそれ以外（運ぶ・耐える・負担する）の過去分詞なので、出生を表す文脈には使えません。`,keyPoints:[`born＝「生まれる（be born）」の意味専用`,`borne＝bear のそれ以外（運ぶ・耐える・負担する・実らせる）の過去分詞`,`発音は同じ /bɔːrn/、意味で使い分ける`],quiz:[{id:`q-born-1`,question:`空所に入る適切な語はどれですか。「He was ( ) in a small village.（彼は小さな村で生まれた）」`,options:[`borne`,`born`,`bore`,`bearing`],correctAnswer:1,explanation:`「生まれる」は be born（born 専用）です。`},{id:`q-born-2`,question:`空所に入る適切な語はどれですか。「The expenses have been ( ) by the city.（費用は市が負担してきた）」`,options:[`born`,`bore`,`bearing`,`borne`],correctAnswer:3,explanation:`「負担された・担われた」は bear の過去分詞 borne です。`},{id:`q-born-3`,question:`「生まれる（be born）」の意味だけに使うのはどちらですか。`,options:[`borne`,`born`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`「生まれる」は born。それ以外は borne です。`},{id:`q-born-4`,question:`空所に入る適切な語はどれですか。「Some diseases are air( ).（空気で運ばれる病気もある）」`,options:[`born`,`bore`,`bearing`,`borne`],correctAnswer:3,explanation:`「運ばれる」は borne（airborne＝空気で運ばれる）です。`},{id:`q-born-5`,question:`「運ぶ・耐える・負担する」の過去分詞はどちらですか。`,options:[`born`,`borne`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`それらは borne。born は「生まれる」専用です。`}]},{id:`stake-steak`,title:`stake と steak`,chapter:4,description:`同音 /steɪk/。stake「杭・賭け金・利害」（名詞）、steak「ステーキ（肉）」（名詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **stake と steak は同じ発音 /steɪk/（同音異義語）**。意味とスペルで決めます。
 
@@ -5891,7 +5884,7 @@ hangar はフランス語 hangar（小屋・格納庫）を経て、古フラン
 | emigrate | 出ていく | 移住して出る | They **emigrated from** Ireland.（彼らはアイルランドを出て移住した） |
 | immigrate | 入ってくる | 移住して入る | Many **immigrated to** the US.（多くが米国へ移住してきた） |
 
-🎯 覚え方：**e-（exit）で出る emigrate、im-（in）で入る immigrate**。出発国を言うなら emigrate from、到着国を言うなら immigrate to。名詞は emigrant／immigrant。
+🎯 覚え方：**e-（exit）で出る emigrate、im-（in）で入る immigrate**。emigrate は from（出発国）、immigrate は to（到着国）と組むのが基本ですが、emigrate to Canada（カナダへ移住する）のように反対側の国を言うこともできます。名詞は emigrant／immigrant。
 
 ### émigré というフランス語からの借用語
 
@@ -5907,9 +5900,9 @@ immigrant（入ってくる移住者）・emigrant（出ていく移住者）に
 
 ### よくある誤用
 
-⚠️ \`They emigrated to Canada last year, leaving their hometown behind.\`（誤・不自然）。「入ってくる」到着地を強調するなら **immigrate to**。emigrate は「出ていく」ことに重点を置く語で、通常は emigrate from（出発国）の形で使います。
+⚠️ \`My grandparents emigrated Japan in 1950.\`（誤）。emigrate は自動詞なので、国を直接続けることはできません。**emigrated from Japan**（日本から移住した）とします。
 
-⚠️ \`Many people immigrated from Ireland during the famine.\`（誤・不自然）。「出ていく」出発地を強調するなら **emigrate from**。immigrate は「入ってくる」ことに重点を置く語で、通常は immigrate to（到着国）の形で使います。`,keyPoints:[`emigrate＝（自国から）出ていく（e-＝exit・emigrate from）`,`immigrate＝（他国へ）入ってくる（im-＝in・immigrate to）`,`出発国なら emigrate、到着国なら immigrate`],quiz:[{id:`q-emigrate-1`,question:`空所に入る適切な語はどれですか。「Her family ( ) to Canada in 1990.（一家は1990年にカナダへ移住してきた）」`,options:[`emigrated`,`emigrate`,`immigrated`,`emigrates`],correctAnswer:2,explanation:`到着国（to Canada）へ入るので immigrate です。`},{id:`q-emigrate-2`,question:`空所に入る適切な語はどれですか。「Many people ( ) from Europe during the war.（戦時中、多くが欧州を出て移住した）」`,options:[`immigrated`,`immigrate`,`emigrated`,`immigrates`],correctAnswer:2,explanation:`出発国（from Europe）を出るので emigrate です。`},{id:`q-emigrate-3`,question:`「（自国を出て）移住する」を表すのはどちらですか。`,options:[`emigrate`,`immigrate`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`出るのは emigrate（e-＝exit）。入るのは immigrate です。`},{id:`q-emigrate-4`,question:`空所に入る適切な語はどれですか。「The country welcomed ( ) from many nations.（その国は多くの国からの移民を歓迎した）」`,options:[`emigrants`,`emigrate`,`immigrants`,`emigrated`],correctAnswer:2,explanation:`入ってくる移民は immigrant です。`},{id:`q-emigrate-5`,question:`im-（in＝入る）で「移住してくる」のはどちらですか。`,options:[`immigrate`,`emigrate`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`immigrate（im-＝in）が入る側。emigrate（e-＝exit）は出る側です。`}]},{id:`biannual-biennial`,title:`biannual と biennial`,chapter:2,description:`頻度が違う。biannual は「年に2回（半年ごと）」、biennial は「2年に1回」。`,content:`## 「年2回」か「2年に1回」かで見分ける
+⚠️ \`The country accepts many emigrants every year.\`（誤）。受け入れる側から見た「移民」は **immigrants**。emigrants は国を出ていく人を指します。`,keyPoints:[`emigrate＝（自国から）出ていく（e-＝exit・emigrate from）`,`immigrate＝（他国へ）入ってくる（im-＝in・immigrate to）`,`出ていく側の視点なら emigrate、入ってくる側の視点なら immigrate`],quiz:[{id:`q-emigrate-1`,question:`空所に入る適切な語はどれですか。「The new ( ) law decides who can come to live in the country.（新しい入国管理の法律は、誰がその国に住みに来られるかを定める）」`,options:[`emigration`,`emigrant`,`immigration`,`migrate`],correctAnswer:2,explanation:`入ってくる人の受け入れを定めるのは immigration（移住してくること）の法律です。`},{id:`q-emigrate-2`,question:`空所に入る適切な語はどれですか。「Many people ( ) from Europe during the war.（戦時中、多くが欧州を出て移住した）」`,options:[`immigrated`,`immigrate`,`emigrated`,`immigrates`],correctAnswer:2,explanation:`出発国（from Europe）を出るので emigrate です。`},{id:`q-emigrate-3`,question:`「（自国を出て）移住する」を表すのはどちらですか。`,options:[`emigrate`,`immigrate`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`出るのは emigrate（e-＝exit）。入るのは immigrate です。`},{id:`q-emigrate-4`,question:`空所に入る適切な語はどれですか。「The country welcomed ( ) from many nations.（その国は多くの国からの移民を歓迎した）」`,options:[`emigrants`,`emigrate`,`immigrants`,`emigrated`],correctAnswer:2,explanation:`入ってくる移民は immigrant です。`},{id:`q-emigrate-5`,question:`im-（in＝入る）で「移住してくる」のはどちらですか。`,options:[`immigrate`,`emigrate`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`immigrate（im-＝in）が入る側。emigrate（e-＝exit）は出る側です。`}]},{id:`biannual-biennial`,title:`biannual と biennial`,chapter:2,description:`頻度が違う。biannual は「年に2回（半年ごと）」、biennial は「2年に1回」。`,content:`## 「年2回」か「2年に1回」かで見分ける
 
 どちらも bi-（2）が付きますが、周期が正反対に近いほど違います。
 
@@ -5959,7 +5952,7 @@ bi- は「2」を表す接頭辞ですが、biweekly（隔週または週2回）
 
 ⚠️ set は他動詞が基本ですが、**目的語なしで自動詞になる決まった言い方**があります。**The sun sets in the west.**（太陽は西に沈む）、**The jelly has set.**（ゼリーが固まった）。この「沈む・固まる」の set は目的語をとりません。
 
-⚠️ 逆に sit にも他動詞用法があり、英国では **sit an exam**（試験を受ける）、**sit the baby down**（赤ちゃんを座らせる）と言います。基本の対（sit＝自／set＝他）を軸に、これらは例外として足します。
+⚠️ 逆に sit にも他動詞用法があり、英国では **sit an exam**（試験を受ける）と言います。また **sit the baby down**（赤ちゃんを座らせる）のような言い方もあります。基本の対（sit＝自／set＝他）を軸に、これらは例外として足します。
 
 🎯 覚え方：**自分が「座る」は sit（目的語なし）、物を「置く・定める」は set（目的語あり・put で置換可）**。沈む太陽と固まるゼリーだけ set が自動詞。
 
@@ -5981,9 +5974,8 @@ bi- は「2」を表す接頭辞ですが、biweekly（隔週または週2回）
 
 🎯 覚え方：**-al の continual は「たびたび（何度も・合間あり）」、-ous の continuous は「切れ目なくずっと」**。何度も繰り返すなら continual、ノンストップなら continuous。
 
-### 綴りの中の文字が意味のヒントになる
-
-continual は l（エル）が2つ連なっており、これを途切れ・区切りの印と結びつけて「間に挟まる（interrupted）」というイメージで覚える人もいます。一方 continuous は o と u が連続しており、切れ目なく音がつながる響きそのものが「途切れない（uninterrupted）」という意味と重なります。綴りの見た目から意味を連想する記憶法として広く使われています。
+### 言い換えて確かめる
+continual は repeated や frequent（何度も起こる）、continuous は nonstop や uninterrupted（途切れない）に置き換えて意味が通るかを確かめます。「何度も電話が鳴る」なら continual、「雨が一度もやまずに降り続く」なら continuous です。
 
 ### 実際の文章ではこの区別を守らない書き手も多い
 
@@ -6401,7 +6393,7 @@ look は後ろの前置詞で意味が大きく変わります。ここを取り
 
 ⚠️ \`I am seeing the mountain from here.\` も不自然です。「見える」は **I can see the mountain from here.**。
 
-🎯 覚え方：**look＝向ける、see＝入ってくる、watch＝追いかける**。止まっているものは look、目に入るものは see、動くものは watch。`,keyPoints:[`look (at)＝意識して視線を向ける（at が必要）`,`see＝目に入る・見える（can see。進行形にしない）`,`watch＝動くものを一定時間注視する（watch TV／watch a game）`,`look for＝探す、look after＝世話をする、look like＝似ている`],quiz:[{id:`q-look-1`,question:`空所に入る適切な語はどれですか。「( ) at the blackboard, please.（黒板を見てください）」`,options:[`See`,`Watch`,`Look`,`Seem`],correctAnswer:2,explanation:`視線を向ける動作は look at です。`},{id:`q-look-2`,question:`空所に入る適切な語はどれですか。「I can ( ) the sea from my window.（窓から海が見える）」`,options:[`look`,`see`,`watch`,`look at`],correctAnswer:1,explanation:`目に入って「見える」は see です。`},{id:`q-look-3`,question:`空所に入る適切な語はどれですか。「They ( ) the soccer match on TV last night.（昨夜テレビでサッカーの試合を見た）」`,options:[`watched`,`looked`,`saw at`,`looked`],correctAnswer:0,explanation:`動きを追い続ける観戦は watch です。`},{id:`q-look-4`,question:`look の後に目的語を置くとき、必要になる前置詞はどれですか。`,options:[`for のみ`,`at`,`to`,`不要`],correctAnswer:1,explanation:`「〜を見る」は look at 〜。look だけでは目的語を取れません。`},{id:`q-look-5`,question:`空所に入る適切な語句はどれですか。「I am ( ) my glasses. Have you seen them?（眼鏡を探しているの。見なかった？）」`,options:[`looking for`,`looking at`,`watching`,`seeing`],correctAnswer:0,explanation:`「探す」は look for。look at は視線を向ける、watch は動くものを追う意味です。`}]},{id:`during-while`,title:`during と while`,chapter:2,description:`どちらも「〜の間」。during は前置詞で後ろに名詞、while は接続詞で後ろに「主語＋動詞」の節が来る。`,content:`## 後ろに名詞が来るか、文が来るか
+🎯 覚え方：**look＝向ける、see＝入ってくる、watch＝追いかける**。止まっているものは look、目に入るものは see、動くものは watch。`,keyPoints:[`look (at)＝意識して視線を向ける（at が必要）`,`see＝目に入る・見える（can see。進行形にしない）`,`watch＝動くものを一定時間注視する（watch TV／watch a game）`,`look for＝探す、look after＝世話をする、look like＝似ている`],quiz:[{id:`q-look-1`,question:`空所に入る適切な語はどれですか。「( ) at the blackboard, please.（黒板を見てください）」`,options:[`See`,`Watch`,`Look`,`Seem`],correctAnswer:2,explanation:`視線を向ける動作は look at です。`},{id:`q-look-2`,question:`空所に入る適切な語はどれですか。「I can ( ) the sea from my window.（窓から海が見える）」`,options:[`look`,`see`,`watch`,`look at`],correctAnswer:1,explanation:`目に入って「見える」は see です。`},{id:`q-look-3`,question:`空所に入る適切な語はどれですか。「They ( ) the soccer match on TV last night.（昨夜テレビでサッカーの試合を見た）」`,options:[`watched`,`looked`,`saw at`,`looked for`],correctAnswer:0,explanation:`動きを追い続ける観戦は watch です。`},{id:`q-look-4`,question:`「〜を見る」の意味で look の後に目的語を置くとき、必要になる前置詞はどれですか。`,options:[`for のみ`,`at`,`to`,`不要`],correctAnswer:1,explanation:`「〜を見る」は look at 〜。look だけでは目的語を取れません。`},{id:`q-look-5`,question:`空所に入る適切な語句はどれですか。「I am ( ) my glasses. Have you seen them?（眼鏡を探しているの。見なかった？）」`,options:[`looking for`,`looking at`,`watching`,`seeing`],correctAnswer:0,explanation:`「探す」は look for。look at は視線を向ける、watch は動くものを追う意味です。`}]},{id:`during-while`,title:`during と while`,chapter:2,description:`どちらも「〜の間」。during は前置詞で後ろに名詞、while は接続詞で後ろに「主語＋動詞」の節が来る。`,content:`## 後ろに名詞が来るか、文が来るか
 
 意味はどちらも「**〜の間に**」ですが、**後ろに置ける形が違います**。
 
@@ -6421,11 +6413,11 @@ look は後ろの前置詞で意味が大きく変わります。ここを取り
 
 ### during は動詞 dure の現在分詞が前置詞に転用された語
 
-during はもともと「続く・持続する」を意味する動詞 dure（現在は廃語）の現在分詞で、durable（耐久性のある）・endure（耐え忍ぶ）と同じ語根を持つ。「〜が続いている間」という動詞的な意味が、そのまま前置詞として文法化した珍しい成り立ちを持つ。
+during はもともと「続く・持続する」を意味する動詞 dure（現在は廃語）の現在分詞で、durable（耐久性のある）・endure（耐え忍ぶ）と同じ語根を持つ。「〜が続いている間」という動詞的な意味が、そのまま前置詞になった。
 
 ### while は名詞としても使われる
 
-while は接続詞だけでなく、for a while（しばらくの間）・worth your while（あなたの時間をかける価値がある）のように「（ある長さの）時間」を意味する名詞としても使われる。during の後ろに置ける「期間」を表す名詞そのものが while という単語で表せる、という二重の役割を持っている。
+while は接続詞だけでなく、for a while（しばらくの間）・worth your while（あなたの時間をかける価値がある）のように「（ある長さの）時間」を意味する名詞としても使われる。
 
 ### meanwhile という複合語
 
@@ -6469,7 +6461,7 @@ almost は almost never（めったに〜ない）・almost always（ほとん�
 
 ⚠️ \`Almost students in the class passed the final exam.\`（誤）。「ほとんどの学生」のように名詞を直接修飾するなら **most**。almost は副詞なので、名詞を直接修飾することはできません（almost all students なら可）。
 
-⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most は名詞・代名詞を修飾する語で、動詞を修飾する副詞としては使えません。`,keyPoints:[`almost＝副詞。名詞を直接修飾しない`,`「ほとんどの〜」は most 〜 または almost all 〜`,`most of 〜 の of の後ろには the/my などの限定語が要る`],quiz:[{id:`q-almost-1`,question:`「ほとんどの生徒が試験に合格した」として正しい文はどれですか。`,options:[`Almost students passed the exam.`,`Almost of students passed the exam.`,`Most students passed the exam.`,`Most of students passed the exam.`],correctAnswer:2,explanation:`名詞を直接修飾できるのは most です。`},{id:`q-almost-2`,question:`almost を使って「ほとんどすべての客」を表すのはどれですか。`,options:[`almost customers`,`almost all customers`,`almost of customers`,`almost the customers`],correctAnswer:1,explanation:`almost は all を修飾して almost all 〜 の形にします。`},{id:`q-almost-3`,question:`almost の品詞はどれですか。`,options:[`形容詞`,`名詞`,`副詞`,`前置詞`],correctAnswer:2,explanation:`almost は副詞です。`},{id:`q-almost-4`,question:`空所に入る適切な語はどれですか。「I ( ) forgot your birthday.（もう少しで誕生日を忘れるところだった）」`,options:[`most`,`almost of`,`the most`,`almost`],correctAnswer:3,explanation:`動詞を修飾して「もう少しで」は almost です。`},{id:`q-almost-5`,question:`正しい形はどれですか。`,options:[`most of students`,`most of the students`,`almost of the students`,`most of student`],correctAnswer:1,explanation:`most of の後ろには the などの限定語つき名詞が必要です。`}]},{id:`client-customer`,title:`client と customer`,chapter:2,description:`customer は商品やサービスを買う客、client は専門的サービスを継続的に受ける依頼人。日本語ではどちらも「顧客」。`,content:`## 買う人か、依頼する人か
+⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most に「もう少しで」の意味はありません（What I like most のように動詞にかかる most は「いちばん」という意味です）。`,keyPoints:[`almost＝副詞。名詞を直接修飾しない`,`「ほとんどの〜」は most 〜 または almost all 〜`,`most of 〜 の of の後ろには the/my などの限定語が要る`],quiz:[{id:`q-almost-1`,question:`「ほとんどの生徒が試験に合格した」として正しい文はどれですか。`,options:[`Almost students passed the exam.`,`Almost of students passed the exam.`,`Most students passed the exam.`,`Most of students passed the exam.`],correctAnswer:2,explanation:`名詞を直接修飾できるのは most です。`},{id:`q-almost-2`,question:`almost を使って「ほとんどすべての客」を表すのはどれですか。`,options:[`almost customers`,`almost all customers`,`almost of customers`,`almost the customers`],correctAnswer:1,explanation:`almost は all を修飾して almost all 〜 の形にします。`},{id:`q-almost-3`,question:`almost の品詞はどれですか。`,options:[`形容詞`,`名詞`,`副詞`,`前置詞`],correctAnswer:2,explanation:`almost は副詞です。`},{id:`q-almost-4`,question:`空所に入る適切な語はどれですか。「I ( ) forgot your birthday.（もう少しで誕生日を忘れるところだった）」`,options:[`most`,`almost of`,`the most`,`almost`],correctAnswer:3,explanation:`動詞を修飾して「もう少しで」は almost です。`},{id:`q-almost-5`,question:`正しい形はどれですか。`,options:[`most of students`,`most of the students`,`almost of the students`,`most of student`],correctAnswer:1,explanation:`most of の後ろには the などの限定語つき名詞が必要です。`}]},{id:`client-customer`,title:`client と customer`,chapter:2,description:`customer は商品やサービスを買う客、client は専門的サービスを継続的に受ける依頼人。日本語ではどちらも「顧客」。`,content:`## 買う人か、依頼する人か
 
 どちらも「顧客」ですが、**関係の性質**が違います。
 
@@ -6908,7 +6900,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
 
 **for that purpose（その目的のために）と補って自然なら specially**です。目的や用途が背景にあります。
 
-💡 especially は文頭に置きません。\`Especially I like summer.\` は不自然で、\`I especially like summer.\` または \`I like summer especially.\` とします。ただし \`especially when 〜\` のように節を導く形は自然です。
+💡 especially は、主語を強調する文頭には置かないのがふつうです。\`Especially I like summer.\` は不自然で、\`I especially like summer.\` または \`I like summer especially.\` とします。\`especially when 〜\` のように節を導く形は自然です。
 
 💡 特定の相手や用途に合わせて設計された、という意味では **specially designed**（特別に設計された）が定型です。
 
@@ -6918,7 +6910,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
 
 ⚠️ 逆に「暑い日はとりわけ水分が要る」は程度の話なので **especially**。specially にすると「何かの目的のために」という妙な響きになります。
 
-🎯 覚え方：**e** で始まる **e**specially は **e**xtra（程度が上乗せ）、specially は **spec**ific purpose（特定の目的）。`,keyPoints:[`especially＝とりわけ・特に（程度が際立つ／particularly に近い）`,`specially＝特別に・その目的のために（specially designed など）`,`especially は文頭に置かない（especially when 〜 は可）`],quiz:[{id:`q-especially-1`,question:`空所に入る適切な語はどれですか。「I love fruit, ( ) peaches.（果物が好きで、とりわけ桃が好きだ）」`,options:[`especially`,`specially`,`special`,`especial`],correctAnswer:0,explanation:`程度が際立つことを示すので especially です。`},{id:`q-especially-2`,question:`空所に入る適切な語はどれですか。「These shoes are ( ) designed for running.（この靴は走るために特別に設計されている）」`,options:[`especially`,`specially`,`especial`,`specialty`],correctAnswer:1,explanation:`目的のための設計なので specially designed です。`},{id:`q-especially-3`,question:`especially と置き換えやすい語はどれですか。`,options:[`purposely`,`partly`,`particularly`,`rarely`],correctAnswer:2,explanation:`especially は particularly / above all に近い意味です。`},{id:`q-especially-4`,question:`語順として自然な文はどれですか。`,options:[`Especially I like winter.`,`Especially like I winter.`,`I especially like winter.`,`I like especially the winter especially.`],correctAnswer:2,explanation:`especially は文頭に置かず、動詞の前などに置きます。`},{id:`q-especially-5`,question:`2語の違いの説明として正しいものはどれですか。`,options:[`especially＝目的のために／specially＝程度が際立つ`,`especially＝程度が際立つ／specially＝ある目的のために`,`どちらも目的を表す`,`どちらも文頭にしか置けない`],correctAnswer:1,explanation:`程度が especially、目的が specially です。`}]},{id:`each-every`,title:`each と every`,chapter:2,description:`each は2つ以上を1つずつ個別に見る、every は3つ以上を全体としてまとめて見る。どちらも動詞は単数扱い。`,content:`## 一つずつ見るか、全体を見渡すか
+🎯 覚え方：**e** で始まる **e**specially は **e**xtra（程度が上乗せ）、specially は **spec**ific purpose（特定の目的）。`,keyPoints:[`especially＝とりわけ・特に（程度が際立つ／particularly に近い）`,`specially＝特別に・その目的のために（specially designed など）`,`especially は文頭で主語の前に置かないのがふつう（especially when 〜 は可）`],quiz:[{id:`q-especially-1`,question:`空所に入る適切な語はどれですか。「I love fruit, ( ) peaches.（果物が好きで、とりわけ桃が好きだ）」`,options:[`especially`,`specially`,`special`,`especial`],correctAnswer:0,explanation:`程度が際立つことを示すので especially です。`},{id:`q-especially-2`,question:`空所に入る適切な語はどれですか。「These shoes are ( ) designed for running.（この靴は走るために特別に設計されている）」`,options:[`especially`,`specially`,`especial`,`specialty`],correctAnswer:1,explanation:`目的のための設計なので specially designed です。`},{id:`q-especially-3`,question:`especially と置き換えやすい語はどれですか。`,options:[`purposely`,`partly`,`particularly`,`rarely`],correctAnswer:2,explanation:`especially は particularly / above all に近い意味です。`},{id:`q-especially-4`,question:`語順として自然な文はどれですか。`,options:[`Especially I like winter.`,`Especially like I winter.`,`I especially like winter.`,`I like especially the winter especially.`],correctAnswer:2,explanation:`especially は文頭に置かず、動詞の前などに置きます。`},{id:`q-especially-5`,question:`2語の違いの説明として正しいものはどれですか。`,options:[`especially＝目的のために／specially＝程度が際立つ`,`especially＝程度が際立つ／specially＝ある目的のために`,`どちらも目的を表す`,`どちらも文頭にしか置けない`],correctAnswer:1,explanation:`程度が especially、目的が specially です。`}]},{id:`each-every`,title:`each と every`,chapter:2,description:`each は2つ以上を1つずつ個別に見る、every は3つ以上を全体としてまとめて見る。どちらも動詞は単数扱い。`,content:`## 一つずつ見るか、全体を見渡すか
 
 どちらも「それぞれ・すべての」と訳せますが、**each は個々に注目し、every は全体をひとまとめに見ます**。
 
