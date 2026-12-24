@@ -9775,9 +9775,6 @@ male はラテン語 masculus（mas「男性」の指小形）に由来し、mas
 
 🎯 覚え方：**decent は「まとも（形容詞）」でアクセント前**、descent は「下る・家系（名詞）」でアクセント後ろ（ascent＝上昇と対）。下降・血統なら descent。
 
-### descent は descend の名詞
-descent は動詞 descend（降りる・下る）の名詞です。descend には be descended from ~（〜の子孫である）という形もあり、先祖から自分へと世代を下ってくるイメージから、descent は「家系・血統」も表します。
-
 ### descent は物理的な下降にも系譜にも使える二面性
 
 descent は飛行機の降下（The plane began its descent.）のような物理的な意味と、Americans of Irish descent（アイルランド系のアメリカ人）のような血統の意味の両方で使われます。どちらも「上から下へ、あるいは先祖から自分へと下って来る」という降りる・下るイメージでつながっており、一見無関係に見える二つの意味が同じ動詞 descend から自然に枝分かれしています。
