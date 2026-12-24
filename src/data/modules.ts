@@ -533,7 +533,7 @@ export const modules: Module[] = [
 
 ⚠️ 綴りの罠：**precede は -cede、proceed は -ceed** で終わります。英語で -ceed で終わる動詞は **proceed / exceed / succeed の3語だけ**。それ以外の「シード」は -cede（precede / recede / concede）と覚えると書き分けられます。
 
-⚠️ \`proceed\` は二重母音の -ee ですが、名詞形は **procedure**（-ce に戻る）。\`proceedure\` は誤りです。
+⚠️ 動詞の \`proceed\` は e が2つ並びますが、名詞の **procedure** は e が1つです。\`proceedure\` は誤りです。
 
 🎯 覚え方：**pre＝既に前にある（先行する）、pro＝これから前方へ動く（進む）**。`,
     keyPoints: [
@@ -545,7 +545,7 @@ export const modules: Module[] = [
     quiz: [
       {
         id: 'q-pre-1',
-        question: '空所に入る適切な語はどれですか。「The ceremony was ( ) by a moment of silence.（式典は黙とうに先立たれた）」',
+        question: '空所に入る適切な語はどれですか。「The ceremony was ( ) by a moment of silence.（式典の前に黙とうがあった）」',
         options: ['preceded', 'proceeded', 'precedes', 'proceeding'],
         correctAnswer: 0,
         explanation: '「〜の前に来る・先行する」は precede。pre（前に）が手がかり。',
@@ -681,7 +681,7 @@ export const modules: Module[] = [
 
 ### 保険業界だけに残る例外
 
-イギリス英語には、生命保険を insurance でなく **life assurance** と呼ぶ古い慣習が残っています。Prudential Assurance のような社名にその名残があり、「人の生死という不確実な出来事に保証を与える」という発想から assure 系の語が選ばれました。一般の火災保険・自動車保険は今も insurance と呼ぶので、assurance が使われるのは生命保険という一分野に限られます。
+イギリス英語には、生命保険を **life assurance** と呼ぶ言い方があります。Prudential Assurance のような社名にも見られます。死亡のようにいつか必ず起こる出来事に備える終身型を assurance、起こるかどうか分からない出来事に備えるものを insurance と呼び分ける、と説明されます（実際には混ぜて使われることもあります）。火災保険や自動車保険は insurance です。
 
 rest assured that ~（〜だから安心してください）という決まり文句もよく使われ、ここでは assure の過去分詞 assured が形容詞として定着しています。You can rest assured that your data is safe. のように、動詞 assure と同じく人を安心させる文脈で登場します。
 
@@ -1318,13 +1318,13 @@ beside the point（的外れで）という言い方もよく使われ、こち�
 
 🎯 見分け方：「**目的にかなうか**（道具・条件）」なら suitable、「**その場・礼儀にかなうか**（服装・言動・状況）」なら appropriate。重なる場面も多いですが、社会的な“ふさわしさ”を問うなら appropriate が自然です。
 
-📖 appropriate は動詞で「（資金などを）充てる・私物化する」の意味もあります（発音も変わる）。3級〜2級では形容詞の使い分けをまず押さえれば十分です。
+📖 appropriate は動詞で「（資金などを）充てる・私物化する」の意味もあります（発音も変わる）。まずは形容詞の使い分けを押さえれば十分です。
 
 ### 否定形になると重みが変わる
 
 inappropriate は unsuitable より強い否定を含み、社会的な規範を破ったというニュアンスを帯びます。inappropriate behavior（不適切な言動）は職場でのハラスメントや礼を欠く行為を指すのに対し、unsuitable candidate（不向きな候補者）は単に条件に合わないという事実を述べているだけで、道徳的な非難は含みません。
 
-suitable は動詞 suit（似合う・都合がよい）と語根を共有しており、Does this time suit you?（この時間で都合はいいですか）のように suit 単独でも「合う」を表せます。appropriate にはこうした無接尾辞の動詞形が無く、形容詞のまま使うのが基本です。
+suitable は動詞 suit（似合う・都合がよい）と語根を共有しており、Does this time suit you?（この時間で都合はいいですか）のように suit 単独でも「合う」を表せます。appropriate にも同じ綴りの動詞がありますが、「充てる・私物化する」という別の意味で、「合う」という意味はありません。
 
 前置詞は suitable for（〜に適した）、appropriate for／to（〜にふさわしい）のどちらも取りますが、appropriate to は「その状況に固有の」というつながりをやや強く示すときに好まれます。
 
@@ -1642,9 +1642,9 @@ so to speak（いわば）という決まり文句は、比喩的な言い方を
 
 ⚠️ \`She said to me a lie.\` のように say と tell を取り違える誤りもあります。「うそをつく」は定型で **tell a lie**（say a lie とは言いません）。
 
-⚠️ \`I talked English with him.\` も定番の誤りです。言語名を直接とるのは **speak**（speak English）。talk は言語名を目的語にとりません。
+⚠️ \`I talked English with him.\` は不自然です。「彼と英語で話した」は **I talked with him in English.** か **I spoke English with him.** にします。talk Japanese のように talk が言語名をとる言い方もありますが、「英語を話せる」のような言語の能力は **speak**（speak English）で表します。
 
-🎯 判断の手順：目的語に**言語名**が来る→speak、**人**が直接来る→tell、**内容（that節）**だけ→say、**about / with** が続く会話→talk。`,
+🎯 判断の手順：**言語の能力**を言う→speak、**人**が直接来る→tell、**内容（that節）**だけ→say、**about / with** が続く会話→talk。`,
     keyPoints: [
       'say＝内容に焦点（say to 人。say 人 は不可）',
       'tell＝人に伝える（tell 人 物／tell 人 to do）',
@@ -1789,7 +1789,7 @@ economical の対義語は uneconomical で、This car is uneconomical to run.�
 
 ### 冠詞にまで痕跡が残る語
 
-historic には an historic moment という古い言い方が今も残ります。h を発音しない話し方が主流だった時代の名残で、母音の前に付ける an が使われましたが、現在は h をはっきり発音するので a historic が標準です。historical にはこの古い慣習はほぼ見られません。
+historic には an historic moment という古い言い方が今も残ります。h を弱く発音する、あるいは発音しない話し方があった名残で、母音の前に付ける an が使われてきました。現在は h を発音して a historic とするのが一般的です。historical にも同じく an historical という言い方があります。
 
 作品のジャンルを表すときは historical のほうが定着しており、historical fiction（歴史小説）・historical drama（時代劇）のように「過去を舞台にした」という中立的な意味で使われます。historic fiction という言い方は一般的ではありません。
 
@@ -2016,7 +2016,7 @@ respectful の反対は disrespectful（失礼な）で、be disrespectful of so
 
 ### industry という名詞のほうが先に「勤勉」だった
 
-名詞 industry は元々「勤勉・精を出すこと」という意味で使われており、a man of industry（勤勉な人）のような言い方が古くからありました。「産業・製造業」という今よく使う意味は、工場が勤勉に稼働する様子から後に広がったもので、**industrious のほうが industry の古い意味に近い**という順序になっています。
+名詞 industry は元々「勤勉・精を出すこと」という意味で使われており、a man of industry（勤勉な人）のような言い方が古くからありました。「産業・製造業」という今よく使う意味は、こつこつ働くことから組織的な仕事や生産活動へと意味が広がったもので、**industrious のほうが industry の古い意味に近い**という順序になっています。
 
 イギリス英語では industrial action（労働争議・ストライキ）という言い方がよく使われ、take industrial action（争議行為に出る）のように使われます。この industrial は「工業の」という直訳では意味が通らず、労使関係という特定の文脈で覚える必要がある熟語です。
 
@@ -2169,7 +2169,7 @@ It was considerate of you to do ~（〜してくれるとは思いやりがあ�
 
 effective には「（規則・契約が）発効して」という意味もあり、effective from April 1（4月1日発効）・effective immediately（即時発効）のように使われます。この用法は結果の良し悪しでなく、**いつから有効になるか**という時期を示すもので、efficient には対応する使い方がありません。
 
-ビジネス用語では cost-effective（費用対効果が良い）が定着表現として広く使われますが、cost-efficient は日常的にはあまり使われません。費用の話をするときは、無駄のなさより「払った分に見合う結果が出るか」に焦点が置かれるため、effective 系の語のほうが好まれます。
+ビジネス用語では cost-effective（費用対効果が良い）が定着表現として広く使われます。cost-efficient（費用の無駄がない）という言い方もありますが、cost-effective のほうがよく使われます。
 
 効率を表す名詞 efficiency は物理学でも使われ、機関の効率を熱効率（thermal efficiency）と呼ぶように、エネルギーの入力に対する出力の比率という工学的な意味も持ちます。effectiveness にはこうした数値化された技術用語としての用法はありません。
 
@@ -2244,7 +2244,7 @@ effective には「（規則・契約が）発効して」という意味もあ�
 
 personnel はフランス語をそのまま取り入れた借用語で、後ろにアクセントが来るのもフランス語式の発音が残っているためです。personal は古くから英語に定着した形容詞で英語式に前アクセントになっており、綴りが一文字違うだけの2語が、実は取り込まれた時代も経路も別だったことになります。
 
-personnel は不可算名詞として扱われ、personnels という複数形は存在しません。military personnel（軍関係者）・medical personnel（医療従事者）のように「〜に従事する人々全体」を指す集合名詞として使われます。
+personnel は「職員たち」の意味では複数扱いの集合名詞で、ふつう personnels という形にはしません（人事部の意味では単数扱いもされます）。military personnel（軍関係者）・medical personnel（医療従事者）のように「〜に従事する人々全体」を指す集合名詞として使われます。
 
 かつては人事部を Personnel Department と呼びましたが、現在は Human Resources（HR）という呼び方が主流になっています。personnel file（人事記録）・personnel management（人事管理）のような複合語には今も personnel が残っていますが、部署名としては HR に置き換わりつつあります。
 
@@ -2393,12 +2393,9 @@ complain には complain of ~（〜を訴える）という語法もあり、He 
 
 🎯 接尾辞で覚える：**-ative＝（想像する）能力がある（豊か）**、**-ary＝実在しない（架空）**、**-able＝（想像）できる**。
 
-### imaginable は名詞のあとに置かれることが多い
-
-imaginable は every imaginable excuse（考えうる限りのあらゆる言い訳）のように、修飾する名詞の後ろに置かれる語順が定番です。imaginative・imaginary が名詞の前に来る普通の形容詞なのに対し、imaginable は every・any・the best など**最上級や全称の語と組んで名詞の直後に付く**という独特の使われ方をします。
-
-数学の imaginary number（虚数）は、実際に存在しない値という意味から転用された専門用語で、architecture（建築）のimaginative designと同じ語根から出ながら、日常の「空想」とはかけ離れた分野で使われています。
-
+### imaginable は every や最上級と組む
+imaginable は every や最上級と組んで「考えられる限りの」と強調するのが定番です。every imaginable excuse（考えうる限りのあらゆる言い訳）のように名詞の前にも、the best solution imaginable（考えうる最高の解決策）のように名詞のあとにも置けます。
+imaginary は数学の imaginary number（虚数）のように、専門用語にも使われます。
 imaginative の対義語 unimaginative（発想が乏しい）は創作物や企画への評価によく使われ、an unimaginative solution（ありきたりな解決策）のように新しさの欠如を指摘する場面で登場します。
 
 ### よくある誤用
@@ -2474,7 +2471,7 @@ imaginative の対義語 unimaginative（発想が乏しい）は創作物や企
 
 会話では I literally died laughing.（笑い死ぬかと思った）のように、literally が誇張の強調語として使われることがあります。実際には死んでいないので本来の「文字どおり」とは矛盾しますが、この用法は広く定着しており、辞書にも口語的用法として記載されています。
 
-literate は identity のように -cy を付けて名詞化でき、literacy（識字・読み書き能力）に加え、computer-literate（パソコンに強い）・media-literate（メディアを読み解く力がある）のように**特定分野への精通**を表す複合語にも広がっています。この拡張用法は literal・literary には見られません。
+literate の名詞形は literacy（識字・読み書き能力）です。また、computer-literate（パソコンに強い）・media-literate（メディアを読み解く力がある）のように**特定分野への精通**を表す複合語にも広がっています。この拡張用法は literal・literary には見られません。
 
 反対語はそれぞれ形が違い、literate の反対は illiterate（読み書きができない）、literal の反対は figurative（比喩的な）で、否定の接頭辞を付ける illiterate とは作り方が異なります。
 
@@ -4111,7 +4108,7 @@ eat crow（自分の非を認めて屈辱を味わう）は、カラスが不味
 
 ### quite は修飾する形容詞によって強さが変わる
 
-quite good（まあまあ良い）のように、程度に幅のある形容詞の前では quite は「そこそこ・まずまず」という控えめな意味になります。ところが quite amazing（実に素晴らしい）・quite impossible（まったく不可能）のように、程度に幅のない極端な形容詞の前では、quite は逆に「完全に・まったく」という強い意味に変わります。
+quite good（イギリス英語で「まあまあ良い」。アメリカ英語では「かなり良い」）のように、程度に幅のある形容詞の前では quite は「そこそこ・まずまず」という控えめな意味になります。ところが quite amazing（実に素晴らしい）・quite impossible（まったく不可能）のように、程度に幅のない極端な形容詞の前では、quite は逆に「完全に・まったく」という強い意味に変わります。
 
 この違いは日本語の「かなり」だけでは訳しきれないので、修飾している形容詞が**段階的に変化しうる語か、それとも極端で二択の語か**を見て強さを判断する必要があります。
 
@@ -4213,7 +4210,7 @@ then には the then president（当時の大統領）のように、名詞の�
       {
         id: 'q-than-2',
         question: '空所に入る適切な語はどれですか。「First mix the flour, ( ) add the eggs.（まず粉を混ぜ、それから卵を加える）」',
-        options: ['then', 'than', 'that', 'than'],
+        options: ['then', 'than', 'that', 'thin'],
         correctAnswer: 0,
         explanation: '順序「それから」は then です。',
       },
@@ -4227,7 +4224,7 @@ then には the then president（当時の大統領）のように、名詞の�
       {
         id: 'q-than-4',
         question: '空所に入る適切な語はどれですか。「If it rains, ( ) we will stay home.（雨なら、そのときは家にいる）」',
-        options: ['then', 'than', 'that', 'than'],
+        options: ['then', 'than', 'that', 'thin'],
         correctAnswer: 0,
         explanation: '条件の帰結「そのときは・それなら」は then です。',
       },
@@ -5137,7 +5134,7 @@ angle はラテン語 angulus（角・曲がり角）に由来し、体の「曲
 | thr**ough** | /θruː/ | 前置詞：〜を通って | We walked **through** the park.（公園を通り抜けた） |
 | th**orough** | /ˈθʌrə/ | 形容詞：徹底的な | She did a **thorough** cleaning.（彼女は徹底的に掃除した） |
 
-🎯 覚え方：**through は「スルー」＝通り抜ける前置詞**。thorough は tho-rough で o がふたつ、「（ろくろく＝徹底して）」と形容詞。名詞を修飾していれば thorough。
+🎯 覚え方：**through は「スルー」＝通り抜ける前置詞**。thorough は o がふたつの「徹底的な」という形容詞で、名詞を修飾していれば thorough。
 
 ### through には形容詞の用法もある
 
@@ -5796,7 +5793,7 @@ diary はラテン語 diarium（一日の記録）、さらに dies（日）に�
       {
         id: 'q-diary-2',
         question: '「乳製品・酪農」という意味の語はどれですか。',
-        options: ['diary', 'daily', 'dairy', 'dairyy'],
+        options: ['diary', 'daily', 'dairy', 'daisy'],
         correctAnswer: 2,
         explanation: '「乳製品・酪農」は dairy /ˈdɛəri/ です。',
       },
@@ -5846,9 +5843,9 @@ diary はラテン語 diarium（一日の記録）、さらに dies（日）に�
 
 法廷では counsel for the defense（弁護側代理人）・counsel for the prosecution（検察側代理人）のように、counsel が弁護士団を集合的に指す硬い表現として使われます。councilにはこの法廷用語としての意味はありません。
 
-council のメンバーは councillor（議員・評議員）と綴り、counsel から相談を受ける counselor（カウンセラー・相談員）とは l の数（councillor は l がふたつ、counselor は l がひとつ）で見分けられます。
+council のメンバーは councillor（米式は councilor、議員）、相談に乗る人は counselor（英式は counsellor、カウンセラー）です。l の数は英米で変わるので、見分けるときは coun のあとが **cil** か **sel** かを見ます。
 
-さらに紛らわしい同音語として consul（領事）があり、外国に駐在してその国との外交・領事業務を行う公務員を指します。council（議会）・counsel（助言）・consul（領事）は発音がほぼ同じ三つ子で、文脈の話題（自治体か、助言か、外交か）でしか判別できません。
+綴りの似た語に consul（領事）があります。外国に駐在して領事業務を行う公務員のことで、発音は /ˈkɒnsəl/（米 /ˈkɑːnsəl/）と、council・counsel とは母音が違います。
 
 ### よくある誤用
 
@@ -6080,7 +6077,7 @@ study は「勉強する」という**過程**、learn は「身につく」と�
 
 一台の車に 300 万円という数字がついているとき、店から見ればそれは price です。値札に書かれ、交渉して上下する数字を指します。同じ車を買う側から見ると、300 万円は cost になります。自分の側から出ていくもの、という視点です。
 
-この「出ていくもの」はお金に限りません。cost は時間や健康や人間関係にも使えます。at the cost of one's health なら健康を引き換えにした、という意味で、ここに price は入りません。逆に at any price は「いくら払ってでも」から転じて、犠牲をいとわない決意を表します。**視点がどちら側にあるか**を見れば、慣用句もつながって覚えられます。
+この「出ていくもの」はお金に限りません。cost は時間や健康や人間関係にも使えます。at the cost of one's health なら健康を引き換えにした、という意味です。price を使った at the price of 〜 という言い方もあります。逆に at any price は「いくら払ってでも」から転じて、犠牲をいとわない決意を表します。**視点がどちら側にあるか**を見れば、慣用句もつながって覚えられます。
 
 動詞になると差はもっとはっきりします。This car costs 3 million yen とは言えますが、prices は「値をつける」という別の動作です。
 
@@ -6104,10 +6101,10 @@ study は「勉強する」という**過程**、learn は「身につく」と�
       },
       {
         id: 'q-price-2',
-        question: '空所に入る適切な語はどれですか。「The ( ) of oil is rising.（石油の価格が上がっている）」',
+        question: '空所に入る適切な語はどれですか。「The ( ) on the tag says 50 dollars.（値札の価格は50ドルだ）」',
         options: ['price', 'cost', 'costs', 'priced'],
         correctAnswer: 0,
-        explanation: '「価格・売値」は名詞 price です。',
+        explanation: '値札に書かれた「価格・売値」は名詞 price です。',
       },
       {
         id: 'q-price-3',
@@ -6125,10 +6122,10 @@ study は「勉強する」という**過程**、learn は「身につく」と�
       },
       {
         id: 'q-price-5',
-        question: '空所に入る適切な語はどれですか。「They lowered the ( ) to attract buyers.（買い手を引き込むため値段を下げた）」',
+        question: '空所に入る適切な語はどれですか。「The seller lowered the asking ( ).（売り手は希望価格を下げた）」',
         options: ['price', 'cost', 'costs', 'costly'],
         correctAnswer: 0,
-        explanation: '売り手がつける「売値」は price です。',
+        explanation: 'asking price で「売り手の希望価格」。売り手がつける値は price です。',
       },
     ],
   },
@@ -6155,7 +6152,7 @@ study は「勉強する」という**過程**、learn は「身につく」と�
 
 ### travel の語源は拷問器具 tripalium に遡る
 
-travel は元をたどると古フランス語 travail（労苦・苦しい努力）に由来し、さらにラテン語 tripalium（三本の杭からなる拷問具）にまで遡る。中世の移動が命がけの苦難を伴ったことが、この語の成立に影を落としている。日常語の travel からは想像しにくいが、travail（産みの苦しみ・激しい労苦）は今も英語に残る同根語である。
+travel は元をたどると古フランス語 travail（労苦・苦しい努力）に由来し、さらにラテン語 tripalium（三本の杭からなる拷問具）にまで遡るとされる。中世の移動が命がけの苦難を伴ったことが、この語の成立に影を落としている。日常語の travel からは想像しにくいが、travail（産みの苦しみ・激しい労苦）は今も英語に残る同根語である。
 
 ### journey はフランス語で「一日分の道のり」
 
@@ -6319,9 +6316,8 @@ succeed には「成功する」と「後を継ぐ」という二つの意味が
 
 SF作品で頻出する「並行世界」は、アメリカ英語では alternate universe、イギリス英語では alternative universe と表記が割れる。アメリカ英語では alternate が alternative の意味領域に踏み込んで使われる場面が多く、両語の境界がイギリス英語ほど厳密でないことを示す一例である。
 
-### 語源：alter「二つのうちの他方」から分かれた歴史
-
-どちらの語もラテン語 alter（二つのうちの他方）に由来する。alternate は「交互に行う」を意味する alternare から中英語期に借用され、「一つおきに起こる」という周期的な意味を保持した。一方 alternative は16世紀に「二つの選択肢の間で選ぶ」という意味を表すために新しく作られた語で、alternate よりも遅れて英語に定着した。
+### 語源はどちらもラテン語 alter
+どちらの語もラテン語 alter（二つのうちの他方）にさかのぼります。alternate は「交互に行う」を意味するラテン語 alternare から来ていて、「一つおきに起こる」という意味を保っています。alternative は「二つのうちのどちらか」を表し、英語では16世紀から使われています。
 
 ### よくある誤用
 
@@ -6813,7 +6809,7 @@ third・fourth・fifth と序数を並べたとき、そこに forth が並ぶ�
       {
         id: 'q-device-2',
         question: '「装置・機器」という意味の名詞はどれですか。',
-        options: ['devise', 'devices\'', 'device', 'devising'],
+        options: ['devise', 'devised', 'device', 'devising'],
         correctAnswer: 2,
         explanation: '名詞「装置」は device /dɪˈvaɪs/ です。',
       },
@@ -8377,7 +8373,7 @@ success 自体は名詞専用で、形容詞として「成功した」を表し
 
 ### よくある誤用
 
-⚠️ \`After years of hard work, he finally succeeded a successful business.\`（誤）。「成功する」は動詞 **succeed**（succeed in doing）。success は名詞「成功」を表す語なので、動詞の位置に置くことはできません。
+⚠️ \`After years of hard work, he finally success in starting his own business.\`（誤）。「成功する」は動詞 **succeed**（succeed in doing）。success は名詞「成功」を表す語なので、動詞の位置に置くことはできません。
 
 ⚠️ \`The new product was a great succeed for the company this year.\`（誤）。「成功（という結果・状態）」は名詞 **success**。succeed は動詞「成功する」を表す語なので、a のあとの名詞の位置には使えません。`,
     keyPoints: [
@@ -8389,7 +8385,7 @@ success 自体は名詞専用で、形容詞として「成功した」を表し
       {
         id: 'q-success-1',
         question: '空所に入る適切な語はどれですか。「If you keep trying, you will ( ).（努力を続ければ成功する）」',
-        options: ['success', 'successful', 'succeeds\'', 'succeed'],
+        options: ['success', 'successful', 'successfully', 'succeed'],
         correctAnswer: 3,
         explanation: '動詞「成功する」は succeed です。',
       },
@@ -8482,9 +8478,9 @@ further には動詞の用法があり、further your career（キャリアを�
       {
         id: 'q-farther-3',
         question: '空所に入る適切な語はどれですか。「We can\'t walk any ( ); I\'m exhausted.（もうこれ以上歩けない、へとへとだ）」',
-        options: ['further', 'far', 'furthest', 'farther'],
+        options: ['farthest', 'far', 'furthest', 'farther'],
         correctAnswer: 3,
-        explanation: '物理的な距離「これ以上遠く」は farther が自然です（further も可）。',
+        explanation: '「これ以上遠く」という比較級が必要です。farther が物理的な距離を表します（further も使われます）。',
       },
       {
         id: 'q-farther-4',
@@ -9023,7 +9019,7 @@ conscience は a guilty conscience（やましい良心）・a clear conscience�
       {
         id: 'q-conscious-1',
         question: '空所に入る適切な語はどれですか。「Her ( ) would not let her lie.（良心が彼女に嘘をつかせなかった）」',
-        options: ['conscious', 'consciously', 'consciences\'', 'conscience'],
+        options: ['conscious', 'consciously', 'conscientious', 'conscience'],
         correctAnswer: 3,
         explanation: '名詞「良心」は conscience です。',
       },
@@ -9153,7 +9149,7 @@ moral に e を一つ足すだけで、単語は個人の倫理から集団の�
 
 ### void と同じ語根から生まれた avoid
 
-avoid はラテン語 vacuus（空の）に由来する void（無効にする・空にする）と同じ語根を持ち、もとは「（場所を）空にする・立ち去る」という意味だった。そこから「（好ましくないものが起きる場所を）自分から空ける＝避ける」という現代の意味に発展した。voidable（無効にしうる）という法律用語にも同じ語根が残っている。
+avoid は void（空の・無効にする）と同じく「空っぽの」を表すラテン語にさかのぼり、もとは「（場所を）空にする・立ち去る」という意味だった。そこから「（好ましくないものが起きる場所を）自分から空ける＝避ける」という現代の意味に発展した。voidable（無効にしうる）という法律用語にも同じ語根が残っている。
 
 ### prevent はラテン語で「先に来る」を意味した
 
@@ -9161,7 +9157,7 @@ prevent はラテン語 praevenire（pre-「前に」+ venire「来る」）に�
 
 ### preventable disease という医療用語
 
-prevent の形容詞形 preventable は preventable disease（予防可能な病気）のように公衆衛生の分野で頻出する。avoid にも avoidable という同型の形容詞はあるが、医療・疫学の専門文脈では prevent 系の語がほぼ一貫して使われる。
+prevent の形容詞形 preventable は preventable disease（予防可能な病気）のように公衆衛生の分野でよく使われます。avoid の形容詞形 avoidable もこの分野で使われ、avoidable mortality（回避可能な死亡）は、予防できる死亡と治療で防げる死亡を合わせた統計の用語です。
 
 ### よくある誤用
 
@@ -9177,7 +9173,7 @@ prevent の形容詞形 preventable は preventable disease（予防可能な病
       {
         id: 'q-avoid-1',
         question: '空所に入る適切な語はどれですか。「Seatbelts ( ) drivers from serious injury.（シートベルトは運転者の重傷を防ぐ）」',
-        options: ['avoid', 'prevent', 'avoided', 'prevents\''],
+        options: ['avoid', 'prevent', 'avoided', 'avoiding'],
         correctAnswer: 1,
         explanation: 'prevent 人 from ~「〜を防ぐ・妨げる」の prevent です。',
       },
@@ -9197,10 +9193,10 @@ prevent の形容詞形 preventable は preventable disease（予防可能な病
       },
       {
         id: 'q-avoid-4',
-        question: '空所に入る適切な語はどれですか。「Wash your hands to ( ) infection.（感染を防ぐため手を洗って）」',
+        question: '空所に入る適切な語はどれですか。「Vaccines help ( ) the disease from spreading.（ワクチンは病気が広がるのを防ぐ助けになる）」',
         options: ['avoid', 'prevent', 'avoided', 'avoiding'],
         correctAnswer: 1,
-        explanation: '「（感染が起きるのを）防ぐ」は prevent です（avoid も可だが「防ぐ」は prevent が中心）。',
+        explanation: '「（もの）が〜するのを防ぐ」は prevent ~ from doing です。avoid はこの形をとりません。',
       },
       {
         id: 'q-avoid-5',
@@ -9779,9 +9775,8 @@ male はラテン語 masculus（mas「男性」の指小形）に由来し、mas
 
 🎯 覚え方：**decent は「まとも（形容詞）」でアクセント前**、descent は「下る・家系（名詞）」でアクセント後ろ（ascent＝上昇と対）。下降・血統なら descent。
 
-### a person of decent descent という語呂合わせが英語圏でも知られている
-
-decent と descent は発音が近いため、a person of decent descent（まともな家柄の人）という語呂合わせが英語の言葉遊びとして知られています。descent が「家系・血統」を意味するのは、動詞 descend（降りる・（先祖から）下って来る）から、世代を下って自分に至る系譜というイメージで名詞化されたためです。
+### descent は descend の名詞
+descent は動詞 descend（降りる・下る）の名詞です。descend には be descended from ~（〜の子孫である）という形もあり、先祖から自分へと世代を下ってくるイメージから、descent は「家系・血統」も表します。
 
 ### descent は物理的な下降にも系譜にも使える二面性
 
@@ -9862,9 +9857,8 @@ decent は excellent（優秀な）ほど強くはなく、「十分にまとも
 
 **salary 系**：形容詞 **salaried**（給与制の・月給の＝a salaried employee）は、salary の中心の意味そのものです。**wage 系**：複合語 **a living wage**（生活できる最低限の賃金）、慣用句 **wage war**（（戦争・キャンペーンを）遂行する）は、wage が動詞としても使われることを示す表現です。
 
-### salary の語源はローマ兵士への「塩の手当」
-
-salary はラテン語 salarium（塩の手当）に由来し、さらに sal（塩）から派生した語である。ローマ時代、兵士に塩を買うための手当が支給されていたことに由来するとされ（塩そのもので支払われたという説は史料上の裏付けが弱いとされる）、成句 worth one's salt（その塩に見合う働きをする＝有能である）にも同じ塩の連想が残っている。
+### salary の語源は「塩」につながる
+salary はラテン語 salarium に由来し、sal（塩）から派生した語です。ローマの兵士が塩を買う手当を受けた、あるいは塩そのもので支払われた、という話が広く知られていますが、古代の史料でははっきり確かめられません。成句 worth one's salt（給料に見合う働きをする＝有能な）にも塩の連想が残っています。
 
 ### wage は gage・wager と同じ語根
 
@@ -10545,7 +10539,7 @@ allowed は be allowed to do（〜することが許されている）という�
 | imply | 話し手 | ほのめかす | His silence **implied** disagreement.（彼の沈黙は反対を暗に示した） |
 | infer | 聞き手 | 推測する | From her tone, I **inferred** she was upset.（口調から動揺していると推測した） |
 
-🎯 覚え方：**imply は「中に込めて出す（in＋ply）＝ほのめかす」送り手**、infer は「中から引き出す（in＋fer）＝推測する」受け手。言う側は imply、読み取る側は infer。
+🎯 覚え方：**imply は「中に包み込んで出す（im＋ply）＝ほのめかす」送り手**、infer は包まれた中身を読み取る受け手。言う側は imply、読み取る側は infer。
 
 ### 「投げる側」と「受け取る側」で覚える
 
@@ -10573,7 +10567,7 @@ imply の名詞形は implication（含意・暗示）、infer の名詞形は i
       {
         id: 'q-imply-1',
         question: '空所に入る適切な語はどれですか。「Readers can ( ) the theme from the story.（読者は物語からテーマを読み取れる）」',
-        options: ['imply', 'infer', 'implies', 'inferred\''],
+        options: ['imply', 'infer', 'implies', 'inferring'],
         correctAnswer: 1,
         explanation: '受け手が「推測する・読み取る」は infer です。',
       },
@@ -10628,11 +10622,11 @@ imply の名詞形は implication（含意・暗示）、infer の名詞形は i
 
 ### 語源から見た意志の向き
 
-refuse はラテン語 refundere（注ぎ戻す）に由来し、差し出されたものを「押し返す・受け取らない」という一方的な拒絶のイメージを持ちます。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。同じ「re-（戻す）」を含みながら、注ぐ動作と投げる動作という異なる原義が、受け取らない refuse と審査して落とす reject の違いに対応しています。
+refuse はラテン語 refundere（注ぎ戻す）に由来し、差し出されたものを「押し返す・受け取らない」というイメージがあるとされます。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。
 
 ### refuse は物にも人にも使える柔軟さがある
 
-refuse は refuse a gift（贈り物を受け取らない）、refuse an offer（申し出を断る）のように、抽象的な申し出だけでなく具体的な物にも使えます。reject もplant reject a graft（移植片を拒絶する）のように医学用語（拒絶反応＝rejection）としても使われ、この場合は身体が異物を「受け入れない」という判定のニュアンスが生きています。
+refuse は refuse a gift（贈り物を受け取らない）、refuse an offer（申し出を断る）のように、抽象的な申し出だけでなく具体的な物にも使えます。reject は The body rejected the transplanted kidney.（体が移植された腎臓を拒絶した）のように医学でも使われ（拒絶反応＝rejection）、この場合は身体が異物を「受け入れない」という判定のニュアンスが生きています。
 
 ### 名詞形が示す結果の重さ
 
@@ -10711,7 +10705,7 @@ notice は動詞だけでなく「通知・掲示・予告」を表す名詞と�
 
 ### realize にはもう一つの意味がある
 
-realize には「実現する」という意味もあり、He finally realized his dream of opening a restaurant.（彼はついにレストランを開くという夢を実現した）のように、理解する対象が「事実」ではなく「望み・計画」のときにこの意味になります。頭の中で「分かる」realize と、現実の形にする「実現する」realize は同じ語がになっている二つの顔です。
+realize には「実現する」という意味もあり、He finally realized his dream of opening a restaurant.（彼はついにレストランを開くという夢を実現した）のように、理解する対象が「事実」ではなく「望み・計画」のときにこの意味になります。頭の中で「分かる」realize と、現実の形にする「実現する」realize は同じ語が持つ二つの顔です。
 
 ### 綴りの英米差
 
@@ -11330,7 +11324,7 @@ new はラテン語 novus、ギリシャ語 neos、サンスクリット語 nava
 | home 系 | house 系 |
 | --- | --- |
 | homework 宿題 | housework 家事 |
-| homesick 郷愁 | housewife 主婦 |
+| homesick ホームシックの | housewife 主婦 |
 | hometown 故郷 | full house 満員 |
 | at home くつろぐ | White House |
 
@@ -11456,10 +11450,10 @@ receive の名詞は receipt（領収書、受領）、accept の名詞は accep
       },
       {
         id: 'q-receive-4',
-        question: '空所に入る適切な語はどれですか。「She ( ) many gifts but returned some.（多くの贈り物を受け取ったが、いくつか返した）」',
-        options: ['received', 'accepted', 'accepts', 'accepting'],
+        question: '空所に入る適切な語はどれですか。「She ( ) many gifts, but she did not accept all of them.（多くの贈り物を受け取ったが、すべてを受け入れたわけではない）」',
+        options: ['received', 'receive', 'receiving', 'receipt'],
         correctAnswer: 0,
-        explanation: '「（届いて）手にした」は receive。承諾とは別です。',
+        explanation: '「（届いて）手にした」は receive（過去形 received）。承諾して受け入れる accept とは別です。',
       },
       {
         id: 'q-receive-5',
@@ -12093,9 +12087,9 @@ warn は見た目どおりの動詞で、warn-warned-warned と規則的に活�
 
 allow は古フランス語 alouer の段階で、ラテン語 allaudare（称賛する）と allocare（割り当てる）という**別々の2つの動詞**が混同・合流してできた語である。「称賛する→承認して割り当てる→許可する」という意味の連鎖が、現代の「許す」と「（allowance のように）割り当てる・与える」という2つの意味の両方に痕跡を残している。
 
-### let はかつて「妨げる」という正反対の意味も持っていた
+### 「妨げる」という意味の let もある
 
-let は9世紀から「妨げる・邪魔する」という、現在とは正反対の意味でも使われてきた語で、without let or hindrance（何の妨げもなく）という法律文書の定型句にその名残がある。1つの語が正反対の2つの意味を持つ「自己対義語（contronym）」の代表例で、テニスの「レット」（ネットに触れて無効になること）にも同じ語源が残っている。
+without let or hindrance（何の妨げもなく）という法律文書の定型句の let は「妨げ」という意味で、「許す」の let とは正反対です。この let は古英語 lettan（妨げる・遅らせる）に由来し、「許す」の let（古英語 lætan）とはもともと別の語でした。綴りと発音が同じ形になったため、1つの語が反対の意味を持つように見えます。テニスの「レット」（打ち直し）は、この「妨げ」の let です。
 
 ### permit は mission・transmit と同じ語根
 
@@ -12176,9 +12170,8 @@ reputation（評判）のように earn にも gain にも付く名詞では、e
 
 gain には gain ground（形勢を盛り返す・優勢になる）、gain access（アクセス権を得る）、gain speed（速度を増す）のように、努力の対価という意味を経由せず、単に何かが増えたり近づいたりすることを表す用法があります。The train is gaining speed.（列車は加速している）を earn で言い換えることはできません。
 
-### earned run のような専門用語にも痕跡が残る
-
-野球の earned run（自責点）は、守備側のミスによらず打者が「働いて」得点を許した場合を指す統計用語で、earn の「対価としてもたらされた」という核の意味がそのまま専門用語に転用された例です。unearned run（守備側のミスによる失点）と対になっており、gain では表せない区別です。
+### earned run という野球の用語
+野球の earned run（自責点のもとになる得点）は、守備の失策によらずに記録された失点を指します。失策がからんだ失点は unearned run（非自責点）と呼び、投手の責任とは分けて数えます。ここでは earn が「投手の投球の結果として取られた」という意味合いで使われています。
 
 ### よくある誤用
 
@@ -12215,9 +12208,9 @@ gain には gain ground（形勢を盛り返す・優勢になる）、gain acce
       {
         id: 'q-earn-4',
         question: '空所に入る適切な語はどれですか。「Over the years he ( ) their trust.（長年かけて彼は信頼を勝ち取った）」',
-        options: ['gained', 'earn', 'gains', 'earned'],
+        options: ['earning', 'earn', 'gains', 'earned'],
         correctAnswer: 3,
-        explanation: '努力で「勝ち取る・値する」信頼は earn（earn trust）が中心です（gain も可）。',
+        explanation: '長年の努力で信頼を「勝ち取った」は earn の過去形 earned です。',
       },
       {
         id: 'q-earn-5',
@@ -12882,7 +12875,7 @@ amount は動詞では amount to の形をとり、The bill amounted to 12,000 y
       {
         id: 'q-amount-1',
         question: '空所に入る適切な語はどれですか。「A large ( ) of tourists visit each year.（毎年多数の観光客が訪れる）」',
-        options: ['amount', 'amounts', 'number', 'numbers\''],
+        options: ['amount', 'amounts', 'number', 'numbering'],
         correctAnswer: 2,
         explanation: 'tourists は可算・複数なので number（a number of ~）です。',
       },
@@ -13020,7 +13013,7 @@ a few は基本的に「少しある」という意味ですが、quite a few（
 
 ### few and far between という空間的イメージの成句
 
-few and far between（まれにしか起こらない・数が少なく間隔も広い）は、17世紀にはすでに「点在する家がまばらである」という文字どおりの意味で使われていた表現です。「数が少ない（few）」と「間隔が広い（far between）」という2つの要素が組み合わさることで、時間的にも空間的にも「めったにない」という希少さを強調する成句として定着しました。
+few and far between（まれにしか起こらない・数が少なく間隔も広い）は、「数が少ない（few）」と「間隔が広い（far between）」という2つの要素を組み合わせた成句です。時間的にも空間的にも「めったにない」という希少さを強調します。
 
 ### little のもう一つの顔＝形容詞としての「小さい」
 
@@ -13646,7 +13639,7 @@ injure はラテン語 in-（否定）+ jus（正しいこと・法）に由来�
 
 ### hurt は「衝突する」を意味する古フランス語が語源
 
-hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フランス語では heurter）に由来し、さらに遡るとフランク語で「雄羊」を意味する語につながる。頭突きするように「ぶつかる」という物理的な衝撃のイメージが、「（心身を）傷つける」という現代の意味の土台にある。
+hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フランス語では heurter）に由来し、フランク語で「雄羊」を意味する語につながるとする説もあります。頭突きするように「ぶつかる」という物理的な衝撃のイメージが、「（心身を）傷つける」という現代の意味の土台にある。
 
 ### よくある誤用
 
@@ -13661,7 +13654,7 @@ hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フ�
     quiz: [
       {
         id: 'q-hurt-1',
-        question: '空所に入る適切な語はどれですか。「Three soldiers were ( ) by gunfire.（3人の兵士が銃撃で負傷した）」',
+        question: '武器による負傷を表すのに最も典型的な語を選んでください。「Three soldiers were ( ) by gunfire.（3人の兵士が銃撃で負傷した）」',
         options: ['hurt', 'injured', 'hurts', 'wounded'],
         correctAnswer: 3,
         explanation: '武器（銃）による負傷は wound（受け身 wounded）が典型です。',
@@ -13669,7 +13662,7 @@ hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フ�
       {
         id: 'q-hurt-2',
         question: '空所に入る適切な語はどれですか。「Several players were ( ) during the match.（試合中に数人の選手が負傷した）」',
-        options: ['injured', 'wounded', 'hurt', 'wounds'],
+        options: ['injured', 'wounded', 'injure', 'wounds'],
         correctAnswer: 0,
         explanation: 'スポーツ・事故の負傷は injure（injured）が自然です。',
       },
@@ -13683,7 +13676,7 @@ hurt は古フランス語 hurter（ぶつかる・突き当たる、現代フ�
       {
         id: 'q-hurt-4',
         question: '空所に入る適切な語はどれですか。「Her cruel words really ( ) him.（彼女の冷たい言葉は彼をひどく傷つけた）」',
-        options: ['hurt', 'wounded', 'injured', 'injures'],
+        options: ['hurt', 'hurted', 'hurting', 'injure'],
         correctAnswer: 0,
         explanation: '心を「傷つける」は hurt が自然です。',
       },
@@ -14437,7 +14430,7 @@ expect は be expecting（妊娠している）という婉曲表現でも使わ
 
 ### よくある誤用
 
-⚠️ \`I wish to see you at the meeting tomorrow, since you already confirmed you'll attend.\`（誤・不自然）。出席が確定している、実現可能なことを望むなら **hope**。wish は実現しにくい願いや仮定法で使う語なので、確実な予定を望む文脈には弱すぎます。
+⚠️ \`I wish to see you at the meeting tomorrow, since you already confirmed you\'ll attend.\`（不自然）。出席が決まっている相手に「会えるのを楽しみにしている」と言うなら **hope**。wish to do は「〜したい」のとてもかたい言い方で、面会を求めるような響きになります。
 
 ⚠️ \`I hope I could speak five languages like my grandfather.\`（誤）。実現しにくい願いには **wish**（wish + 過去形）。hope は実現可能なことに使う語なので、この仮定的な願望には合いません。`,
     keyPoints: [
@@ -14730,7 +14723,7 @@ forgetful は日常会話で「うっかり屋」という軽い意味でも使�
 どちらも動詞 bear の過去分詞ですが、意味で使い分けます（発音はどちらも /bɔːrn/）。
 
 - **born** … 「**生まれる**」の意味の受け身専用。**be born**（生まれる）。I was born in 2000.
-- **borne** … それ以外の bear（**運ぶ・支える・耐える・（実を）結ぶ**）の過去分詞。have borne, air-borne（空気で運ばれる）。
+- **borne** … それ以外の bear（**運ぶ・支える・耐える・（実を）結ぶ**）の過去分詞。have borne, airborne（空気で運ばれる）。
 
 | 語 | 用途 | 中心の意味 | 例文 |
 | --- | --- | --- | --- |
@@ -14741,7 +14734,7 @@ forgetful は日常会話で「うっかり屋」という軽い意味でも使�
 
 ### 複合語では必ず borne が使われる
 
-airborne（空気で運ばれる・空中の）、waterborne（水を媒介とする）、foodborne（食物由来の）、tick-borne（マダニ媒介の）のような「〜によって運ばれる・媒介される」を表す複合形容詞は、すべて borne を使います。foodborne illness（食中毒）のように病気の伝播経路を表す専門用語にも使われ、born と書き間違えると意味が変わってしまう点に注意が必要です。
+airborne（空気で運ばれる・空中の）、waterborne（水を媒介とする）、foodborne（食物由来の）、tick-borne（マダニ媒介の）のような「〜によって運ばれる・媒介される」を表す複合形容詞は、すべて borne を使います。foodborne illness（食べ物を介してかかる病気）のように病気の伝播経路を表す専門用語にも使われ、born と書き間違えると意味が変わってしまう点に注意が必要です。
 
 ### born and bred という定型句の使われ方
 
@@ -14785,10 +14778,10 @@ borne by ~（〜によって負担された）という形は、The cost was bor
       },
       {
         id: 'q-born-4',
-        question: '空所に入る適切な語はどれですか。「Diseases can be air-( ).（病気は空気で運ばれることがある）」',
+        question: '空所に入る適切な語はどれですか。「Some diseases are air( ).（空気で運ばれる病気もある）」',
         options: ['born', 'bore', 'bearing', 'borne'],
         correctAnswer: 3,
-        explanation: '「運ばれる」は borne（air-borne＝空気で運ばれる）です。',
+        explanation: '「運ばれる」は borne（airborne＝空気で運ばれる）です。',
       },
       {
         id: 'q-born-5',
@@ -15983,7 +15976,7 @@ hangar はフランス語 hangar（小屋・格納庫）を経て、古フラン
 | emigrate | 出ていく | 移住して出る | They **emigrated from** Ireland.（彼らはアイルランドを出て移住した） |
 | immigrate | 入ってくる | 移住して入る | Many **immigrated to** the US.（多くが米国へ移住してきた） |
 
-🎯 覚え方：**e-（exit）で出る emigrate、im-（in）で入る immigrate**。出発国を言うなら emigrate from、到着国を言うなら immigrate to。名詞は emigrant／immigrant。
+🎯 覚え方：**e-（exit）で出る emigrate、im-（in）で入る immigrate**。emigrate は from（出発国）、immigrate は to（到着国）と組むのが基本ですが、emigrate to Canada（カナダへ移住する）のように反対側の国を言うこともできます。名詞は emigrant／immigrant。
 
 ### émigré というフランス語からの借用語
 
@@ -15999,21 +15992,21 @@ immigrant（入ってくる移住者）・emigrant（出ていく移住者）に
 
 ### よくある誤用
 
-⚠️ \`They emigrated to Canada last year, leaving their hometown behind.\`（誤・不自然）。「入ってくる」到着地を強調するなら **immigrate to**。emigrate は「出ていく」ことに重点を置く語で、通常は emigrate from（出発国）の形で使います。
+⚠️ \`My grandparents emigrated Japan in 1950.\`（誤）。emigrate は自動詞なので、国を直接続けることはできません。**emigrated from Japan**（日本から移住した）とします。
 
-⚠️ \`Many people immigrated from Ireland during the famine.\`（誤・不自然）。「出ていく」出発地を強調するなら **emigrate from**。immigrate は「入ってくる」ことに重点を置く語で、通常は immigrate to（到着国）の形で使います。`,
+⚠️ \`The country accepts many emigrants every year.\`（誤）。受け入れる側から見た「移民」は **immigrants**。emigrants は国を出ていく人を指します。`,
     keyPoints: [
       'emigrate＝（自国から）出ていく（e-＝exit・emigrate from）',
       'immigrate＝（他国へ）入ってくる（im-＝in・immigrate to）',
-      '出発国なら emigrate、到着国なら immigrate',
+      '出ていく側の視点なら emigrate、入ってくる側の視点なら immigrate',
     ],
     quiz: [
       {
         id: 'q-emigrate-1',
-        question: '空所に入る適切な語はどれですか。「Her family ( ) to Canada in 1990.（一家は1990年にカナダへ移住してきた）」',
-        options: ['emigrated', 'emigrate', 'immigrated', 'emigrates'],
+        question: '空所に入る適切な語はどれですか。「The new ( ) law decides who can come to live in the country.（新しい入国管理の法律は、誰がその国に住みに来られるかを定める）」',
+        options: ['emigration', 'emigrant', 'immigration', 'migrate'],
         correctAnswer: 2,
-        explanation: '到着国（to Canada）へ入るので immigrate です。',
+        explanation: '入ってくる人の受け入れを定めるのは immigration（移住してくること）の法律です。',
       },
       {
         id: 'q-emigrate-2',
@@ -16149,7 +16142,7 @@ bi- は「2」を表す接頭辞ですが、biweekly（隔週または週2回）
 
 ⚠️ set は他動詞が基本ですが、**目的語なしで自動詞になる決まった言い方**があります。**The sun sets in the west.**（太陽は西に沈む）、**The jelly has set.**（ゼリーが固まった）。この「沈む・固まる」の set は目的語をとりません。
 
-⚠️ 逆に sit にも他動詞用法があり、英国では **sit an exam**（試験を受ける）、**sit the baby down**（赤ちゃんを座らせる）と言います。基本の対（sit＝自／set＝他）を軸に、これらは例外として足します。
+⚠️ 逆に sit にも他動詞用法があり、英国では **sit an exam**（試験を受ける）と言います。また **sit the baby down**（赤ちゃんを座らせる）のような言い方もあります。基本の対（sit＝自／set＝他）を軸に、これらは例外として足します。
 
 🎯 覚え方：**自分が「座る」は sit（目的語なし）、物を「置く・定める」は set（目的語あり・put で置換可）**。沈む太陽と固まるゼリーだけ set が自動詞。
 
@@ -16221,9 +16214,8 @@ bi- は「2」を表す接頭辞ですが、biweekly（隔週または週2回）
 
 🎯 覚え方：**-al の continual は「たびたび（何度も・合間あり）」、-ous の continuous は「切れ目なくずっと」**。何度も繰り返すなら continual、ノンストップなら continuous。
 
-### 綴りの中の文字が意味のヒントになる
-
-continual は l（エル）が2つ連なっており、これを途切れ・区切りの印と結びつけて「間に挟まる（interrupted）」というイメージで覚える人もいます。一方 continuous は o と u が連続しており、切れ目なく音がつながる響きそのものが「途切れない（uninterrupted）」という意味と重なります。綴りの見た目から意味を連想する記憶法として広く使われています。
+### 言い換えて確かめる
+continual は repeated や frequent（何度も起こる）、continuous は nonstop や uninterrupted（途切れない）に置き換えて意味が通るかを確かめます。「何度も電話が鳴る」なら continual、「雨が一度もやまずに降り続く」なら continuous です。
 
 ### 実際の文章ではこの区別を守らない書き手も多い
 
@@ -17304,13 +17296,13 @@ look は後ろの前置詞で意味が大きく変わります。ここを取り
       {
         id: 'q-look-3',
         question: '空所に入る適切な語はどれですか。「They ( ) the soccer match on TV last night.（昨夜テレビでサッカーの試合を見た）」',
-        options: ['watched', 'looked', 'saw at', 'looked'],
+        options: ['watched', 'looked', 'saw at', 'looked for'],
         correctAnswer: 0,
         explanation: '動きを追い続ける観戦は watch です。',
       },
       {
         id: 'q-look-4',
-        question: 'look の後に目的語を置くとき、必要になる前置詞はどれですか。',
+        question: '「〜を見る」の意味で look の後に目的語を置くとき、必要になる前置詞はどれですか。',
         options: ['for のみ', 'at', 'to', '不要'],
         correctAnswer: 1,
         explanation: '「〜を見る」は look at 〜。look だけでは目的語を取れません。',
@@ -17349,11 +17341,11 @@ look は後ろの前置詞で意味が大きく変わります。ここを取り
 
 ### during は動詞 dure の現在分詞が前置詞に転用された語
 
-during はもともと「続く・持続する」を意味する動詞 dure（現在は廃語）の現在分詞で、durable（耐久性のある）・endure（耐え忍ぶ）と同じ語根を持つ。「〜が続いている間」という動詞的な意味が、そのまま前置詞として文法化した珍しい成り立ちを持つ。
+during はもともと「続く・持続する」を意味する動詞 dure（現在は廃語）の現在分詞で、durable（耐久性のある）・endure（耐え忍ぶ）と同じ語根を持つ。「〜が続いている間」という動詞的な意味が、そのまま前置詞になった。
 
 ### while は名詞としても使われる
 
-while は接続詞だけでなく、for a while（しばらくの間）・worth your while（あなたの時間をかける価値がある）のように「（ある長さの）時間」を意味する名詞としても使われる。during の後ろに置ける「期間」を表す名詞そのものが while という単語で表せる、という二重の役割を持っている。
+while は接続詞だけでなく、for a while（しばらくの間）・worth your while（あなたの時間をかける価値がある）のように「（ある長さの）時間」を意味する名詞としても使われる。
 
 ### meanwhile という複合語
 
@@ -17446,7 +17438,7 @@ almost は almost never（めったに〜ない）・almost always（ほとん�
 
 ⚠️ \`Almost students in the class passed the final exam.\`（誤）。「ほとんどの学生」のように名詞を直接修飾するなら **most**。almost は副詞なので、名詞を直接修飾することはできません（almost all students なら可）。
 
-⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most は名詞・代名詞を修飾する語で、動詞を修飾する副詞としては使えません。`,
+⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most に「もう少しで」の意味はありません（What I like most のように動詞にかかる most は「いちばん」という意味です）。`,
     keyPoints: [
       'almost＝副詞。名詞を直接修飾しない',
       '「ほとんどの〜」は most 〜 または almost all 〜',
@@ -18620,7 +18612,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
 
 **for that purpose（その目的のために）と補って自然なら specially**です。目的や用途が背景にあります。
 
-💡 especially は文頭に置きません。\`Especially I like summer.\` は不自然で、\`I especially like summer.\` または \`I like summer especially.\` とします。ただし \`especially when 〜\` のように節を導く形は自然です。
+💡 especially は、主語を強調する文頭には置かないのがふつうです。\`Especially I like summer.\` は不自然で、\`I especially like summer.\` または \`I like summer especially.\` とします。\`especially when 〜\` のように節を導く形は自然です。
 
 💡 特定の相手や用途に合わせて設計された、という意味では **specially designed**（特別に設計された）が定型です。
 
@@ -18634,7 +18626,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
     keyPoints: [
       'especially＝とりわけ・特に（程度が際立つ／particularly に近い）',
       'specially＝特別に・その目的のために（specially designed など）',
-      'especially は文頭に置かない（especially when 〜 は可）',
+      'especially は文頭で主語の前に置かないのがふつう（especially when 〜 は可）',
     ],
     quiz: [
       {
