@@ -163,9 +163,9 @@ import{n as e,r as t,t as n}from"./icons-Co7Nt21q.js";import{n as r,t as i}from"
 
 ⚠️ \`They stood at the alter.\`（祭壇の前に立った）は誤りです。建物内の祭壇なので **altar**（-ar）。結婚式の定番表現 walk down the aisle to the **altar** も -ar です。
 
-⚠️ 「別の人格・分身」を表す成句 **alter ego** は動詞由来の alter（別の〜）で、-er。\`altar ego\` とは書きません。
+⚠️ 「別の人格・分身」を表す成句 **alter ego** の alter はラテン語の「別の、もう一方の」で（alter ego は「もう一人の私」）、綴りは -er。\`altar ego\` とは書きません。
 
-🎯 覚え方：**変える動作は alt-er（他の動詞と同じ -er）、拝む台は alt-ar**。`,keyPoints:[`altar（名詞・-ar）＝祭壇（the/an をとる具体物）`,`alter（動詞・-er）＝変える・（衣服を）直す（change で置換可）`,`成句 alter ego（別の人格）は -er`,`フック：alter は alternative の仲間（変える）`],quiz:[{id:`q-alt-1`,question:`空所に入る適切な語はどれですか。「The couple exchanged vows at the ( ).（二人は祭壇の前で誓いを交わした）」`,options:[`alter`,`altar`,`alters`,`altered`],correctAnswer:1,explanation:`「祭壇」は名詞 altar（-ar）。`},{id:`q-alt-2`,question:`空所に入る適切な語はどれですか。「We may need to ( ) the schedule.（予定を変更する必要があるかも）」`,options:[`altar`,`alter`,`altars`,`altarage`],correctAnswer:1,explanation:`「変える・変更する」は動詞 alter（-er）。`},{id:`q-alt-3`,question:`altar と alter の品詞の組み合わせとして正しいものはどれですか。`,options:[`altar＝動詞、alter＝名詞`,`altar＝名詞（祭壇）、alter＝動詞（変える）`,`どちらも名詞`,`どちらも動詞`],correctAnswer:1,explanation:`altar は名詞「祭壇」、alter は動詞「変える」。語尾 -ar/-er と品詞をセットで覚えます。`},{id:`q-alt-4`,question:`「別の人格・分身」を表す成句として正しいものはどれですか。`,options:[`alter ego`,`altar ego`,`altar igo`,`alter igo`],correctAnswer:0,explanation:`「別の自我・分身」は alter ego（動詞由来の alter＝別の〜）。altar は祭壇なので使いません。`},{id:`q-alt-5`,question:`空所に入る適切な語はどれですか。「A tailor can ( ) the suit to fit you.（仕立屋がスーツをあなたに合うよう直せる）」`,options:[`altar`,`alter`,`altars`,`altared`],correctAnswer:1,explanation:`「（衣服を）直す・変える」は動詞 alter です。`}]},{id:`precede-proceed`,title:`precede と proceed`,chapter:1,description:`接頭辞で方向が逆。precede（pre＝前に）は「先行する」、proceed（pro＝前へ）は「進む」。`,content:`## 接頭辞で方向を分ける
+🎯 覚え方：**変える動作は alt-er（他の動詞と同じ -er）、拝む台は alt-ar**。`,keyPoints:[`altar（名詞・-ar）＝祭壇（the/an をとる具体物）`,`alter（動詞・-er）＝変える・（衣服を）直す（change で置換可）`,`成句 alter ego（別の人格）は -er`,`フック：alter は alternative の仲間（変える）`],quiz:[{id:`q-alt-1`,question:`空所に入る適切な語はどれですか。「The couple exchanged vows at the ( ).（二人は祭壇の前で誓いを交わした）」`,options:[`alter`,`altar`,`alters`,`altered`],correctAnswer:1,explanation:`「祭壇」は名詞 altar（-ar）。`},{id:`q-alt-2`,question:`空所に入る適切な語はどれですか。「We may need to ( ) the schedule.（予定を変更する必要があるかも）」`,options:[`altar`,`alter`,`altars`,`altarage`],correctAnswer:1,explanation:`「変える・変更する」は動詞 alter（-er）。`},{id:`q-alt-3`,question:`altar と alter の品詞の組み合わせとして正しいものはどれですか。`,options:[`altar＝動詞、alter＝名詞`,`altar＝名詞（祭壇）、alter＝動詞（変える）`,`どちらも名詞`,`どちらも動詞`],correctAnswer:1,explanation:`altar は名詞「祭壇」、alter は動詞「変える」。語尾 -ar/-er と品詞をセットで覚えます。`},{id:`q-alt-4`,question:`「別の人格・分身」を表す成句として正しいものはどれですか。`,options:[`alter ego`,`altar ego`,`altar igo`,`alter igo`],correctAnswer:0,explanation:`「別の自我・分身」は alter ego（alter はラテン語の「別の」）。altar は祭壇なので使いません。`},{id:`q-alt-5`,question:`空所に入る適切な語はどれですか。「A tailor can ( ) the suit to fit you.（仕立屋がスーツをあなたに合うよう直せる）」`,options:[`altar`,`alter`,`altars`,`altared`],correctAnswer:1,explanation:`「（衣服を）直す・変える」は動詞 alter です。`}]},{id:`precede-proceed`,title:`precede と proceed`,chapter:1,description:`接頭辞で方向が逆。precede（pre＝前に）は「先行する」、proceed（pro＝前へ）は「進む」。`,content:`## 接頭辞で方向を分ける
 
 どちらも動詞ですが、**接頭辞**で方向が逆になります。
 
@@ -331,9 +331,9 @@ rest assured that ~（〜だから安心してください）という決まり�
 
 ⚠️ \`an imminent scholar\`（差し迫った学者？）は誤り。人の評価なら **eminent**。逆に \`Danger is eminent.\` も誤りで、危険が迫るなら **imminent**。人か出来事かで切り分けます。
 
-⚠️ 第三の紛らわしい語 **immanent** /ˈɪmənənt/（内在する・本来備わっている）にも注意。哲学・神学で使う専門語で、日常の「差し迫った」は m がひとつ多い **imminent** です。
+⚠️ 第三の紛らわしい語 **immanent** /ˈɪmənənt/（内在する・本来備わっている）にも注意。哲学・神学で使う専門語で、日常の「差し迫った」は **imminent** です。どちらも m は2つで、違いは imm の次が a（imm**a**nent）か i（imm**i**nent）かです。
 
-🎯 覚え方：**人が Eminent（Excellent）、出来事が Imminent（Immediate）**。`,keyPoints:[`eminent＝著名な・卓越した（人の評価・Excellent の E）`,`imminent＝差し迫った（出来事・Immediate の I）`,`imminent は多く良くない事（危険・締め切り）に使う`,`第三の語 immanent（内在する）は別の専門語`],quiz:[{id:`q-emi-1`,question:`空所に入る適切な語はどれですか。「He is an ( ) historian, known worldwide.（彼は世界的に有名な歴史家だ）」`,options:[`imminent`,`immanent`,`eminent`,`imminently`],correctAnswer:2,explanation:`「著名な・卓越した」は eminent（Excellent の E）。`},{id:`q-emi-2`,question:`空所に入る適切な語はどれですか。「The workers were warned of ( ) danger.（差し迫った危険を警告された）」`,options:[`eminent`,`eminently`,`eminence`,`imminent`],correctAnswer:3,explanation:`「差し迫った」は imminent（Immediate の I）。多くは危険など良くない事に使います。`},{id:`q-emi-3`,question:`eminent・imminent・immanent の意味の組み合わせとして正しいものはどれですか。`,options:[`eminent＝差し迫った／imminent＝内在する／immanent＝著名な`,`eminent＝著名な／imminent＝差し迫った／immanent＝内在する`,`eminent＝内在する／imminent＝著名な／immanent＝差し迫った`,`3語とも同じ意味`],correctAnswer:1,explanation:`eminent＝著名な、imminent＝差し迫った、immanent＝（哲学などで）内在する。頭の e/i と mm で分けます。`},{id:`q-emi-4`,question:`imminent が多く使われる文脈はどれですか。`,options:[`楽しい予定`,`過去の出来事`,`人の性格`,`危険・脅威など良くない事の切迫`],correctAnswer:3,explanation:`imminent は危険・脅威など、多く良くない事が差し迫っている状況に使われます。`},{id:`q-emi-5`,question:`空所に入る適切な語はどれですか。「Her ( ) contribution earned worldwide respect.（彼女の卓越した貢献は世界的な尊敬を得た）」`,options:[`imminent`,`imminently`,`eminent`,`imminence`],correctAnswer:2,explanation:`「卓越した・著名な」は eminent です。`}]},{id:`lie-lay`,title:`lie と lay`,chapter:2,description:`自動詞 lie（横たわる）と他動詞 lay（〜を横たえる）。「目的語があるか」で見分け、活用の罠に注意。`,content:`## 目的語があるかで分ける
+🎯 覚え方：**人が Eminent（Excellent）、出来事が Imminent（Immediate）**。`,keyPoints:[`eminent＝著名な・卓越した（人の評価・Excellent の E）`,`imminent＝差し迫った（出来事・Immediate の I）`,`imminent は多く良くない事（危険・締め切り）に使う`,`第三の語 immanent（内在する）は別の専門語`],quiz:[{id:`q-emi-1`,question:`空所に入る適切な語はどれですか。「He is an ( ) historian, known worldwide.（彼は世界的に有名な歴史家だ）」`,options:[`imminent`,`immanent`,`eminent`,`imminently`],correctAnswer:2,explanation:`「著名な・卓越した」は eminent（Excellent の E）。`},{id:`q-emi-2`,question:`空所に入る適切な語はどれですか。「The workers were warned of ( ) danger.（差し迫った危険を警告された）」`,options:[`eminent`,`eminently`,`eminence`,`imminent`],correctAnswer:3,explanation:`「差し迫った」は imminent（Immediate の I）。多くは危険など良くない事に使います。`},{id:`q-emi-3`,question:`eminent・imminent・immanent の意味の組み合わせとして正しいものはどれですか。`,options:[`eminent＝差し迫った／imminent＝内在する／immanent＝著名な`,`eminent＝著名な／imminent＝差し迫った／immanent＝内在する`,`eminent＝内在する／imminent＝著名な／immanent＝差し迫った`,`3語とも同じ意味`],correctAnswer:1,explanation:`eminent＝著名な、imminent＝差し迫った、immanent＝（哲学などで）内在する。eminent は頭が e で m が1つ、imminent と immanent は mm で、その次の i と a で分けます。`},{id:`q-emi-4`,question:`imminent が多く使われる文脈はどれですか。`,options:[`楽しい予定`,`過去の出来事`,`人の性格`,`危険・脅威など良くない事の切迫`],correctAnswer:3,explanation:`imminent は危険・脅威など、多く良くない事が差し迫っている状況に使われます。`},{id:`q-emi-5`,question:`空所に入る適切な語はどれですか。「Her ( ) contribution earned worldwide respect.（彼女の卓越した貢献は世界的な尊敬を得た）」`,options:[`imminent`,`imminently`,`eminent`,`imminence`],correctAnswer:2,explanation:`「卓越した・著名な」は eminent です。`}]},{id:`lie-lay`,title:`lie と lay`,chapter:2,description:`自動詞 lie（横たわる）と他動詞 lay（〜を横たえる）。「目的語があるか」で見分け、活用の罠に注意。`,content:`## 目的語があるかで分ける
 
 意味が近いうえに**活用が交差する**、英語学習の最難関ペアです。決め手は**「直後に目的語（〜を）があるか」**。
 
@@ -516,7 +516,7 @@ non-profit organization（非営利団体）という表現では、profit が�
 
 ⚠️ \`The company's profit rose to $10 million before any expenses were subtracted.\`（誤・矛盾）。経費を引く前の「総収入」は **revenue**。profit は経費を引いた後の「純利益」を表す語なので、経費差引前の金額には使いません。
 
-⚠️ \`After paying all the costs, the company's revenue was surprisingly small.\`（誤）。経費を引いた後に残る「純利益」は **profit**。revenue は経費を引く前の「総収入」を表す語なので、経費差引後の金額には使いません。`,keyPoints:[`revenue＝総収入・売上（経費を引く前）`,`profit＝純利益（売上から経費を引いた後）`,`profit ＝ revenue − 経費`],quiz:[{id:`q-prof-1`,question:`空所に入る適切な語はどれですか。「Total ( ) from ticket sales reached $2 million.（チケット売上の総収入は200万ドルに達した）」`,options:[`profit`,`benefit`,`revenue`,`budget`],correctAnswer:2,explanation:`「売上の総額（経費を引く前）」は revenue。`},{id:`q-prof-2`,question:`空所に入る適切な語はどれですか。「After paying all expenses, the ( ) was only $50,000.（全経費を払うと利益はわずか5万ドルだった）」`,options:[`revenue`,`profit`,`income`,`turnover`],correctAnswer:1,explanation:`「経費を引いた後の残り（純利益）」は profit。`},{id:`q-prof-3`,question:`revenue と profit の関係として正しいものはどれですか。`,options:[`revenue ＝ profit − 経費`,`profit ＝ revenue − 経費`,`profit と revenue は同じ`,`revenue は経費を引いた後の額`],correctAnswer:1,explanation:`profit（利益）＝ revenue（売上）− 経費。revenue は引く前、profit は引いた後です。`},{id:`q-prof-4`,question:`「売上は大きいのに利益は小さい」を表す組み合わせはどれですか。`,options:[`low revenue, high profit`,`high revenue, low profit`,`high profit, low cost`,`low revenue, low cost`],correctAnswer:1,explanation:`経費が大きいと、売上（revenue）が大きくても利益（profit）は小さくなります。high revenue, low profit です。`},{id:`q-prof-5`,question:`revenue の意味として正しいものはどれですか。`,options:[`経費を引いた後の利益`,`借入金`,`税金の還付`,`総収入・売上`],correctAnswer:3,explanation:`revenue は経費を引く前の総収入・売上（turnover）です。`}]},{id:`propose-suggest`,title:`propose と suggest`,chapter:2,description:`どちらも「提案する」。propose は直接的・正式、suggest は控えめ。語法 suggest doing / suggest that に注意。`,content:`## どちらを使う？
+⚠️ \`After paying all the costs, the company's revenue was surprisingly small.\`（誤）。経費を引いた後に残る「純利益」は **profit**。revenue は経費を引く前の「総収入」を表す語なので、経費差引後の金額には使いません。`,keyPoints:[`revenue＝総収入・売上（経費を引く前）`,`profit＝純利益（売上から経費を引いた後）`,`profit ＝ revenue − 経費`],quiz:[{id:`q-prof-1`,question:`空所に入る適切な語はどれですか。「Total ( ) from ticket sales reached $2 million.（チケット売上の総収入は200万ドルに達した）」`,options:[`profit`,`benefit`,`revenue`,`budget`],correctAnswer:2,explanation:`「売上の総額（経費を引く前）」は revenue。`},{id:`q-prof-2`,question:`空所に入る適切な語はどれですか。「After paying all expenses, the ( ) was only $50,000.（全経費を払うと利益はわずか5万ドルだった）」`,options:[`revenue`,`profit`,`sales`,`turnover`],correctAnswer:1,explanation:`「経費を引いた後の残り（純利益）」は profit。`},{id:`q-prof-3`,question:`revenue と profit の関係として正しいものはどれですか。`,options:[`revenue ＝ profit − 経費`,`profit ＝ revenue − 経費`,`profit と revenue は同じ`,`revenue は経費を引いた後の額`],correctAnswer:1,explanation:`profit（利益）＝ revenue（売上）− 経費。revenue は引く前、profit は引いた後です。`},{id:`q-prof-4`,question:`「売上は大きいのに利益は小さい」を表す組み合わせはどれですか。`,options:[`low revenue, high profit`,`high revenue, low profit`,`high profit, low cost`,`low revenue, low cost`],correctAnswer:1,explanation:`経費が大きいと、売上（revenue）が大きくても利益（profit）は小さくなります。high revenue, low profit です。`},{id:`q-prof-5`,question:`revenue の意味として正しいものはどれですか。`,options:[`経費を引いた後の利益`,`借入金`,`税金の還付`,`総収入・売上`],correctAnswer:3,explanation:`revenue は経費を引く前の総収入・売上（turnover）です。`}]},{id:`propose-suggest`,title:`propose と suggest`,chapter:2,description:`どちらも「提案する」。propose は直接的・正式、suggest は控えめ。語法 suggest doing / suggest that に注意。`,content:`## どちらを使う？
 
 訳は同じ「提案する」でも、**強さ**と**語法**が違います。
 
@@ -913,7 +913,7 @@ institution は組織そのものだけでなく、long-established custom（長
 
 instruction は単数だと「一つの指示・命令」、複数の instructions は「一連の説明書・手順」を指すことが多く、プログラミングでは a single instruction（1個の命令）のように、コンピュータが実行する最小単位を指す専門用語としても使われます。
 
-under instruction from ~（〜の指示のもとで）という言い回しは法律や報道でよく使われ、The lawyer acted under instruction from his client.（弁護士は依頼人の指示に従って行動した）のように、誰の指示に基づく行動かを明示する場面に登場します。
+under instructions from ~（〜の指示を受けて）という言い回しは法律や報道でよく使われ、The lawyer acted under instructions from his client.（弁護士は依頼人の指示に従って行動した）のように、誰の指示に基づく行動かを明示する場面に登場します。
 
 ### よくある誤用
 
@@ -957,7 +957,7 @@ admission には「（過ちなどを）認める発言」という意味もあ�
 | agent | 人 | 代理人・行為者 | A travel **agent** booked our trip.（旅行代理人が旅行を手配した） |
 | agency | 組織 | 代理店・機関 | She works at a travel **agency**.（彼女は旅行代理店で働いている） |
 
-🎯 見分け方：**人（〜する人・代理人）**なら agent、**会社・機関（組織）**なら agency。「-cy が付くと組織・機関」と結びつけると整理できます（例：agen**cy**）。
+🎯 見分け方：**人（〜する人・代理人）**なら agent、**会社・機関（組織）**なら agency。この2語では「-cy の付く agen**cy** が組織・機関」と結びつけると整理できます。
 
 ### agent / agency の実例で判別を強化
 
@@ -969,13 +969,13 @@ agent はラテン語 agere（動かす・行う）の現在分詞形に由来�
 
 ### agent は人以外の「作用するもの」も指す
 
-agent は人だけでなく、化学・生物学の分野では a cleaning agent（洗浄剤）・a bleaching agent（漂白剤）のように、何かに作用を及ぼす物質を指す語としても使われる。近年では AI 分野で「自律的に判断し行動する AI システム」を agentic（エージェント的）と呼ぶ用法も広がっており、「独立して動作する主体」という語の核が現代でも生き続けている。
+agent は人だけでなく、化学・生物学の分野では a cleaning agent（洗浄剤）・a bleaching agent（漂白剤）のように、何かに作用を及ぼす物質を指す語としても使われる。近年では AI 分野では自分で判断して作業を進める仕組みを AI agent と呼び、そうした性質を形容詞で agentic というようにもなっており、「独立して動作する主体」という語の核が現代でも生き続けている。
 
 ### よくある誤用
 
 ⚠️ \`She works at a travel agent.\`（誤）。会社・機関は **agency**（a travel agency）。agent は「代理人」という人を指します。
 
-⚠️ \`The agency who handles my contract called me.\`（誤）。契約を扱う「人」なら **agent**（The agent who handles ...）。agency は組織で、who で受ける対象ではありません。`,keyPoints:[`agent＝代理人・取次人・行為者（人）。free agent/secret agent`,`agency＝代理店・機関・取次業（組織）。employment agency`,`-cy が付くと組織・機関`],quiz:[{id:`q-agen-1`,question:`空所に入る適切な語はどれですか。「Our real estate ( ) found us a house.（不動産業者が家を見つけてくれた＝人）」`,options:[`agency`,`agent`,`agencies`,`agential`],correctAnswer:1,explanation:`「代理人・取次人（人）」は agent。`},{id:`q-agen-2`,question:`空所に入る適切な語はどれですか。「He runs an advertising ( ).（彼は広告代理店を経営している＝組織）」`,options:[`agent`,`agents`,`agential`,`agency`],correctAnswer:3,explanation:`「代理店・機関（組織）」は agency。`},{id:`q-agen-3`,question:`agent と agency の見分け方として正しいものはどれですか。`,options:[`agent＝組織、agency＝人`,`agent＝人（代理人）、agency＝組織（代理店・機関）`,`どちらも「人」`,`どちらも「組織」`],correctAnswer:1,explanation:`agent は人（代理人・行為者）、agency は組織（代理店・機関）です。`},{id:`q-agen-4`,question:`空所に入る適切な語はどれですか。「The government ( ) regulates food safety.（その政府機関は食品安全を規制している）」`,options:[`agent`,`agents`,`agential`,`agency`],correctAnswer:3,explanation:`「政府機関（組織）」は agency。-cy が組織・機関の手がかりです。`},{id:`q-agen-5`,question:`「組織・機関」を表す手がかりとして正しいものはどれですか。`,options:[`語尾 -ent（人）`,`語尾 -cy（組織・機関）`,`語尾 -ing`,`語尾 -ed`],correctAnswer:1,explanation:`agen-cy のように -cy が付くと組織・機関を表すと覚えられます。`}]},{id:`related-relevant`,title:`related と relevant`,chapter:3,description:`related は「（単に）関連した」、relevant は「（その話題に）関連があり重要・適切な」。`,content:`## どちらを使う？
+⚠️ \`The agency who handles my contract called me.\`（誤）。契約を扱う「人」なら **agent**（The agent who handles ...）。agency は組織で、who で受ける対象ではありません。`,keyPoints:[`agent＝代理人・取次人・行為者（人）。free agent/secret agent`,`agency＝代理店・機関・取次業（組織）。employment agency`,`この2語では -cy の付く agency が組織`],quiz:[{id:`q-agen-1`,question:`空所に入る適切な語はどれですか。「Our real estate ( ) found us a house.（不動産業者が家を見つけてくれた＝人）」`,options:[`agency`,`agent`,`agencies`,`agential`],correctAnswer:1,explanation:`「代理人・取次人（人）」は agent。`},{id:`q-agen-2`,question:`空所に入る適切な語はどれですか。「He runs an advertising ( ).（彼は広告代理店を経営している＝組織）」`,options:[`agent`,`agents`,`agential`,`agency`],correctAnswer:3,explanation:`「代理店・機関（組織）」は agency。`},{id:`q-agen-3`,question:`agent と agency の見分け方として正しいものはどれですか。`,options:[`agent＝組織、agency＝人`,`agent＝人（代理人）、agency＝組織（代理店・機関）`,`どちらも「人」`,`どちらも「組織」`],correctAnswer:1,explanation:`agent は人（代理人・行為者）、agency は組織（代理店・機関）です。`},{id:`q-agen-4`,question:`空所に入る適切な語はどれですか。「The government ( ) regulates food safety.（その政府機関は食品安全を規制している）」`,options:[`agent`,`agents`,`agential`,`agency`],correctAnswer:3,explanation:`「政府機関（組織）」は agency。-cy が組織・機関の手がかりです。`},{id:`q-agen-5`,question:`agent と agency のうち「組織・機関」のほうを見分ける手がかりはどれですか。`,options:[`語尾 -ent（人）`,`語尾 -cy（組織・機関）`,`語尾 -ing`,`語尾 -ed`],correctAnswer:1,explanation:`この組では agen-cy の -cy が組織・機関の目印になります。`}]},{id:`related-relevant`,title:`related と relevant`,chapter:3,description:`related は「（単に）関連した」、relevant は「（その話題に）関連があり重要・適切な」。`,content:`## どちらを使う？
 
 訳は「関連した」で近いですが、**重要性・適切さを含むか**で分かれます。
 
@@ -1079,7 +1079,7 @@ bleeding edge（最先端）という言い方もあり、cutting edge（最先�
 
 ⚠️ \`The cut on his hand started to breed heavily.\`（誤）。「出血する」は **bleed**（l の音）。breed は「繁殖させる・育てる」という別の意味の語で、傷口の描写には使えません。
 
-⚠️ \`This farm specializes in bleeding rare species of horses.\`（誤）。「（動物を）繁殖させる」は **breed**（r の音）。bleed は「出血する」を意味する語なので、飼育の文脈には使えません。`,keyPoints:[`breed /briːd/＝繁殖させる・品種（breed-bred-bred）`,`bleed /bliːd/＝出血する（bleed-bled-bled）`,`/r/ は舌を丸める音、/l/ は舌先を歯ぐきにつける音`],quiz:[{id:`q-breed-1`,question:`「出血する」という意味の語はどれですか。`,options:[`breed`,`bread`,`bleed`,`broad`],correctAnswer:2,explanation:`bleed /bliːd/ が「出血する」。breed は「繁殖させる・品種」です。`},{id:`q-breed-2`,question:`空所に入る適切な語はどれですか。「This farm ( ) award-winning horses.（この農場は受賞馬を育てている）」`,options:[`bleeds`,`breads`,`breeds`,`broods`],correctAnswer:2,explanation:`「繁殖させる・育てる」は breed（/r/）。`},{id:`q-breed-3`,question:`breed と bleed を分けている音の違いはどれですか。`,options:[`母音 /iː/ と /e/`,`語尾 /d/ と /t/`,`アクセントの位置`,`子音 /r/ と /l/`],correctAnswer:3,explanation:`breed は /r/、bleed は /l/。子音 /r/-/l/ の対立です。`},{id:`q-breed-4`,question:`bleed の過去形はどれですか。`,options:[`bleeded`,`bread`,`bled`,`bled`],correctAnswer:3,explanation:`bleed-bled-bled。なお bred（breed の過去）と bread（パン）は別語です。`},{id:`q-breed-5`,question:`「品種・種類」の意味で使えるのはどちらですか。`,options:[`breed`,`bleed`,`どちらも`,`どちらも不可`],correctAnswer:0,explanation:`breed には名詞「品種・種類」の意味があります（a breed of dog）。`}]},{id:`grow-glow`,title:`grow と glow`,chapter:4,description:`/r/ と /l/ の違い。grow /ɡroʊ/「成長する」、glow /ɡloʊ/「輝く・赤熱する」。`,content:`## 音のちがいで見分ける
+⚠️ \`This farm specializes in bleeding rare species of horses.\`（誤）。「（動物を）繁殖させる」は **breed**（r の音）。bleed は「出血する」を意味する語なので、飼育の文脈には使えません。`,keyPoints:[`breed /briːd/＝繁殖させる・品種（breed-bred-bred）`,`bleed /bliːd/＝出血する（bleed-bled-bled）`,`/r/ は舌を丸める音、/l/ は舌先を歯ぐきにつける音`],quiz:[{id:`q-breed-1`,question:`「出血する」という意味の語はどれですか。`,options:[`breed`,`bread`,`bleed`,`broad`],correctAnswer:2,explanation:`bleed /bliːd/ が「出血する」。breed は「繁殖させる・品種」です。`},{id:`q-breed-2`,question:`空所に入る適切な語はどれですか。「This farm ( ) award-winning horses.（この農場は受賞馬を育てている）」`,options:[`bleeds`,`breads`,`breeds`,`broods`],correctAnswer:2,explanation:`「繁殖させる・育てる」は breed（/r/）。`},{id:`q-breed-3`,question:`breed と bleed を分けている音の違いはどれですか。`,options:[`母音 /iː/ と /e/`,`語尾 /d/ と /t/`,`アクセントの位置`,`子音 /r/ と /l/`],correctAnswer:3,explanation:`breed は /r/、bleed は /l/。子音 /r/-/l/ の対立です。`},{id:`q-breed-4`,question:`bleed の過去形はどれですか。`,options:[`bleeded`,`bread`,`bred`,`bled`],correctAnswer:3,explanation:`bleed-bled-bled。なお bred（breed の過去）と bread（パン）は別語です。`},{id:`q-breed-5`,question:`「品種・種類」の意味で使えるのはどちらですか。`,options:[`breed`,`bleed`,`どちらも`,`どちらも不可`],correctAnswer:0,explanation:`breed には名詞「品種・種類」の意味があります（a breed of dog）。`}]},{id:`grow-glow`,title:`grow と glow`,chapter:4,description:`/r/ と /l/ の違い。grow /ɡroʊ/「成長する」、glow /ɡloʊ/「輝く・赤熱する」。`,content:`## 音のちがいで見分ける
 
 **/r/ と /l/** だけの違いです。
 
@@ -1107,7 +1107,7 @@ glow はゲルマン祖語 *glo-（輝く）に由来し、さらに印欧祖語
 
 ### grow on someoneという句動詞
 
-grow には grow on someone（次第に人に好かれるようになる）という句動詞があり、最初はピンとこなかったものが少しずつ気に入られていく過程を、植物がじわじわ根を張るイメージで表している。grow の「じわじわ育つ」という中心義がそのまま生きた比喩。
+grow には grow on someone（次第に人に好かれるようになる）という句動詞があり、最初はピンとこなかったものが少しずつ気に入られていく過程を、植物がじわじわ育つ様子に重ねて捉えられます。grow の「じわじわ育つ」という中心義がそのまま生きた比喩。
 
 ### よくある誤用
 
@@ -1143,7 +1143,7 @@ flaw から派生する形容詞 **flawless**（完璧な・傷ひとつない�
 
 ### flow / flaw の派生語で判別を強化
 
-どちらの語群に属するかで、複合語・派生語も自然に見分けられます。**flow 系**：**overflow**（あふれる）・**workflow**（業務の流れ）・**flowing**（ゆったり流れるような）。**flaw 系**：**flawed**（欠陥のある）。flaw に -ed を付けた flawed は「欠陥のある」という形容詞で、flow には無い形です。`,keyPoints:[`flow /floʊ/＝流れる・流れ、flaw /flɔː/＝欠点・きず（同音異義語ではない）`,`flowの複合語＝cash flow/flow chart、慣用句go with the flow`,`flawの派生語＝flawless（完璧な）、文学用語fatal flaw（悲劇的欠陥）`,`/oʊ/（オウ）と/ɔː/（オー）の母音対立`],quiz:[{id:`q-flow-1`,question:`「欠点・きず」という意味の語はどれですか。`,options:[`flow`,`flaw`,`flew`,`flour`],correctAnswer:1,explanation:`flaw /flɔː/ が「欠点・きず」。flow は「流れる」です。`},{id:`q-flow-2`,question:`空所に入る適切な語はどれですか。「Traffic ( ) smoothly this morning.（今朝は交通がスムーズに流れた）」`,options:[`flawed`,`flew`,`flowed`,`floured`],correctAnswer:2,explanation:`「流れる」は flow（過去 flowed）。`},{id:`q-flow-3`,question:`flow と flaw を分けている音の違いはどれですか。`,options:[`子音 /f/ と /v/`,`母音 /oʊ/ と /ɔː/`,`語尾の子音`,`アクセント`],correctAnswer:1,explanation:`flow は /oʊ/、flaw は /ɔː/ の母音対立です。`},{id:`q-flow-4`,question:`空所に入る適切な語はどれですか。「Her performance was absolutely ( ).（彼女の演技は完璧そのものだった）」`,options:[`flow`,`flowing`,`flaw`,`flawless`],correctAnswer:3,explanation:`「完璧な・欠点のない」はflawの形容詞形flawlessです。`},{id:`q-flow-5`,question:`/ɔː/（口を開く「オー」）の母音を持つのはどちらですか。`,options:[`flow`,`flaw`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`flaw が /flɔː/。flow は /floʊ/（二重母音）です。`}]},{id:`break-brake`,title:`break と brake`,chapter:4,description:`同音 /breɪk/。break「壊す・休憩」、brake「ブレーキ・制動する」。文脈とスペルで判断。`,content:`## 音は同じ、意味で見分ける
+どちらの語群に属するかで、複合語・派生語も自然に見分けられます。**flow 系**：**overflow**（あふれる）・**workflow**（業務の流れ）・**flowing**（ゆったり流れるような）。**flaw 系**：**flawed**（欠陥のある）。flawed は「欠陥のある」という形容詞です。見た目の近い flowed は flow の過去形なので、形容詞の flawed と取り違えないようにします。`,keyPoints:[`flow /floʊ/＝流れる・流れ、flaw /flɔː/＝欠点・きず（同音異義語ではない）`,`flowの複合語＝cash flow/flow chart、慣用句go with the flow`,`flawの派生語＝flawless（完璧な）、文学用語fatal flaw（悲劇的欠陥）`,`/oʊ/（オウ）と/ɔː/（オー）の母音対立`],quiz:[{id:`q-flow-1`,question:`「欠点・きず」という意味の語はどれですか。`,options:[`flow`,`flaw`,`flew`,`flour`],correctAnswer:1,explanation:`flaw /flɔː/ が「欠点・きず」。flow は「流れる」です。`},{id:`q-flow-2`,question:`空所に入る適切な語はどれですか。「Traffic ( ) smoothly this morning.（今朝は交通がスムーズに流れた）」`,options:[`flawed`,`flew`,`flowed`,`floured`],correctAnswer:2,explanation:`「流れる」は flow（過去 flowed）。`},{id:`q-flow-3`,question:`flow と flaw を分けている音の違いはどれですか。`,options:[`子音 /f/ と /v/`,`母音 /oʊ/ と /ɔː/`,`語尾の子音`,`アクセント`],correctAnswer:1,explanation:`flow は /oʊ/、flaw は /ɔː/ の母音対立です。`},{id:`q-flow-4`,question:`空所に入る適切な語はどれですか。「Her performance was absolutely ( ).（彼女の演技は完璧そのものだった）」`,options:[`flow`,`flowing`,`flaw`,`flawless`],correctAnswer:3,explanation:`「完璧な・欠点のない」はflawの形容詞形flawlessです。`},{id:`q-flow-5`,question:`/ɔː/（口を開く「オー」）の母音を持つのはどちらですか。`,options:[`flow`,`flaw`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`flaw が /flɔː/。flow は /floʊ/（二重母音）です。`}]},{id:`break-brake`,title:`break と brake`,chapter:4,description:`同音 /breɪk/。break「壊す・休憩」、brake「ブレーキ・制動する」。文脈とスペルで判断。`,content:`## 音は同じ、意味で見分ける
 
 **break と brake はまったく同じ発音 /breɪk/（同音異義語）**。耳では区別できないので、**文脈とスペル**で判断します。
 
@@ -1167,7 +1167,7 @@ The car broke down on the highway.（車が高速道路で故障した）のよ�
 
 ### よくある誤用
 
-⚠️ \`The driver pressed the break to stop at the red light.\`（誤）。「ブレーキ」は **brake**（a のあとに r と e）。break は「壊す・休憩」を表す語で、車を止める装置には使いません。
+⚠️ \`The driver pressed the break to stop at the red light.\`（誤）。「ブレーキ」は **brake**（b-r-a-k-e の順で、最後に e が付きます）。break は「壊す・休憩」を表す語で、車を止める装置には使いません。
 
 ⚠️ \`I need a brake from studying.\`（誤）。「休憩」は **break**。brake は車の制動装置を表す語なので、仕事や勉強を一休みする意味では使えません。`,keyPoints:[`break と brake は同音 /breɪk/`,`break＝壊す・割れる／休憩（break-broke-broken）`,`brake＝ブレーキ／制動する（車・自転車の減速）`],quiz:[{id:`q-break-1`,question:`空所に入る適切な語はどれですか。「Step on the ( ) to slow down.（減速するにはブレーキを踏んで）」`,options:[`brake`,`break`,`broke`,`broken`],correctAnswer:0,explanation:`車・自転車の「ブレーキ／制動」は brake。`},{id:`q-break-2`,question:`空所に入る適切な語はどれですか。「Let's take a short ( ) and have some coffee.（少し休憩してコーヒーを飲もう）」`,options:[`brake`,`braked`,`break`,`braking`],correctAnswer:2,explanation:`「休憩」は break。break には「壊す」のほか「休憩」の意味があります。`},{id:`q-break-3`,question:`break と brake の発音の関係として正しいものはどれですか。`,options:[`母音が違う`,`子音が /r/ と /l/ で違う`,`アクセントが違う`,`まったく同じ発音（同音異義語）`],correctAnswer:3,explanation:`どちらも /breɪk/ で同音。耳では区別できず、意味・文脈で判断します。`},{id:`q-break-4`,question:`break の過去形はどれですか。`,options:[`breaked`,`broken`,`braked`,`broke`],correctAnswer:3,explanation:`break-broke-broken。brake は規則変化（braked）です。`},{id:`q-break-5`,question:`空所に入る適切な語はどれですか。「The brakes failed and the car couldn't ( ).（ブレーキが効かず車は止まれなかった）」`,options:[`brake`,`break`,`broke`,`broken`],correctAnswer:0,explanation:`「制動する・止まる（ブレーキをかける）」は動詞 brake。`}]},{id:`bear-bare`,title:`bear と bare`,chapter:4,description:`同音 /beə(r)/。bear「クマ／耐える・運ぶ」、bare「裸の・むき出しの」。文脈で判断。`,content:`## 音は同じ、意味で見分ける
 
@@ -1185,7 +1185,7 @@ The car broke down on the highway.（車が高速道路で故障した）のよ�
 
 ### 株式市場にもクマの bear が出てくる
 
-a bear market（弱気相場）は、株価が下落し続ける市場を指す金融用語で、クマが前足を振り下ろす動作から下落のイメージが結びついたとされています。上昇相場は a bull market（強気相場）と呼ばれ、bear/bull の対比で相場の方向を表す言い方が定着しています。
+a bear market（弱気相場）は、株価が下落し続ける市場を指す金融用語で、由来は「クマを捕まえる前にその皮を売る」という諺だとされ、手元に無い株を先に売る人を指す言い方から広まりました。上昇相場は a bull market（強気相場）と呼ばれ、bear/bull の対比で相場の方向を表す言い方が定着しています。
 
 bear には bear responsibility（責任を負う）・bear in mind（心に留めておく）のような熟語も多く、「重さを支える」という中心義から「義務・記憶を抱える」という比喩へ広がっています。bare にはこうした抽象的な熟語は少なく、bare minimum（必要最低限）のように「削ぎ落として何も残っていない」状態を表す言い方が中心です。
 
@@ -1211,7 +1211,7 @@ aunt は家族関係の語彙とセットで覚えると定着します。反対
 
 ### ant の複合語で広げる
 
-ant は複合語で昆虫の種類を表すのに使われます。**anteater**（アリクイ）は ant + eater（食べる者）そのままの成り立ちで、意味から形が推測しやすい語です。ことわざには **"as busy as an ant"**（アリのように忙しい）という比喩表現もあります。
+ant は複合語で昆虫の種類を表すのに使われます。**anteater**（アリクイ）は ant + eater（食べる者）そのままの成り立ちで、意味から形が推測しやすい語です。口語の慣用句には **have ants in one's pants**（そわそわして落ち着かない）があります。
 
 ### よくある誤用
 
@@ -1221,7 +1221,7 @@ ant は複合語で昆虫の種類を表すのに使われます。**anteater**�
 
 ### ant / aunt の派生語で判別を強化
 
-**aunt 系**：くだけた呼び方 **auntie / aunty**（おばちゃん、綴りは -y／-ie どちらも可）。名前の前に付けるときは **Aunt Mary** のように大文字で始めます。**ant 系**：複合語 **anthill**（アリ塚）は、庭でよく見るアリの巣の盛り土を指します。`,keyPoints:[`ant /ænt/＝アリ。anteater（アリクイ）はant+eaterの成り立ち`,`aunt＝おば。米/ænt/（antと同音）／英/ɑːnt/。反対はuncle、子はcousin`,`米では同音→文脈判断、英では母音の長さで区別`,`日本語の「おば」と違い、aunt も父方/母方を区別しない`],quiz:[{id:`q-ant-1`,question:`「おば」という意味の語はどれですか。`,options:[`aunt`,`ant`,`uncle`,`and`],correctAnswer:0,explanation:`aunt が「おば」。ant は「アリ」です。`},{id:`q-ant-2`,question:`アメリカ英語での ant と aunt の発音の関係として正しいものはどれですか。`,options:[`母音の長さで明確に区別される`,`子音が違う`,`アクセントが違う`,`ほぼ同音 /ænt/ で、文脈で判断する`],correctAnswer:3,explanation:`アメリカ英語では多くの地域で ant も aunt も /ænt/ とほぼ同音です。`},{id:`q-ant-3`,question:`イギリス英語で aunt はどう発音されますか。`,options:[`/ænt/（ant と同じ）`,`/ɑːnt/（アーントと長め）`,`/eɪnt/`,`/ʌnt/`],correctAnswer:1,explanation:`イギリス英語では aunt は /ɑːnt/ で、ant /ænt/ と母音が異なり区別できます。`},{id:`q-ant-4`,question:`空所に入る適切な語はどれですか。「My uncle and ( ) came to visit us.（おじとおばが訪ねてきた）」`,options:[`ant`,`aunt`,`ants`,`aunts'`],correctAnswer:1,explanation:`uncle（おじ）と対になる「おば」はaunt。antは昆虫の「アリ」です。`},{id:`q-ant-5`,question:`米英で発音が分かれる理由として正しいものはどれですか。`,options:[`aunt の母音が米 /æ/・英 /ɑː/ と異なるため`,`ant のスペルが地域で違うため`,`どちらも常に同音だから`,`アクセント位置が違うため`],correctAnswer:0,explanation:`aunt の母音が米では /æ/、英では /ɑː/ となるため、英では ant と区別されます。`}]},{id:`brush-blush`,title:`brush と blush`,chapter:4,description:`/r/ と /l/ の違い。brush /brʌʃ/「ブラシ・磨く」、blush /blʌʃ/「赤面する」。`,content:`## 音のちがいで見分ける
+**aunt 系**：くだけた呼び方 **auntie / aunty**（おばちゃん、綴りは -y／-ie どちらも可）。名前の前に付けるときは **Aunt Mary** のように大文字で始めます。**ant 系**：複合語 **anthill**（アリ塚）は、庭でよく見るアリの巣の盛り土を指します。`,keyPoints:[`ant /ænt/＝アリ。anteater（アリクイ）はant+eaterの成り立ち`,`aunt＝おば。米/ænt/（antと同音）／英/ɑːnt/。反対はuncle、子はcousin`,`米では同音→文脈判断、英では母音の長さで区別`,`日本語の「おば」と同じく、aunt も父方/母方を区別しない`],quiz:[{id:`q-ant-1`,question:`「おば」という意味の語はどれですか。`,options:[`aunt`,`ant`,`uncle`,`and`],correctAnswer:0,explanation:`aunt が「おば」。ant は「アリ」です。`},{id:`q-ant-2`,question:`アメリカ英語での ant と aunt の発音の関係として正しいものはどれですか。`,options:[`母音の長さで明確に区別される`,`子音が違う`,`アクセントが違う`,`ほぼ同音 /ænt/ で、文脈で判断する`],correctAnswer:3,explanation:`アメリカ英語では多くの地域で ant も aunt も /ænt/ とほぼ同音です。`},{id:`q-ant-3`,question:`イギリス英語で aunt はどう発音されますか。`,options:[`/ænt/（ant と同じ）`,`/ɑːnt/（アーントと長め）`,`/eɪnt/`,`/ʌnt/`],correctAnswer:1,explanation:`イギリス英語では aunt は /ɑːnt/ で、ant /ænt/ と母音が異なり区別できます。`},{id:`q-ant-4`,question:`空所に入る適切な語はどれですか。「My uncle and ( ) came to visit us.（おじとおばが訪ねてきた）」`,options:[`ant`,`aunt`,`ants`,`aunts'`],correctAnswer:1,explanation:`uncle（おじ）と対になる「おば」はaunt。antは昆虫の「アリ」です。`},{id:`q-ant-5`,question:`米英で発音が分かれる理由として正しいものはどれですか。`,options:[`aunt の母音が米 /æ/・英 /ɑː/ と異なるため`,`ant のスペルが地域で違うため`,`どちらも常に同音だから`,`アクセント位置が違うため`],correctAnswer:0,explanation:`aunt の母音が米では /æ/、英では /ɑː/ となるため、英では ant と区別されます。`}]},{id:`brush-blush`,title:`brush と blush`,chapter:4,description:`/r/ と /l/ の違い。brush /brʌʃ/「ブラシ・磨く」、blush /blʌʃ/「赤面する」。`,content:`## 音のちがいで見分ける
 
 **/r/ と /l/** だけの違いです。
 
@@ -1303,13 +1303,13 @@ a crash course（速習コース）は、短期間に詰め込んで学ぶ集中
 
 these colors clash（この色の組み合わせは合わない）のように、clash はファッションの世界で色や柄が調和しない状態にも使われます。意見の対立と同じく、「両立しないものがぶつかる」という核から生まれた用法です。
 
-crush には orange crush（オレンジスカッシュ＝果汁を搾った飲み物）のように、「搾る」という原義がそのまま残った食品名もあります。have a crush on someone（〜に片思いする）の crush とは別の枝から来ていますが、どちらも「押しつぶすほどの強い力」というイメージでつながっています。
+crush には orange crush（オレンジスカッシュ＝果汁を搾った飲み物）のように、「搾る」という原義がそのまま残った食品名もあります。have a crush on someone（〜に片思いする）の「片思い」の意味は19世紀に広まった俗語で、この意味になった経緯ははっきりしていません。
 
 ### よくある誤用
 
 ⚠️ \`They crashed the grapes to make wine.\`（誤）。ぶどうを「押しつぶす・搾る」は **crush**。crash は車や飛行機が激しくぶつかる場面の語です。
 
-⚠️ \`I have a crash on my classmate.\`（誤）。「片思い」は have a **crush** on 〜。crash は「衝突・墜落」で、恋心は表せません。`,keyPoints:[`crash /kræʃ/＝激突・墜落・(システム)クラッシュ`,`crush /krʌʃ/＝押しつぶす／（名詞）夢中・片思い`,`clash /klæʃ/＝対立する・かち合う`],quiz:[{id:`q-crash-1`,question:`空所に入る適切な語はどれですか。「The plane ( ) into the mountain.（飛行機が山に激突した）」`,options:[`crashed`,`crushed`,`clashed`,`clasped`],correctAnswer:0,explanation:`「激突・墜落」は crash（/kræʃ/）。`},{id:`q-crash-2`,question:`空所に入る適切な語はどれですか。「Heavy boxes ( ) the fragile items.（重い箱が壊れやすい品物を押しつぶした）」`,options:[`crashed`,`crushed`,`clashed`,`clapped`],correctAnswer:1,explanation:`「押しつぶす」は crush（/krʌʃ/）。`},{id:`q-crash-3`,question:`空所に入る適切な語はどれですか。「My meeting ( ) with my dentist appointment.（会議が歯医者の予約とかち合った）」`,options:[`crashed`,`clashed`,`crushed`,`crushed`],correctAnswer:1,explanation:`「（予定などが）かち合う・対立する」は clash（/klæʃ/）。`},{id:`q-crash-4`,question:`crush だけが持つ母音はどれですか。`,options:[`/æ/（crash, clash と同じ）`,`/iː/`,`/ɔː/`,`/ʌ/`],correctAnswer:3,explanation:`crush は /ʌ/。crash と clash は /æ/ です。`},{id:`q-crash-5`,question:`名詞で「（一時的な）夢中・片思い」の意味があるのはどれですか。`,options:[`crush`,`crash`,`clash`,`clap`],correctAnswer:0,explanation:`crush には名詞で「（短期的な）夢中・片思い」の意味があります（have a crush on 〜）。`}]},{id:`low-law`,title:`low と law`,chapter:4,description:`母音 /oʊ/ と /ɔː/ の違い。low /loʊ/「低い」、law /lɔː/「法・法律」。`,content:`## 音のちがいで見分ける
+⚠️ \`I have a crash on my classmate.\`（誤）。「片思い」は have a **crush** on 〜。crash は「衝突・墜落」で、恋心は表せません。`,keyPoints:[`crash /kræʃ/＝激突・墜落・(システム)クラッシュ`,`crush /krʌʃ/＝押しつぶす／（名詞）夢中・片思い`,`clash /klæʃ/＝対立する・かち合う`],quiz:[{id:`q-crash-1`,question:`空所に入る適切な語はどれですか。「The plane ( ) into the mountain.（飛行機が山に激突した）」`,options:[`crashed`,`crushed`,`clashed`,`clasped`],correctAnswer:0,explanation:`「激突・墜落」は crash（/kræʃ/）。`},{id:`q-crash-2`,question:`空所に入る適切な語はどれですか。「Heavy boxes ( ) the fragile items.（重い箱が壊れやすい品物を押しつぶした）」`,options:[`crashed`,`crushed`,`clashed`,`clapped`],correctAnswer:1,explanation:`「押しつぶす」は crush（/krʌʃ/）。`},{id:`q-crash-3`,question:`空所に入る適切な語はどれですか。「My meeting ( ) with my dentist appointment.（会議が歯医者の予約とかち合った）」`,options:[`crashed`,`clashed`,`crushed`,`clasped`],correctAnswer:1,explanation:`「（予定などが）かち合う・対立する」は clash（/klæʃ/）。`},{id:`q-crash-4`,question:`crush だけが持つ母音はどれですか。`,options:[`/æ/（crash, clash と同じ）`,`/iː/`,`/ɔː/`,`/ʌ/`],correctAnswer:3,explanation:`crush は /ʌ/。crash と clash は /æ/ です。`},{id:`q-crash-5`,question:`名詞で「（一時的な）夢中・片思い」の意味があるのはどれですか。`,options:[`crush`,`crash`,`clash`,`clap`],correctAnswer:0,explanation:`crush には名詞で「（短期的な）夢中・片思い」の意味があります（have a crush on 〜）。`}]},{id:`low-law`,title:`low と law`,chapter:4,description:`母音 /oʊ/ と /ɔː/ の違い。low /loʊ/「低い」、law /lɔː/「法・法律」。`,content:`## 音のちがいで見分ける
 
 子音は同じ l- ですが、**同音異義語ではありません**。違うのは**母音 /oʊ/ と /ɔː/** です。
 
@@ -1323,13 +1323,13 @@ crush には orange crush（オレンジスカッシュ＝果汁を搾った飲�
 
 ### なぜ混同するか：スペルパターンの family
 
-発音は違うのに混同しやすいのは、**綴りが似た短い単語のグループにそれぞれ属している**からです。-ow で終わる語（low, know, show, grow, slow）は /oʊ/、-aw で終わる語（law, raw, paw, saw, draw）は /ɔː/ とグループごとに読みが揃うので、慣れれば語尾を見るだけで発音を予測できます。
+発音は違うのに混同しやすいのは、**綴りが似た短い単語のグループにそれぞれ属している**からです。-ow で終わる語の多く（low, know, show, grow, slow）は /oʊ/、-aw で終わる語（law, raw, paw, saw, draw）は /ɔː/ と読みます。ただし how・now・cow のように -ow を /aʊ/ と読む語もあります。
 
 ### 複合語・慣用表現で広げる
 
 **law** は職業・分野の複合語が豊富です。**lawyer**（弁護士）・**law-abiding**（法を守る）・**outlaw**（無法者・法で禁じる）・**in-law**（義理の家族）のように使われます。
 
-**low** は比較変化と慣用句が定番です。比較級 **lower**（より低い）・最上級 **lowest**（最も低い）に加え、**lay low**（目立たないようにする）・**keep a low profile**（控えめにする）という慣用句もよく使われます。
+**low** は比較変化と慣用句が定番です。比較級 **lower**（より低い）・最上級 **lowest**（最も低い）に加え、**lie low**（目立たないようにする。くだけた言い方では lay low も使われます）・**keep a low profile**（控えめにする）という慣用句もよく使われます。
 
 ### よくある誤用
 
@@ -1341,7 +1341,7 @@ crush には orange crush（オレンジスカッシュ＝果汁を搾った飲�
 
 ### low / law の派生語で判別を強化
 
-**law 系**：形容詞 **unlawful**（違法な）は lawful（合法な）の反対語です。**low 系**：形容詞 **low-key**（控えめな）、複合語 **lowland**（低地）。いずれも low の「低い」という中心の意味から広がった語です。`,keyPoints:[`low /loʊ/＝低い・少ない、law /lɔː/＝法・法律（同音異義語ではない）`,`混同の理由：-owグループ(low/know/show)は/oʊ/、-awグループ(law/raw/paw)は/ɔː/と綴りで音が揃う`,`law系の複合語＝lawyer/law-abiding/outlaw/in-law`,`lowの慣用句＝lay low/keep a low profile`],quiz:[{id:`q-low-1`,question:`「法・法律」という意味の語はどれですか。`,options:[`low`,`lawn`,`load`,`law`],correctAnswer:3,explanation:`law /lɔː/ が「法・法律」。low は「低い」です。`},{id:`q-low-2`,question:`空所に入る適切な語はどれですか。「The temperature is very ( ) today.（今日は気温がとても低い）」`,options:[`law`,`lawn`,`low`,`law`],correctAnswer:2,explanation:`「低い」は low（/loʊ/）。`},{id:`q-low-3`,question:`low と law を分けている音の違いはどれですか。`,options:[`子音 /l/ と /r/`,`母音 /oʊ/ と /ɔː/`,`語尾の子音`,`アクセント`],correctAnswer:1,explanation:`low は /oʊ/、law は /ɔː/ の母音対立です。`},{id:`q-low-4`,question:`空所に入る適切な語はどれですか。「He decided to ( ) after the scandal.（彼はスキャンダルの後、目立たないようにすることにした）」`,options:[`law low`,`lay law`,`lay low`,`low law`],correctAnswer:2,explanation:`「目立たないようにする」はlay low という慣用句です。`},{id:`q-low-5`,question:`/ɔː/（口を開く「オー」）の母音を持つのはどちらですか。`,options:[`low`,`law`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`law が /lɔː/。low は /loʊ/（二重母音）です。`}]},{id:`raw-row`,title:`raw と row`,chapter:4,description:`母音 /ɔː/ と /oʊ/ の違い。raw /rɔː/「生の・未加工の」、row /roʊ/「列／（舟を）漕ぐ」。`,content:`## 音のちがいで見分ける
+**law 系**：形容詞 **unlawful**（違法な）は lawful（合法な）の反対語です。**low 系**：形容詞 **low-key**（控えめな）、複合語 **lowland**（低地）。いずれも low の「低い」という中心の意味から広がった語です。`,keyPoints:[`low /loʊ/＝低い・少ない、law /lɔː/＝法・法律（同音異義語ではない）`,`low/know/show の -ow は /oʊ/、law/raw/paw の -aw は /ɔː/（-ow には how のように /aʊ/ の語もある）`,`law系の複合語＝lawyer/law-abiding/outlaw/in-law`,`lowの慣用句＝lie low/keep a low profile`],quiz:[{id:`q-low-1`,question:`「法・法律」という意味の語はどれですか。`,options:[`low`,`lawn`,`load`,`law`],correctAnswer:3,explanation:`law /lɔː/ が「法・法律」。low は「低い」です。`},{id:`q-low-2`,question:`空所に入る適切な語はどれですか。「The temperature is very ( ) today.（今日は気温がとても低い）」`,options:[`law`,`lawn`,`low`,`loaf`],correctAnswer:2,explanation:`「低い」は low（/loʊ/）。`},{id:`q-low-3`,question:`low と law を分けている音の違いはどれですか。`,options:[`子音 /l/ と /r/`,`母音 /oʊ/ と /ɔː/`,`語尾の子音`,`アクセント`],correctAnswer:1,explanation:`low は /oʊ/、law は /ɔː/ の母音対立です。`},{id:`q-low-4`,question:`空所に入る適切な語はどれですか。「He decided to ( ) after the scandal.（彼はスキャンダルの後、目立たないようにすることにした）」`,options:[`law low`,`lie law`,`lie low`,`low law`],correctAnswer:2,explanation:`「目立たないようにする」は lie low という慣用句です。`},{id:`q-low-5`,question:`/ɔː/（口を開く「オー」）の母音を持つのはどちらですか。`,options:[`low`,`law`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`law が /lɔː/。low は /loʊ/（二重母音）です。`}]},{id:`raw-row`,title:`raw と row`,chapter:4,description:`母音 /ɔː/ と /oʊ/ の違い。raw /rɔː/「生の・未加工の」、row /roʊ/「列／（舟を）漕ぐ」。`,content:`## 音のちがいで見分ける
 
 子音は同じ r-。違うのは**母音 /ɔː/ と /oʊ/** です。
 
@@ -1375,7 +1375,7 @@ raw は印欧祖語の語根 *kreue-（生の肉）に遡り、crude（未加工
 
 ⚠️ \`This fish is served row.\`（誤）。「生の」は **raw**。row は「列」「漕ぐ」で、火を通していない状態は表せません。
 
-⚠️ \`We sat in the back raw.\`（誤）。「列」は **row**（in the back row）。raw は「生の」で、座席の列は表せません。`,keyPoints:[`raw /rɔː/＝生の・未加工の・未経験の。a raw deal/raw talent`,`row /roʊ/＝（横の）列／（舟を）漕ぐ。in a row（連続して）`,`/ɔː/（オー）と /oʊ/（オウ）の母音対立`],quiz:[{id:`q-raw-1`,question:`「生の・未加工の」という意味の語はどれですか。`,options:[`row`,`roar`,`raw`,`raw`],correctAnswer:3,explanation:`raw /rɔː/ が「生の・未加工の」。row は「列／漕ぐ」です。`},{id:`q-raw-2`,question:`空所に入る適切な語はどれですか。「The students sat in a long ( ).（生徒たちは長い列に座った）」`,options:[`row`,`raw`,`roar`,`raw`],correctAnswer:0,explanation:`「（横の）列」は row（/roʊ/）。`},{id:`q-raw-3`,question:`raw と row を分けている音の違いはどれですか。`,options:[`子音 /r/ と /l/`,`語尾の子音`,`アクセント`,`母音 /ɔː/ と /oʊ/`],correctAnswer:3,explanation:`raw は /ɔː/、row は /oʊ/ の母音対立です。`},{id:`q-raw-4`,question:`空所に入る適切な語はどれですか。「This factory processes ( ) materials.（この工場は原料を加工する）」`,options:[`row`,`roar`,`raw`,`raw`],correctAnswer:3,explanation:`「原料（raw material）」は raw。未加工という意味です。`},{id:`q-raw-5`,question:`「（舟を）漕ぐ」の意味で使えるのはどちらですか。`,options:[`row`,`raw`,`どちらも`,`どちらも不可`],correctAnswer:0,explanation:`row /roʊ/ には「（舟を）漕ぐ」の意味があります。`}]},{id:`cell-sell`,title:`cell と sell`,chapter:4,description:`同音 /sel/。cell「細胞・独房・電池・携帯」、sell「売る」。文脈とスペルで判断。`,content:`## 音は同じ、意味で見分ける
+⚠️ \`We sat in the back raw.\`（誤）。「列」は **row**（in the back row）。raw は「生の」で、座席の列は表せません。`,keyPoints:[`raw /rɔː/＝生の・未加工の・未経験の。a raw deal/raw talent`,`row /roʊ/＝（横の）列／（舟を）漕ぐ。in a row（連続して）`,`/ɔː/（オー）と /oʊ/（オウ）の母音対立`],quiz:[{id:`q-raw-1`,question:`「生の・未加工の」という意味の語はどれですか。`,options:[`row`,`roar`,`ray`,`raw`],correctAnswer:3,explanation:`raw /rɔː/ が「生の・未加工の」。row は「列／漕ぐ」です。`},{id:`q-raw-2`,question:`空所に入る適切な語はどれですか。「The students sat in a long ( ).（生徒たちは長い列に座った）」`,options:[`row`,`raw`,`roar`,`ray`],correctAnswer:0,explanation:`「（横の）列」は row（/roʊ/）。`},{id:`q-raw-3`,question:`raw と row を分けている音の違いはどれですか。`,options:[`子音 /r/ と /l/`,`語尾の子音`,`アクセント`,`母音 /ɔː/ と /oʊ/`],correctAnswer:3,explanation:`raw は /ɔː/、row は /oʊ/ の母音対立です。`},{id:`q-raw-4`,question:`空所に入る適切な語はどれですか。「This factory processes ( ) materials.（この工場は原料を加工する）」`,options:[`row`,`roar`,`ray`,`raw`],correctAnswer:3,explanation:`「原料（raw material）」は raw。未加工という意味です。`},{id:`q-raw-5`,question:`「（舟を）漕ぐ」の意味で使えるのはどちらですか。`,options:[`row`,`raw`,`どちらも`,`どちらも不可`],correctAnswer:0,explanation:`row /roʊ/ には「（舟を）漕ぐ」の意味があります。`}]},{id:`cell-sell`,title:`cell と sell`,chapter:4,description:`同音 /sel/。cell「細胞・独房・電池・携帯」、sell「売る」。文脈とスペルで判断。`,content:`## 音は同じ、意味で見分ける
 
 **cell と sell は同じ発音 /sel/（同音異義語）**。意味と品詞で見分けます。
 
@@ -1395,7 +1395,7 @@ raw は印欧祖語の語根 *kreue-（生の肉）に遡り、crude（未加工
 
 ### cell の語源はラテン語で「小部屋」を意味する cella
 
-1665年、ロバート・フックは自作の顕微鏡でコルクの薄片を観察し、無数の小さな箱状の構造を発見した。その形が修道院の修道士の小部屋を思わせたことから、ラテン語 cella（小部屋）にちなんで cell と名付けた。生物学の基本用語「細胞」の由来は、この比喩的な命名にある。
+1665年、ロバート・フックは自作の顕微鏡でコルクの薄片を観察し、ハチの巣に似た無数の小さな区画を見つけ、ラテン語 cella（小部屋）に由来する cell という語で呼んだ。生物学の基本用語「細胞」の由来は、この比喩的な命名にある。
 
 ### sell はもともと「与える」を意味した
 
@@ -1417,7 +1417,7 @@ sell は古英語 sellan に由来し、もとは対価の有無を問わず「�
 | c**l****aw** | /klɔː/ | （動物の）爪 | The cat sharpened its **claws**.（猫は爪を研いだ） |
 | c**r****ow** | /kroʊ/ | カラス | A **crow** landed on the fence.（カラスが柵に止まった） |
 
-🎯 リスニングの要点：c の直後が **/l/（claw）か /r/（crow）**か、母音が **/ɔː/「オー」（claw）か /oʊ/「オウ」（crow）**か。生き物の描写問題（鳴き声・動作）でよく出ます。
+🎯 リスニングの要点：c の直後が **/l/（claw）か /r/（crow）**か、母音が **/ɔː/「オー」（claw）か /oʊ/「オウ」（crow）**か。
 
 ### claw / crow の派生語で判別を強化
 
@@ -1429,11 +1429,11 @@ crow は名詞の「カラス」だけでなく、勝ち誇って自慢する・
 
 ### eat crow という成句と crow's feet という表現
 
-eat crow（自分の非を認めて屈辱を味わう）は、カラスが不味い鳥とされてきたことに由来するアメリカ英語の成句。目尻の小じわを指す crow's feet（カラスの足跡）は、カラスの3本指の足跡の形に小じわが似ていることに由来し、14世紀から使われている古い表現。
+eat crow（自分の非を認めて屈辱を味わう）はアメリカ英語の成句で、カラスの肉がまずいとされてきたことと結びつけて説明されます。目尻の小じわを指す crow's feet（カラスの足跡）は、目尻から広がる小じわの形がカラスの足跡に似ていることに由来し、14世紀から使われている古い表現。
 
 ### crowbar（バール）という工具名にもcrowが残る
 
-てこの原理で釘を抜いたり物をこじ開けたりする工具 crowbar（バール）は、先端の曲がって平らになった部分がカラスのくちばしに似ていることから名付けられた。18世紀半ばには単に crow と呼ばれており、後に bar が付いて crowbar という複合語になった。
+てこの原理で釘を抜いたり物をこじ開けたりする工具 crowbar（バール）は、先端の曲がった形がカラスの足やくちばしに似ていることから名付けられたとされる。もとは1400年ごろから単に crow と呼ばれ、18世紀半ばには bar を添えた crowbar の形も現れた。
 
 ### よくある誤用
 
@@ -1659,9 +1659,9 @@ except は except that ~（〜という点を除いて）という形で節を�
 
 **plain 系**：慣用句 **in plain sight**（隠れず見えるところに）、**plain sailing**（順調な進行）は、plain の「明白な・平らな」という中心の意味から広がった表現です。**plane 系**：**on a higher plane**（より高い次元・水準で）のように、plane は「平面・水準」という抽象的な意味でも使われ、飛行機の意味とは別の顔を持ちます。
 
-### 飛行機の plane は「平らな面」の plane と同じ語源
+### 飛行機の plane と plain の語源のつながり
 
-飛行機を意味する plane はもともと aeroplane（ギリシャ語 aer「空気」+ plane）の短縮形で、この plane はラテン語 planus（平らな）に由来するフランス語 plan（平面）に遡る。つまり「明白な・質素な」の plain と「飛行機」の plane は、綴りは分かれても同じラテン語根 planus から枝分かれした語である。
+飛行機を意味する plane は aeroplane（アメリカ英語では airplane）を短くした形。後半の -plane は、ラテン語 planus（平らな）に遡るフランス語 planer（滑空する）から来たとされ、そうであれば plain と同じ語根になる。ただし、ギリシャ語の「さまよう」を意味する語からとする説もある。
 
 ### plain sailing の語源は plane sailing かもしれない
 
@@ -1693,9 +1693,9 @@ except は except that ~（〜という点を除いて）という形で節を�
 
 weak は古ノルド語 veikr（しなやかな・弱い）に由来し、柳の枝などを編んだ籠を意味する wicker（枝編み細工）と同じ語根を持つ。「曲がりやすい・しなる」という原義から、「（力に）弱い・屈しやすい」という意味が生まれた。
 
-### 7日の week は古代の天体観測に由来する制度
+### 7日の week は古代からの習慣
 
-week という7日周期の単位そのものは、古代バビロニアで知られていた太陽・月・5惑星の計7天体に基づく暦の制度に由来するとされ、ユダヤ暦やローマ暦を通じて現在の暦に受け継がれた。
+7日を一区切りにする習慣は、ユダヤ教の安息日の周期や、太陽・月・5惑星の計7天体を曜日に当てる古代の考え方などが重なって広まったとされ、ローマを経て現在の暦に受け継がれた。
 
 ### weekendはもともとイングランド北部の方言だった
 
@@ -1784,9 +1784,9 @@ remind 人 of 〜 は「〜を思い出させる」のほかに「**〜に似て
 
 waste はラテン語 vastus（空っぽの・荒れ果てた）に由来し、vast（広大な）・devastate（荒廃させる）と同じ語根を共有する。「何もない空虚な状態」という原義が、「無駄にする」という現代の waste の意味につながっている。
 
-### waist の語源は諸説あり確定していない
+### waist は「育つ」の wax と同じ系統とされる
 
-waist の語源は中英語 wast に遡るが、確定した定説は無い。同音の waste ほど語源がはっきりしない点も、この2語の紛らわしさに拍車をかけている。
+waist は中英語 wast に遡り、「育つ」を意味する wax と同じ系統の語で、体の育ち具合を指したとする説が有力だが、確定はしていない。ラテン語に遡る waste とは別の語である。
 
 ### waste not, want not という古い格言
 
@@ -1994,7 +1994,7 @@ beat around the bush（遠回しに言う・要点を避ける）という熟語
 
 classic には名詞としての使い方もあり、a classic（不朽の名作）・a classic car（旧車・ヴィンテージカー）のように、時代を超えて評価され続けるものを指します。classical にはこの「名詞としての名作」という使い方はありません。
 
-学術分野では classical economics（古典派経済学）・classical physics（古典力学）のように、classical が「その分野の初期の確立された理論体系」を指す専門用語として使われます。この場合の classical は「音楽の古典」とは別の、学問史上の位置づけを示す語です。
+学術分野では classical economics（古典派経済学）・classical physics（古典物理学）のように、classical が「その分野の初期の確立された理論体系」を指す専門用語として使われます。この場合の classical は「音楽の古典」とは別の、学問史上の位置づけを示す語です。
 
 ### よくある誤用
 
@@ -2012,7 +2012,7 @@ classic には名詞としての使い方もあり、a classic（不朽の名作
 | child**ish** | 否定的 | 幼稚な | Stop being so **childish**.（そんなに子どもっぽくしないで） |
 | child**like** | 肯定的 | 純真な | She has a **childlike** sense of wonder.（彼女は子どものような好奇心を持つ） |
 
-🎯 覚え方：**-like（〜のような）は「子どものように（良い面）」＝childlike で純真**。-ish は「〜っぽい（マイナス寄り）」で childish＝幼稚。ほめるなら childlike。
+🎯 覚え方：**-like（〜のような）は「子どものように（良い面）」＝childlike で純真**。childish の -ish は「〜っぽい」とマイナスの意味で定着していて幼稚。ほめるなら childlike。
 
 ### -ish 自体はマイナスの接尾辞ではない
 
@@ -2026,7 +2026,7 @@ fortyish（40歳くらい）・reddish（赤みがかった）のように、-is
 
 ⚠️ \`Her painting has a wonderful childish charm.\`（誤・不適切）。「子どものように純真な」というほめ言葉は **childlike**。childish は「幼稚な」という否定的な意味なので、絵の魅力をほめる文脈には合いません。
 
-⚠️ \`He behaves in a very childlike way at meetings, always interrupting others.\`（誤・不自然）。会議で人の話を遮るような「幼稚な・大人げない」振る舞いを非難するなら **childish**。childlike は肯定的な語なので、批判の文脈には合いません。`,keyPoints:[`childish＝子どもっぽい・幼稚な（否定的）`,`childlike＝子どものように純真な（肯定的）`,`-ish はマイナス寄り、-like は「〜のような（良い面）」`],quiz:[{id:`q-childish-1`,question:`空所に入る適切な語はどれですか。「His ( ) behavior annoyed everyone.（彼の幼稚な振る舞いはみんなを苛立たせた）」`,options:[`childish`,`childlike`,`childhood`,`childly`],correctAnswer:0,explanation:`否定的な「幼稚な」は childish です。`},{id:`q-childish-2`,question:`空所に入る適切な語はどれですか。「The artist kept a ( ) curiosity all his life.（その画家は生涯、子どものような好奇心を保った）」`,options:[`childish`,`childlike`,`childhood`,`childless`],correctAnswer:1,explanation:`肯定的な「子どものように純真な」は childlike です。`},{id:`q-childish-3`,question:`ほめ言葉として「純真な」を表すのはどちらですか。`,options:[`childish`,`childlike`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`childlike が肯定的。childish は否定的（幼稚）です。`},{id:`q-childish-4`,question:`空所に入る適切な語はどれですか。「Throwing a tantrum is quite ( ) for an adult.（かんしゃくを起こすのは大人としてかなり幼稚だ）」`,options:[`childish`,`childlike`,`childhood`,`childly`],correctAnswer:0,explanation:`大人への否定的評価「幼稚な」は childish です。`},{id:`q-childish-5`,question:`接尾辞 -like がつき「子どものような（良い面）」を表すのはどちらですか。`,options:[`childish`,`childlike`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`childlike（-like＝〜のような）が肯定的です。`}]},{id:`weather-whether`,title:`weather と whether`,chapter:4,description:`同音 /ˈweðər/。weather「天気」（名詞）、whether「〜かどうか」（接続詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`He behaves in a very childlike way at meetings, always interrupting others.\`（誤・不自然）。会議で人の話を遮るような「幼稚な・大人げない」振る舞いを非難するなら **childish**。childlike は肯定的な語なので、批判の文脈には合いません。`,keyPoints:[`childish＝子どもっぽい・幼稚な（否定的）`,`childlike＝子どものように純真な（肯定的）`,`childish の -ish は「〜っぽい」とマイナスに定着、childlike の -like は良い面を指す`],quiz:[{id:`q-childish-1`,question:`空所に入る適切な語はどれですか。「His ( ) behavior annoyed everyone.（彼の幼稚な振る舞いはみんなを苛立たせた）」`,options:[`childish`,`childlike`,`childhood`,`childly`],correctAnswer:0,explanation:`否定的な「幼稚な」は childish です。`},{id:`q-childish-2`,question:`空所に入る適切な語はどれですか。「The artist kept a ( ) curiosity all his life.（その画家は生涯、子どものような好奇心を保った）」`,options:[`childish`,`childlike`,`childhood`,`childless`],correctAnswer:1,explanation:`肯定的な「子どものように純真な」は childlike です。`},{id:`q-childish-3`,question:`ほめ言葉として「純真な」を表すのはどちらですか。`,options:[`childish`,`childlike`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`childlike が肯定的。childish は否定的（幼稚）です。`},{id:`q-childish-4`,question:`空所に入る適切な語はどれですか。「Throwing a tantrum is quite ( ) for an adult.（かんしゃくを起こすのは大人としてかなり幼稚だ）」`,options:[`childish`,`childlike`,`childhood`,`childly`],correctAnswer:0,explanation:`大人への否定的評価「幼稚な」は childish です。`},{id:`q-childish-5`,question:`接尾辞 -like がつき「子どものような（良い面）」を表すのはどちらですか。`,options:[`childish`,`childlike`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`childlike（-like＝〜のような）が肯定的です。`}]},{id:`weather-whether`,title:`weather と whether`,chapter:4,description:`同音 /ˈweðər/。weather「天気」（名詞）、whether「〜かどうか」（接続詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **weather と whether はほぼ同じ発音 /ˈweðər/**。意味とスペルで決めます。
 
@@ -2142,23 +2142,23 @@ council のメンバーは councillor（米式は councilor、議員）、相談
 
 ⚠️ \`The lawyer gave her wise council before the trial.\`（誤）。「助言」は counsel（-sel）。council は「評議会・議会」を表す名詞なので、個人へのアドバイスを指すことはできません。
 
-⚠️ \`The city counsel voted to approve the new park.\`（誤）。「議会・評議会」は council（-cil）。counsel は「助言（する）」を表す語なので、自治体の議決機関を指すことはできません。`,keyPoints:[`council＝評議会・議会（集まった人の会・city council）`,`counsel＝助言（する）・弁護人（counselor）`,`発音は同じ /ˈkaʊnsəl/、末尾 -cil と -sel で区別`],quiz:[{id:`q-council-1`,question:`空所に入る適切な語はどれですか。「The local ( ) approved the new park.（地方議会は新しい公園を承認した）」`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:1,explanation:`「議会・評議会」は council です。`},{id:`q-council-2`,question:`「助言・忠告」という意味の語はどれですか。`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:0,explanation:`「助言」は counsel です。動詞「助言する」でも使います。`},{id:`q-council-3`,question:`空所に入る適切な語はどれですか。「A ( ) advised the students on their careers.（相談員が生徒の進路を助言した）」`,options:[`councilor`,`consular`,`councel`,`counselor`],correctAnswer:3,explanation:`「相談員・カウンセラー」は counselor（counsel 由来）です。`},{id:`q-council-4`,question:`「議会・評議会（人の集まり）」を表すのはどちらですか。`,options:[`counsel`,`council`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`会議体は council。助言は counsel です。`},{id:`q-council-5`,question:`空所に入る適切な語はどれですか。「The defendant met with legal ( ).（被告は弁護人と会った）」`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:0,explanation:`法律の「弁護人・助言」は counsel です。`}]},{id:`coarse-course`,title:`coarse と course`,chapter:4,description:`同音 /kɔːrs/。coarse「粗い・きめが粗い」（形容詞）、course「course・進路・料理の一品」（名詞）。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`The city counsel voted to approve the new park.\`（誤）。「議会・評議会」は council（-cil）。counsel は「助言（する）」を表す語なので、自治体の議決機関を指すことはできません。`,keyPoints:[`council＝評議会・議会（集まった人の会・city council）`,`counsel＝助言（する）・弁護人（counselor）`,`発音は同じ /ˈkaʊnsəl/、末尾 -cil と -sel で区別`],quiz:[{id:`q-council-1`,question:`空所に入る適切な語はどれですか。「The local ( ) approved the new park.（地方議会は新しい公園を承認した）」`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:1,explanation:`「議会・評議会」は council です。`},{id:`q-council-2`,question:`「助言・忠告」という意味の語はどれですか。`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:0,explanation:`「助言」は counsel です。動詞「助言する」でも使います。`},{id:`q-council-3`,question:`空所に入る適切な語はどれですか。「A ( ) advised the students on their careers.（相談員が生徒の進路を助言した）」`,options:[`councilor`,`consular`,`councel`,`counselor`],correctAnswer:3,explanation:`「相談員・カウンセラー」は counselor（counsel 由来）です。`},{id:`q-council-4`,question:`「議会・評議会（人の集まり）」を表すのはどちらですか。`,options:[`counsel`,`council`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`会議体は council。助言は counsel です。`},{id:`q-council-5`,question:`空所に入る適切な語はどれですか。「The defendant met with legal ( ).（被告は弁護人と会った）」`,options:[`counsel`,`council`,`consul`,`councel`],correctAnswer:0,explanation:`法律の「弁護人・助言」は counsel です。`}]},{id:`coarse-course`,title:`coarse と course`,chapter:4,description:`同音 /kɔːrs/。coarse「粗い・きめが粗い」（形容詞）、course「コース・進路・料理の一品」（名詞）。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **coarse と course は同じ発音 /kɔːrs/（同音異義語）**。意味とスペルで決めます。
 
 - **coarse** … /kɔːrs/ 形容詞「**きめが粗い・ざらざらの・粗野な**」。反対は fine, smooth。
-- **course** … /kɔːrs/ 名詞「**course・進路・過程／(料理の)一品**」。of course（もちろん）。
+- **course** … /kɔːrs/ 名詞「**コース・進路・過程／(料理の)一品**」。of course（もちろん）。
 
 | 語 | 発音 | 品詞・中心の意味 | 例文 |
 | --- | --- | --- | --- |
 | c**oa**rse | /kɔːrs/ | 形容詞：粗い | The sand here is **coarse**.（ここの砂は粒が粗い） |
-| c**ou**rse | /kɔːrs/ | 名詞：course・進路 | I took an English **course**.（英語の講座を受けた） |
+| c**ou**rse | /kɔːrs/ | 名詞：コース・進路 | I took an English **course**.（英語の講座を受けた） |
 
-🎯 覚え方：**course には “our（私たちの）進む道” が入り「進路・course」**。ざらざら「粗い」は coarse。授業・進路・料理なら course。
+🎯 覚え方：**course には “our（私たちの）進む道” が入り「進路・コース」**。ざらざら「粗い」は coarse。授業・進路・料理なら course。
 
 ### course はラテン語「流れ・進路」に由来する語
 
-course はラテン語 cursus（走ること・進路・水の流れ）に由来し、a river's course（川の流れ）、the course of history（歴史の流れ）のように、時間や空間を通って進んでいくイメージで幅広く使われます。in due course（しかるべき時が来れば）という成句は法律用語から広まったとされ、「物事には自然な進み方がある」という course の中心義がそのまま残っています。
+course はラテン語 cursus（走ること・進路・水の流れ）に由来し、a river's course（川の流れ）、the course of history（歴史の流れ）のように、時間や空間を通って進んでいくイメージで幅広く使われます。in due course（しかるべき時が来れば）という成句にも、「物事には自然な進み方がある」という course の中心義が残っています。
 
 ### of course はほぼ決まり文句として機能する
 
@@ -2172,7 +2172,7 @@ coarse は物の手触りだけでなく、coarse language（下品な言葉遣�
 
 ⚠️ \`I took a coarse in statistics.\`（誤）。「講座・課程」は **course**。coarse は「粗い」という形容詞です。
 
-⚠️ \`Her hands felt course and dry.\`（誤）。「ざらざらした」は **coarse**。course は名詞で、手触りを表す形容詞にはなりません。`,keyPoints:[`coarse と course は同音 /kɔːrs/`,`coarse＝形容詞「粗い・ざらざらの」（反対は fine）`,`course＝course・進路・料理の一品（of course）`],quiz:[{id:`q-coarse-1`,question:`空所に入る適切な語はどれですか。「I signed up for a cooking ( ).（料理のcourseに申し込んだ）」`,options:[`coarse`,`course`,`cause`,`curse`],correctAnswer:1,explanation:`「course・講座」は course です。`},{id:`q-coarse-2`,question:`「きめが粗い・ざらざらの」という意味の語はどれですか。`,options:[`course`,`cause`,`curse`,`coarse`],correctAnswer:3,explanation:`形容詞「粗い」は coarse /kɔːrs/ です。`},{id:`q-coarse-3`,question:`coarse と course の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /kɔːrs/ で同音異義語です。`},{id:`q-coarse-4`,question:`空所に入る適切な語はどれですか。「Use ( ) salt for this recipe.（このレシピには粗塩を使って）」`,options:[`course`,`cause`,`curse`,`coarse`],correctAnswer:3,explanation:`「粗い（塩）」は coarse です。`},{id:`q-coarse-5`,question:`空所に入る適切な語はどれですか。「Of ( ), you can join us.（もちろん参加していいよ）」`,options:[`coarse`,`course`,`cause`,`curse`],correctAnswer:1,explanation:`成句 of course「もちろん」の course です。`}]},{id:`teach-learn`,title:`teach と learn`,chapter:2,description:`向きが逆。teach は「（人に）教える」、learn は「（自分が）学ぶ・覚える」。`,content:`## だれからだれへかで見分ける
+⚠️ \`Her hands felt course and dry.\`（誤）。「ざらざらした」は **coarse**。course は名詞で、手触りを表す形容詞にはなりません。`,keyPoints:[`coarse と course は同音 /kɔːrs/`,`coarse＝形容詞「粗い・ざらざらの」（反対は fine）`,`course＝コース・進路・料理の一品（of course）`],quiz:[{id:`q-coarse-1`,question:`空所に入る適切な語はどれですか。「I signed up for a cooking ( ).（料理のコースに申し込んだ）」`,options:[`coarse`,`course`,`cause`,`curse`],correctAnswer:1,explanation:`「コース・講座」は course です。`},{id:`q-coarse-2`,question:`「きめが粗い・ざらざらの」という意味の語はどれですか。`,options:[`course`,`cause`,`curse`,`coarse`],correctAnswer:3,explanation:`形容詞「粗い」は coarse /kɔːrs/ です。`},{id:`q-coarse-3`,question:`coarse と course の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /kɔːrs/ で同音異義語です。`},{id:`q-coarse-4`,question:`空所に入る適切な語はどれですか。「Use ( ) salt for this recipe.（このレシピには粗塩を使って）」`,options:[`course`,`cause`,`curse`,`coarse`],correctAnswer:3,explanation:`「粗い（塩）」は coarse です。`},{id:`q-coarse-5`,question:`空所に入る適切な語はどれですか。「Of ( ), you can join us.（もちろん参加していいよ）」`,options:[`coarse`,`course`,`cause`,`curse`],correctAnswer:1,explanation:`成句 of course「もちろん」の course です。`}]},{id:`teach-learn`,title:`teach と learn`,chapter:2,description:`向きが逆。teach は「（人に）教える」、learn は「（自分が）学ぶ・覚える」。`,content:`## だれからだれへかで見分ける
 
 知識が動く向きが逆です。**教える側か、学ぶ側か**で使い分けます。
 
@@ -2331,11 +2331,11 @@ SF作品で頻出する「並行世界」は、アメリカ英語では alternat
 | fl**our** | /ˈflaʊər/ | 小麦粉 | Add two cups of **flour**.（小麦粉を2カップ加えて） |
 | fl**ower** | /ˈflaʊər/ | 花 | She picked a red **flower**.（彼女は赤い花を摘んだ） |
 
-🎯 覚え方：**flower には “flow（er）” のように花が咲く＝「花」**。パン・お菓子の材料の「粉」は flour（中に “our” ではなく穀物の粉）。料理なら flour、植物なら flower。
+🎯 覚え方：**末尾が -wer なら「花」の flower、-our なら「粉」の flour**。料理の材料なら flour、植物なら flower。
 
 ### flour / flower の実例で判別を強化
 
-**flour 系**：レシピでは **plain flour**（薄力粉に近い普通の小麦粉）と **self-raising flour**（ベーキングパウダー入りの小麦粉）を区別します。**flower 系**：形容詞 **flowery**（花模様の／（文章が）ごてごてと飾り立てた）は、実際の花の柄にも、比喩的な「大げさな言い回し」にも使います。植物が「花盛りである」ことは **in flower**（花が咲いている）と表現します。複合語 **wildflower**（野花・野生の花）も flower の中心の意味そのものから作られた語です。
+**flour 系**：レシピでは **plain flour**（ベーキングパウダーの入っていない普通の小麦粉）と **self-raising flour**（ベーキングパウダー入りの小麦粉）を区別します。**flower 系**：形容詞 **flowery**（花模様の／（文章が）ごてごてと飾り立てた）は、実際の花の柄にも、比喩的な「大げさな言い回し」にも使います。植物が「花盛りである」ことは **in flower**（花が咲いている）と表現します。複合語 **wildflower**（野花・野生の花）も flower の中心の意味そのものから作られた語です。
 
 ### flour と flower はもともと同じ綴りの同じ単語だった
 
@@ -2399,7 +2399,7 @@ sole は靴の「靴底」だけでなく、食用魚の**舌平目（sole）**�
 
 ### よくある誤用
 
-⚠️ \`She was the sole owner in body and soul.\` のように sole と soul を入れ替えると意味が崩れます。「唯一の」は形容詞 **sole**、「魂」は名詞 **soul**。
+⚠️ \`She was the soul owner of the shop.\` は誤りです。「唯一の」は形容詞 **sole**（She was the sole owner of the shop.）、「魂」は名詞 **soul**。
 
 ⚠️ \`The soul of my shoe is worn out.\` は誤りです。靴の「靴底」は **sole**（The sole of my shoe is worn out.）。
 
@@ -2597,7 +2597,7 @@ pair は名詞だけでなく動詞「**組にする・組み合わせる**」�
 
 ### pear の慣用表現で広げる
 
-pear の形にちなんだイギリス英語の慣用句 **go pear-shaped**（（計画などが）うまくいかなくなる・おかしくなる）は、日常会話でよく使われる表現です。また体型の描写でも **pear-shaped**（下半身が丸みを帯びた洋なし型の体型）という言い方があります。
+イギリス英語の慣用句 **go pear-shaped**（（計画などが）うまくいかなくなる・おかしくなる）は、日常会話でよく使われる表現です。また体型の描写でも **pear-shaped**（下半身が丸みを帯びた洋なし型の体型）という言い方があります。
 
 ### よくある誤用
 
@@ -2605,7 +2605,7 @@ pear の形にちなんだイギリス英語の慣用句 **go pear-shaped**（�
 
 ⚠️ \`Apples and pairs are my favorite fruits.\` も誤りです。果物の「洋なし」は **pear**。
 
-🎯 覚え方：**pear には “ear（耳）ではなく果物”…“ea” があって食べもの＝洋なし**。二つで一組は pair（a pair of ~）。果物なら pear。
+🎯 覚え方：**果物の pear は、食べる（eat）と同じ ea を持つ**。二つで一組は pair（a pair of ~）。果物なら pear。
 
 ### pair / pear の判別に効く用法
 
@@ -2659,11 +2659,11 @@ whole は食品表示でもよく見かけます。**whole wheat / whole grain**
 
 ### well-heeled という成句
 
-well-heeled（裕福な・金回りの良い）は19世紀末のアメリカで生まれた成句で、由来には諸説ある。有力な説の一つは、お金持ちは靴の「かかと」（heel）をいつも良い状態に保てるという連想で、heel の「かかと」という中心義から比喩が広がったとされる。
+well-heeled（裕福な・金回りの良い）は19世紀のアメリカ英語に由来する成句で、由来には諸説ある。靴のかかとがすり減っていない暮らしぶりからという連想のほか、闘鶏に蹴爪を付けて「武装させる」意味の heel から来たとする説もある。
 
-### heelには「見下げた人物」という俗語の意味もある
+### heel には「卑劣なやつ」という俗語の意味もある
 
-heel はプロレスの世界で「悪役レスラー」を指す俗語としても使われ、そこから一般に「卑劣な人物・裏切り者」を指す口語表現としても定着している。かかとという体の一番低い部分のイメージが、人物評価の比喩に転用された。
+heel には口語で「卑劣なやつ」という意味があり、アメリカの裏社会の俗語として1910年代に記録されている。プロレスで悪役レスラーを heel と呼ぶのも、この俗語とつながる使い方とされる。
 
 ### よくある誤用
 
@@ -2699,7 +2699,7 @@ write は「引き裂く・引っかく」を意味するゲルマン祖語に�
 
 **e のあるなし（cloth / clothe）** で名詞・動詞が分かれ、発音も変わります。
 
-- **cloth** … /klɔːθ/ 名詞「**布・生地・ふきん**」。語尾は濁らない /θ/。※複数 clothes /kloʊðz/ は「衣服」。
+- **cloth** … /klɔːθ/ 名詞「**布・生地・ふきん**」。語尾は濁らない /θ/。「布きれ」の複数は cloths で、clothes /kloʊðz/ は「衣服」という別扱いの語。
 - **clothe** … /kloʊð/ 動詞「**（人に）服を着せる**」。語尾は濁る /ð/。
 
 | 語 | 発音 | 品詞・中心の意味 | 例文 |
@@ -2711,11 +2711,11 @@ write は「引き裂く・引っかく」を意味するゲルマン祖語に�
 
 ### clothe の過去分詞は clothed と clad の2通り
 
-clothe の過去分詞には規則変化の clothed のほかに、古い形が残った clad という語があります。clothed は He was clothed in a warm coat.（暖かいコートを着ていた）のように日常的な場面で使われますが、clad は knights clad in armor（甲冑をまとった騎士たち）のように、儀礼的・文学的な文脈で「何かをまとった様子」を強調するときに好んで使われます。日常会話では clothed、詩的・歴史的な描写では clad と考えると使い分けやすくくなります。
+clothe の過去分詞には規則変化の clothed のほかに、古い形が残った clad という語があります。clothed は He was clothed in a warm coat.（暖かいコートを着ていた）のように日常的な場面で使われますが、clad は knights clad in armor（甲冑をまとった騎士たち）のように、儀礼的・文学的な文脈で「何かをまとった様子」を強調するときに好んで使われます。日常会話では clothed、詩的・歴史的な描写では clad と考えると使い分けやすくなります。
 
 ### cloth は素材そのもの、clothes は身につける衣服
 
-cloth は裁断されていない布地・生地そのものを指す不可算名詞で、a piece of cloth（一枚の布）のように数えます。一方 clothes は身につける「衣服」を指し、常に複数形で使われ単数形はありません（1着だけでも clothes です）。tablecloth（テーブルクロス）や dishcloth（ふきん）のように、複合語では布の意味の cloth がそのまま使われます。
+cloth は裁断されていない布地・生地そのものを指す不可算名詞で、a piece of cloth（一枚の布）のように数えます。一方 clothes は身につける「衣服」を指し、常に複数形で使われ、a clothes とは言えません（1着は a piece of clothing や an item of clothing と言います）。tablecloth（テーブルクロス）や dishcloth（ふきん）のように、複合語では布の意味の cloth がそのまま使われます。
 
 ### tablecloth に見る cloth の広がり
 
@@ -2857,7 +2857,7 @@ damage control は不祥事などのあとで被害の広がりを抑える「�
 | st**ea**l | /stiːl/ | 動詞：盗む | Don't **steal** other people's ideas.（人のアイデアを盗まないで） |
 | st**ee**l | /stiːl/ | 名詞：鋼鉄 | The bridge is made of **steel**.（その橋は鋼鉄でできている） |
 
-🎯 覚え方：**steel は ee で「鋼鉄（金属）」**。動詞「盗む」は steal（ea、a は動詞の合図と覚えても）。金属なら steel、盗む行為なら steal。
+🎯 覚え方：**steel は ee で「鋼鉄（金属）」**。動詞「盗む」は steal（ea）。金属なら steel、盗む行為なら steal。
 
 ### steal / steel の慣用句で判別を強化
 
@@ -2869,7 +2869,7 @@ steel は古英語 style に由来し、ドイツ語 Stahl と同根のゲルマ
 
 ### nerves of steel という成句
 
-nerves of steel（鋼の神経・不屈の精神力）は、19世紀末にスポーツの世界で使われ始めたとされる成句で、圧力がかかる場面でも冷静さを失わない胆力を指す。鋼のように曲がらず壊れない強さのイメージが、精神的な強靭さの比喩に転用されている。
+nerves of steel（鋼の神経・不屈の精神力）は、圧力がかかる場面でも冷静さを失わない胆力を指す。鋼のように曲がらず壊れない強さのイメージが、精神的な強靭さの比喩に転用されている。
 
 ### よくある誤用
 
@@ -3493,7 +3493,7 @@ a momentary decision は「一瞬で下した決断」を指し、重大さに�
 
 ### die / dye の派生語で判別を強化
 
-**die 系**：句動詞 **die out**（絶滅する・すたれる）、**die down**（（音・勢いが）静まる・弱まる）は、die の「消えてなくなる」という意味から広がった表現です。**dye 系**：複合語 **tie-dye**（絞り染め）、慣用句 **dyed-in-the-wool**（筋金入りの・生粋の＝a dyed-in-the-wool fan）は、糸を染めてから織る手法から来た表現で、dye の中心の意味そのものです。
+**die 系**：句動詞 **die out**（絶滅する・すたれる）、**die down**（（音・勢いが）静まる・弱まる）は、die の「消えてなくなる」という意味から広がった表現です。**dye 系**：複合語 **tie-dye**（絞り染め）、慣用句 **dyed-in-the-wool**（筋金入りの・生粋の＝a dyed-in-the-wool fan）は、紡ぐ前の羊毛の段階で染めると色が抜けにくいことから来た表現で、dye の中心の意味そのものです。
 
 ### die は古ノルド語から借用され古英語本来の語を置き換えた
 
@@ -3575,7 +3575,7 @@ boring（退屈させる、退屈な）は原因側、bored（退屈させられ
 
 ### mail の複合語で判別を強化
 
-**mail 系**：**e-mail**（電子メール）は今や mail 単独より使用頻度が高いほど定着した複合語です。**fan mail**（ファンレター）、**mailbox**（郵便受け）も、mail の「郵便・届くもの」という中心の意味から広がった語です。**male はこの種の複合語をあまり作らず、female との対比で使われる点が対照的**です。
+**mail 系**：**e-mail**（電子メール）はすっかり定着した複合語です。**fan mail**（ファンレター）、**mailbox**（郵便受け）も、mail の「郵便・届くもの」という中心の意味から広がった語です。**male はこの種の複合語をあまり作らず、female との対比で使われる点が対照的**です。
 
 ### chainmail の mail は郵便の mail とまったく別の語
 
@@ -3698,7 +3698,7 @@ habit はラテン語 habitus（状態・身なり）、動詞 habere（持つ�
 
 ### よくある誤用
 
-⚠️ \`He always lives in his father's shade.\`（誤）。人の存在に押されて目立たないという慣用句は **live in ~'s shadow**。shade は日陰・色合いを表すだけで、人物を比喩する用法はありません。
+⚠️ \`He always lives in his father's shade.\`（誤）。人の存在に押されて目立たないという慣用句は **live in ~'s shadow**。shade にも put ~ in the shade（〜を見劣りさせる）のような比喩はありますが、「父の陰に隠れて暮らす」の定番の形は live in his father's shadow です。
 
 ⚠️ \`Let's sit in the shadow of that tree and cool off.\`（誤・不自然）。涼むための「日陰」は **shade**。shadow は輪郭のある影の形そのものを指す語なので、涼む場所を表すには shade が自然です。`,keyPoints:[`shade＝日陰・光の当たらない領域／色合い。put ~ in the shade（見劣りさせる）`,`shadow＝輪郭のある影（物・人がつくる形）。beyond a shadow of a doubt`,`涼む「日陰」は shade、伸びる「影」は shadow`],quiz:[{id:`q-shade-1`,question:`空所に入る適切な語はどれですか。「Her hat cast a ( ) on her face.（帽子が顔に影を落とした）」`,options:[`shade`,`shades`,`shadow`,`shaded`],correctAnswer:2,explanation:`輪郭のある「影」は shadow です。`},{id:`q-shade-2`,question:`「日陰・（涼しい）暗がり」を表す語はどれですか。`,options:[`shadow`,`shadows`,`shade`,`shadowed`],correctAnswer:2,explanation:`「日陰」は shade です。`},{id:`q-shade-3`,question:`空所に入る適切な語はどれですか。「The cat is resting in the ( ).（猫は日陰で休んでいる）」`,options:[`shadow`,`shadows`,`shade`,`shadowy`],correctAnswer:2,explanation:`涼しい「日陰」は shade です。`},{id:`q-shade-4`,question:`物や人がつくる「輪郭のある影」を表すのはどちらですか。`,options:[`shadow`,`shade`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`形のある影は shadow。日陰・色合いは shade です。`},{id:`q-shade-5`,question:`空所に入る適切な語はどれですか。「This paint comes in three ( ) of blue.（この塗料は青が3色調ある）」`,options:[`shades`,`shadows`,`shadow`,`shadowed`],correctAnswer:0,explanation:`色の「濃淡・色調」は shade（shades of blue）です。`}]},{id:`luxury-luxurious`,title:`luxury と luxurious`,chapter:3,description:`品詞が違う。luxury /ˈlʌkʃəri/「ぜいたく・高級品」（名詞）、luxurious /lʌɡˈʒʊəriəs/「豪華な・ぜいたくな」（形容詞）。`,content:`## 名詞か形容詞かで見分ける
 
@@ -3742,25 +3742,25 @@ the luxury of ~ing（〜するというぜいたく）という形もよく使�
 | healthy | 健康な（状態） | She is a **healthy** young woman.（彼女は健康な若い女性だ） |
 | healthful | 健康に良い（促す） | A **healthful** diet includes vegetables.（健康的な食事には野菜が入る） |
 
-🎯 覚え方：**「（人が）健康である」は healthy、「（食事などが）健康に良い」は healthful**。ただし現代英語では healthy が「健康に良い」の意味でも広く使われます（a healthy diet も一般的）。試験では区別を問われることがあります。
+🎯 覚え方：**「（人が）健康である」は healthy、「（食事などが）健康に良い」は healthful**。ただし現代英語では healthy が「健康に良い」の意味でも広く使われます（a healthy diet も一般的）。
 
-### -y と -ful の接尾辞が向きを分けている
+### 接尾辞 -y と -ful
 
-healthy は名詞 health に -y（〜の性質を持つ）が付いた形で、「健康という性質そのものを持っている」対象、つまり人や体の状態を直接指します。healthful は health に -ful（〜で満たす）が付いた形で、「健康を満たしてくれる」対象、つまり健康の原因となるものを指します。同じ組み立ては beauty→beautiful（美を持つ→美で満たす）にも見られ、-y は性質の保有、-ful は性質を与える働きという役割分担が英語の派生語に共通しています。
+healthy は health に -y（〜の性質を持つ）、healthful は health に -ful（〜に富む）が付いた形です。接尾辞だけで「健康な」と「健康に良い」が自動的に分かれるわけではないので、healthful は「健康を促すもの」に使う語、と使い方で覚えます。
 
 ### 現代英語で使い分けが薄れた理由
 
-伝統的な区別は辞書や文法書には残っていますが、実際の会話や記事では healthy diet、healthy food のように healthy が「健康に良い」の意味でも圧倒的に多く使われます。healthful はやや古風・形式的な響きを持つ語になっており、日常会話ではほとんど使われません。試験問題としては伝統的な区別が出題されることがあるため、healthful が「促す」側の語だと知っておく価値があります。
+伝統的な区別は辞書や文法書には残っていますが、実際の会話や記事では healthy diet、healthy food のように healthy が「健康に良い」の意味でも圧倒的に多く使われます。healthful はやや改まった響きの語で、日常会話ではあまり使われません。文章で出会ったら「健康を促す」側の語だと読み取れれば十分です。
 
 ### unhealthy が引き受ける範囲の広さ
 
-否定形の unhealthy は、healthy と healthful の両方の否定的な意味をまとめて引き受けています。an unhealthy person（不健康な人）にも、an unhealthy diet（不健康な食事）にも同じ unhealthy が使え、unhealthful という語はほとんど使われません。肯定形では分かれていた区別が、否定形では healthy 側に吸収されているのも、healthy の使用範囲の広さを示しています。
+否定形の unhealthy は、healthy と healthful の両方の否定的な意味をまとめて引き受けています。an unhealthy person（不健康な人）にも、an unhealthy diet（不健康な食事）にも同じ unhealthy が使え、unhealthful という語はあまり使われません。肯定形では分かれていた区別が、否定形では healthy 側に吸収されているのも、healthy の使用範囲の広さを示しています。
 
 ### よくある誤用
 
 ⚠️ \`He is a healthful boy.\`（誤）。人が「健康だ」と言うときは **healthy**。healthful は食事・環境など、健康を促すものにつける語です。
 
-⚠️ \`The doctor said she has become healthful again.\`（誤）。体の状態が良いことは **healthy**。healthful は「健康に良い」で、人の状態は表しません。`,keyPoints:[`healthy＝健康な・健康的な（人・状態）`,`healthful＝健康に良い・健康を促す（食べ物・環境）`,`現代英語では healthy が両方に使われる傾向（試験では区別）`],quiz:[{id:`q-healthy-1`,question:`伝統的な使い分けで「健康に良い（健康を促す）食べ物」に使われるのはどちらですか。`,options:[`healthy`,`どちらも不可`,`healthful`,`health`],correctAnswer:2,explanation:`伝統的には「健康を促す」は healthful です（現代では healthy も可）。`},{id:`q-healthy-2`,question:`空所に入る適切な語はどれですか。「Regular exercise keeps you ( ).（定期的な運動は健康を保つ）」`,options:[`healthful`,`health`,`healthfully`,`healthy`],correctAnswer:3,explanation:`「（人が）健康である」は healthy です。`},{id:`q-healthy-3`,question:`「（人・状態が）健康な」を表すのはどちらですか。`,options:[`healthful`,`healthy`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`人・状態の「健康な」は healthy。「健康に良い」は healthful です。`},{id:`q-healthy-4`,question:`空所に入る適切な語はどれですか。「They grow ( ) crops without chemicals.（彼らは化学薬品なしで健康な作物を育てる）」`,options:[`healthful`,`health`,`healthfully`,`healthy`],correctAnswer:3,explanation:`「（作物が）健康な・元気な」は healthy です。`},{id:`q-healthy-5`,question:`接尾辞 -ful がつき「健康に良い（促す）」を表すのはどちらですか。`,options:[`healthful`,`healthy`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`healthful（-ful＝健康を与える）が「健康に良い」です。`}]},{id:`night-knight`,title:`night と knight`,chapter:4,description:`同音 /naɪt/。night「夜」（名詞）、knight「騎士」（名詞・k は無音）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`The doctor said she has become healthful again.\`（誤）。体の状態が良いことは **healthy**。healthful は「健康に良い」で、人の状態は表しません。`,keyPoints:[`healthy＝健康な・健康的な（人・状態）`,`healthful＝健康に良い・健康を促す（食べ物・環境）`,`現代英語では healthy が両方に使われる傾向`],quiz:[{id:`q-healthy-1`,question:`伝統的な使い分けで「健康に良い（健康を促す）食べ物」に使われるのはどちらですか。`,options:[`healthy`,`どちらも不可`,`healthful`,`health`],correctAnswer:2,explanation:`伝統的には「健康を促す」は healthful です（現代では healthy も可）。`},{id:`q-healthy-2`,question:`空所に入る適切な語はどれですか。「Regular exercise keeps you ( ).（定期的な運動は健康を保つ）」`,options:[`healthful`,`health`,`healthfully`,`healthy`],correctAnswer:3,explanation:`「（人が）健康である」は healthy です。`},{id:`q-healthy-3`,question:`「（人・状態が）健康な」を表すのはどちらですか。`,options:[`healthful`,`healthy`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`人・状態の「健康な」は healthy。「健康に良い」は healthful です。`},{id:`q-healthy-4`,question:`空所に入る適切な語はどれですか。「They grow ( ) crops without chemicals.（彼らは化学薬品なしで健康な作物を育てる）」`,options:[`healthful`,`health`,`healthfully`,`healthy`],correctAnswer:3,explanation:`「（作物が）健康な・元気な」は healthy です。`},{id:`q-healthy-5`,question:`接尾辞 -ful がつき「健康に良い（促す）」を表すのはどちらですか。`,options:[`healthful`,`healthy`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`healthful（-ful＝健康を与える）が「健康に良い」です。`}]},{id:`night-knight`,title:`night と knight`,chapter:4,description:`同音 /naɪt/。night「夜」（名詞）、knight「騎士」（名詞・k は無音）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **night と knight は同じ発音 /naɪt/（同音異義語）**。knight の **k は発音しません**。
 
@@ -3776,7 +3776,7 @@ healthy は名詞 health に -y（〜の性質を持つ）が付いた形で、�
 
 ### night / knight の派生語で判別を強化
 
-**night 系**：複合語 **nightfall**（日暮れ）・**overnight**（一晩じゅう・一夜にして）・**nightmare**（悪夢）は、いずれも「夜」の意味そのものから広がった語です。**knight 系**：名詞 **knighthood**（騎士の身分・ナイト爵位）は、実際にイギリスで功績者に与えられる称号としても使われます。複合語 **midnight**（真夜中）も、night の中心の意味から広がった非常によく使う語です。
+**night 系**：複合語 **nightfall**（日暮れ）・**overnight**（一晩じゅう・一夜にして）・**nightmare**（悪夢）・**midnight**（真夜中）は、いずれも「夜」の意味そのものから広がった語です。**knight 系**：名詞 **knighthood**（騎士の身分・ナイト爵位）は、実際にイギリスで功績者に与えられる称号としても使われます。
 
 ### よくある誤用
 
@@ -3984,7 +3984,7 @@ realize はアメリカ英語の綴りで、イギリス英語では realise と
 
 ### よくある誤用
 
-⚠️ \`The manual was written in simple, comprehensive language that any customer could follow.\`（誤・不自然）。「わかりやすい」言葉遣いを表すなら **comprehensible**。comprehensive は「包括的な・網羅的な」を表す語なので、理解しやすさそのものを述べる文脈には弱すぎます。
+⚠️ \`The manual was written in simple, comprehensive language that any customer could follow.\`（誤・不自然）。「わかりやすい」言葉遣いを表すなら **comprehensible**。comprehensive は「包括的な・網羅的な」を表す語なので、理解しやすさを述べる文脈には合いません。
 
 ⚠️ \`The report gave a comprehensible overview covering every department in the company.\`（誤・不自然）。全部門を網羅する「包括的な」概観は **comprehensive**。comprehensible は「理解できる」を表す語なので、網羅性を述べる文脈には合いません。`,keyPoints:[`comprehensible＝理解できる・わかりやすい（-ible）`,`comprehensive＝包括的な・網羅的な（-ive）`,`「わかりやすい」は comprehensible、「網羅的」は comprehensive`],quiz:[{id:`q-comprehensible-1`,question:`空所に入る適切な語はどれですか。「The textbook offers ( ) coverage of the topic.（その教科書は主題を網羅的に扱う）」`,options:[`comprehensive`,`comprehensible`,`comprehend`,`comprehension`],correctAnswer:0,explanation:`「網羅的・包括的」は comprehensive です。`},{id:`q-comprehensible-2`,question:`「理解できる・わかりやすい」という意味の語はどれですか。`,options:[`comprehensive`,`comprehend`,`comprehensible`,`comprehensively`],correctAnswer:2,explanation:`「理解できる」は comprehensible（-ible）です。`},{id:`q-comprehensible-3`,question:`空所に入る適切な語はどれですか。「Please make your explanation ( ) to beginners.（初心者にも理解できる説明にして）」`,options:[`comprehensive`,`comprehend`,`comprehensible`,`comprehension`],correctAnswer:2,explanation:`「理解できる」は comprehensible です。`},{id:`q-comprehensible-4`,question:`「包括的な・総合的な」を表すのはどちらですか。`,options:[`comprehensive`,`comprehensible`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`comprehensive が「包括的」。comprehensible は「理解できる」です。`},{id:`q-comprehensible-5`,question:`空所に入る適切な語はどれですか。「They bought ( ) insurance covering everything.（彼らはすべてをカバーする総合保険に入った）」`,options:[`comprehensive`,`comprehensible`,`comprehend`,`comprehension`],correctAnswer:0,explanation:`「総合的な（保険）」は comprehensive です。`}]},{id:`credible-credulous`,title:`credible と credulous`,chapter:3,description:`同じ cred（信じる）由来でも別語。credible「信用できる・信じるに足る」、credulous「（人が）すぐ信じる・だまされやすい」。`,content:`## 何が信用に関わるかで見分ける
 
@@ -4006,7 +4006,7 @@ realize はアメリカ英語の綴りで、イギリス英語では realise と
 
 ### credible とよく似た creditable は意味が別
 
-credible と綴りが近い creditable（称賛に値する・立派な）は、crédit（信用・功績）から派生した別の語で、a creditable performance（立派な出来栄え）のように使われます。credible が「信じられるかどうか」を問うのに対し、creditable は「称賛に値するかどうか」を問うという、意味の軸自体が異なる語です。
+credible と綴りが近い creditable（称賛に値する・立派な）は、credit（信用・功績）から派生した別の語で、a creditable performance（立派な出来栄え）のように使われます。credible が「信じられるかどうか」を問うのに対し、creditable は「称賛に値するかどうか」を問うという、意味の軸自体が異なる語です。
 
 ### credulity という名詞が持つ皮肉な響き
 
@@ -4066,7 +4066,7 @@ threw と through はどちらも /θruː/ で同音ですが、threw は throw�
 
 ### past participle という文法用語にも残る past
 
-過去分詞は英語で past participle と呼ばれ、study の studied、go の gone のような形を指します。ここでの past は「過去の」という形容詞用法で、動詞 pass とは直接関係がありません。文法用語を覚えるときに past と passed を混同しないための手がかりになります。
+過去分詞は英語で past participle と呼ばれ、study の studied、go の gone のような形を指します。ここでの past は「過去の」という形容詞です。past はもともと pass の過去分詞から分かれた形ですが、今の英語では別の語として綴り分けます。文法用語を覚えるときに past と passed を混同しないための手がかりになります。
 
 ### in the past という決まった言い方
 
@@ -4249,7 +4249,7 @@ practicable は as soon as practicable（実行可能になり次第）、so far
 
 ⚠️ \`She is known as a very practicable person who always finds a way to get things done.\`（誤）。人の性質「現実的な・実用的な」は **practical**。practicable は計画・方法など実行される対象にしか使わない語なので、人を形容することはできません。
 
-⚠️ \`The engineers confirmed that the design is practical within the current budget and timeline.\`（誤・不自然）。予算や期限の制約の中で「実行できるか」は **practicable**。practical は「役に立つ・現実的」を表す語で、技術的な実行可能性そのものを述べる文脈には弱すぎます。`,keyPoints:[`practical＝実用的な・現実的な（役立つ・人にも使う）`,`practicable＝実行可能な（計画・方法が実施できる・人には使わない）`,`「実施できるか」は practicable、「役立つ」は practical`],quiz:[{id:`q-practical-1`,question:`空所に入る適切な語はどれですか。「Is this schedule ( ) with our budget?（この予定は予算内で実行可能？）」`,options:[`practical`,`practicable`,`practically`,`practice`],correctAnswer:1,explanation:`「実行可能な」は practicable です。`},{id:`q-practical-2`,question:`「実用的な・現実的な」という意味の語はどれですか。`,options:[`practicable`,`practical`,`practice`,`practically`],correctAnswer:1,explanation:`「実用的・現実的」は practical です。`},{id:`q-practical-3`,question:`空所に入る適切な語はどれですか。「He is a ( ) person who avoids risks.（彼はリスクを避ける現実的な人だ）」`,options:[`practicable`,`practical`,`practice`,`practicably`],correctAnswer:1,explanation:`人にも使える「現実的な」は practical です（practicable は人に使いません）。`},{id:`q-practical-4`,question:`計画・方法が「実際にやれる（実行可能）」を表すのはどちらですか。`,options:[`practical`,`practicable`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`実行可能は practicable。実用的・現実的は practical です。`},{id:`q-practical-5`,question:`空所に入る適切な語はどれですか。「The course teaches ( ) skills for the job.（その講座は仕事に役立つ実践的技能を教える）」`,options:[`practicable`,`practical`,`practice`,`practicably`],correctAnswer:1,explanation:`「実践的・実用的な（技能）」は practical です。`}]},{id:`desirable-desirous`,title:`desirable と desirous`,chapter:3,description:`desirable「望ましい・好ましい」（〜される側）、desirous「（〜を）望んでいる」（望む側・desirous of）。`,content:`## 望まれる側か、望む側かで見分ける
+⚠️ \`The engineers confirmed that the design is practical within the current budget and timeline.\`（誤・不自然）。予算や期限の制約の中で「実行できるか」は **practicable**。practical は「役に立つ・現実的」を表す語で、実行できるかどうかを述べる文脈では practicable（または feasible）のほうが合います。`,keyPoints:[`practical＝実用的な・現実的な（役立つ・人にも使う）`,`practicable＝実行可能な（計画・方法が実施できる・人には使わない）`,`「実施できるか」は practicable、「役立つ」は practical`],quiz:[{id:`q-practical-1`,question:`空所に入る適切な語はどれですか。「Is this schedule ( ) with our budget?（この予定は予算内で実行可能？）」`,options:[`practical`,`practicable`,`practically`,`practice`],correctAnswer:1,explanation:`「実行可能な」は practicable です。`},{id:`q-practical-2`,question:`「実用的な・現実的な」という意味の語はどれですか。`,options:[`practicable`,`practical`,`practice`,`practically`],correctAnswer:1,explanation:`「実用的・現実的」は practical です。`},{id:`q-practical-3`,question:`空所に入る適切な語はどれですか。「He is a ( ) person who avoids risks.（彼はリスクを避ける現実的な人だ）」`,options:[`practicable`,`practical`,`practice`,`practicably`],correctAnswer:1,explanation:`人にも使える「現実的な」は practical です（practicable は人に使いません）。`},{id:`q-practical-4`,question:`計画・方法が「実際にやれる（実行可能）」を表すのはどちらですか。`,options:[`practical`,`practicable`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`実行可能は practicable。実用的・現実的は practical です。`},{id:`q-practical-5`,question:`空所に入る適切な語はどれですか。「The course teaches ( ) skills for the job.（その講座は仕事に役立つ実践的技能を教える）」`,options:[`practicable`,`practical`,`practice`,`practicably`],correctAnswer:1,explanation:`「実践的・実用的な（技能）」は practical です。`}]},{id:`desirable-desirous`,title:`desirable と desirous`,chapter:3,description:`desirable「望ましい・好ましい」（〜される側）、desirous「（〜を）望んでいる」（望む側・desirous of）。`,content:`## 望まれる側か、望む側かで見分ける
 
 同じ desire（望む）から派生しますが、向きが逆です。
 
@@ -4323,7 +4323,7 @@ rein はラテン語 retinere（引き留める・抑える）に由来し、ret
 | w**ar**n | /wɔːrn/ | 動詞：警告する | They **warned** us about the storm.（嵐について警告してくれた） |
 | w**or**n | /wɔːrn/ | wear の過去分詞：着古した | These shoes are badly **worn**.（この靴はひどくすり減っている） |
 
-🎯 覚え方：**warn は「警告（alarm の仲間）」、worn は wear（着る）の過去分詞で「着古した・すり減った」**。注意を促すなら warn、使い古したなら worn。
+🎯 覚え方：**warn は「警告する」（warning の元の形）、worn は wear（着る）の過去分詞で「着古した・すり減った」**。注意を促すなら warn、使い古したなら worn。
 
 ### 別の動詞の断片だと気づけるか
 
@@ -4381,7 +4381,7 @@ warn は見た目どおりの動詞で、warn-warned-warned と規則的に活�
 
 ⚠️ \`I would like a table made of would.\`（誤）。材料の「木」は名詞 **wood**。would は助動詞なので、名詞が来る位置には置けません。
 
-⚠️ \`If I had more time, I wood have finished it.\`（誤）。仮定法過去完了「〜しただろうに」は助動詞 **would**（would have + 過去分詞）。wood は木材を表す名詞で、動詞の前には来ません。`,keyPoints:[`would と wood は同音 /wʊd/`,`would＝助動詞「〜だろう・〜したものだ」（will の過去）。would rather`,`wood＝名詞「木材・木／森（woods）」。out of the woods/touch wood`],quiz:[{id:`q-would-1`,question:`空所に入る適切な語はどれですか。「The chairs are made of solid ( ).（椅子は無垢の木でできている）」`,options:[`wood`,`would`,`woods`,`wooed`],correctAnswer:0,explanation:`材料の「木材」は wood です。`},{id:`q-would-2`,question:`「〜だろう」を表す助動詞（will の過去）はどれですか。`,options:[`wood`,`woods`,`would`,`wooden`],correctAnswer:2,explanation:`助動詞「〜だろう」は would /wʊd/ です。`},{id:`q-would-3`,question:`would と wood の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /wʊd/ で同音異義語です。`},{id:`q-would-4`,question:`空所に入る適切な語はどれですか。「( ) you like some tea?（お茶はいかがですか）」`,options:[`Wood`,`Would`,`Woods`,`Wooden`],correctAnswer:1,explanation:`丁寧な申し出「〜はいかがですか」は Would you like ~ です。`},{id:`q-would-5`,question:`名詞「木材・森」を意味するのはどちらですか。`,options:[`wood`,`would`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`「木材・森」は wood。would は助動詞です。`}]},{id:`scene-seen`,title:`scene と seen`,chapter:4,description:`同音 /siːn/。scene「場面・光景・現場」（名詞）、seen「see の過去分詞（見た）」。意味と品詞で判断。`,content:`## 音は同じ、意味と品詞で見分ける
+⚠️ \`If I had had more time, I wood have finished it.\`（誤）。仮定法過去完了「〜しただろうに」は助動詞 **would**（would have + 過去分詞）。wood は木材を表す名詞で、動詞の前には来ません。`,keyPoints:[`would と wood は同音 /wʊd/`,`would＝助動詞「〜だろう・〜したものだ」（will の過去）。would rather`,`wood＝名詞「木材・木／森（woods）」。out of the woods/touch wood`],quiz:[{id:`q-would-1`,question:`空所に入る適切な語はどれですか。「The chairs are made of solid ( ).（椅子は無垢の木でできている）」`,options:[`wood`,`would`,`woods`,`wooed`],correctAnswer:0,explanation:`材料の「木材」は wood です。`},{id:`q-would-2`,question:`「〜だろう」を表す助動詞（will の過去）はどれですか。`,options:[`wood`,`woods`,`would`,`wooden`],correctAnswer:2,explanation:`助動詞「〜だろう」は would /wʊd/ です。`},{id:`q-would-3`,question:`would と wood の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /wʊd/ で同音異義語です。`},{id:`q-would-4`,question:`空所に入る適切な語はどれですか。「( ) you like some tea?（お茶はいかがですか）」`,options:[`Wood`,`Would`,`Woods`,`Wooden`],correctAnswer:1,explanation:`丁寧な申し出「〜はいかがですか」は Would you like ~ です。`},{id:`q-would-5`,question:`名詞「木材・森」を意味するのはどちらですか。`,options:[`wood`,`would`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`「木材・森」は wood。would は助動詞です。`}]},{id:`scene-seen`,title:`scene と seen`,chapter:4,description:`同音 /siːn/。scene「場面・光景・現場」（名詞）、seen「see の過去分詞（見た）」。意味と品詞で判断。`,content:`## 音は同じ、意味と品詞で見分ける
 
 **scene と seen は同じ発音 /siːn/（同音異義語）**。意味と品詞で決めます。
 
@@ -4980,7 +4980,7 @@ serial は serial killer（連続殺人犯）、serial number（通し番号）�
 
 ### u を「エ」と読む数少ない例外
 
-英語で u を「エ」の音で読む単語はほとんどなく、bury はその**数少ない例外**の一つです。love や cut のように u が「ア」に近い音になる単語は多くても、bury・buried・burial のように u が完全に e の音へ変わる単語はまれで、初見で戸惑うのは自然なことです。
+英語で u を「エ」の音で読む単語はほとんどなく、bury はその**数少ない例外**の一つです。cut や cup のように u が「ア」に近い音になる単語は多くても、bury・buried・burial のように u が完全に e の音へ変わる単語はまれで、初見で戸惑うのは自然なことです。
 
 berry にはこうしたズレが一切なく、e-r-r-y は見たとおりに読めます。見たままの発音にならない方が bury、見たままの発音になる方が berry と考えれば、綴りを思い出す手がかりになります。
 
@@ -5213,7 +5213,7 @@ vane は風見鶏（weather vane）だけでなく、風力や水力を受けて
 
 ### ドイツ語の Mist は「霧」ではなく「肥やし・くだらないもの」
 
-英語の mist（霧）と綴りがほぼ同じドイツ語 Mist は、まったく違う意味で「肥やし・堆肥」、口語では「くだらないもの・がらくた」を指す。見た目が似ている単語が別の言語では正反対に近い意味を持つ「false friend（偽の友人）」の代表例。
+英語の mist（霧）と綴りがほぼ同じドイツ語 Mist は、まったく違う意味で「肥やし・堆肥」、口語では「くだらないもの・がらくた」を指す。見た目が似ている単語が別の言語ではまったく違う意味を持つ「false friend（偽の友人）」の代表例。
 
 ### Miss は mistress の短縮形
 
@@ -5221,7 +5221,7 @@ vane は風見鶏（weather vane）だけでなく、風力や水力を受けて
 
 ### miss the boat という成句
 
-miss the boat（好機を逃す）は、もともと乗るはずの船に乗り遅れるという文字どおりの意味から生まれた表現で、20世紀初頭には「機会を逃す」という比喩的な意味で広く使われるようになった。miss の「逃す」という中心義がそのまま定型句に生きている。
+miss the boat（好機を逃す）は、もともと乗るはずの船に乗り遅れるという文字どおりの意味から「機会を逃す」という比喩に広がった表現。miss の「逃す」という中心義がそのまま定型句に生きている。
 
 ### よくある誤用
 
@@ -5457,9 +5457,9 @@ borne by ~（〜によって負担された）という形は、The cost was bor
 
 **stake 系**：ビジネス用語 **a stakeholder**（利害関係者）、慣用句 **raise the stakes**（賭け金・リスクを上げる）は、stake の「利害・賭け金」という中心の意味そのものです。**steak 系**：**a steak knife**（ステーキナイフ）のように、steak は食卓の道具名にもよく使われます。
 
-### steak はノルド語で「串刺しにする」を意味した
+### steak は「串に刺して焼く」が出発点
 
-steak は古ノルド語 steik（あぶり肉）、動詞 steikja（串に刺して焼く）に由来する借用語で、もとは「突き刺したもの」を意味した。中世にイングランド北部の方言として英語に取り込まれた。
+steak は古ノルド語 steik（あぶり肉）、動詞 steikja（串に刺して焼く）に由来する借用語で、もとは串に刺して焼いた肉を指した。英語には15世紀ごろに入った。
 
 ### stakeholder はもともと賭け金を預かる人を指した
 
@@ -5685,19 +5685,19 @@ intelligent の反対語は stupid や unintelligent（愚かな）で、人の�
 
 sociable の反対語は unsociable（人付き合いを好まない・非社交的）ですが、似た形の asocial（社会的な関わりに関心がない）、antisocial（反社会的な・他人に害を及ぼす）とは意味の強さが違います。unsociable と asocial は「一人が好き」という消極的な性質を表すのに対し、antisocial は他人への迷惑や敵意を含む否定的な語で、antisocial behaviour（反社会的行動）のように使われます。単に「人付き合いが苦手」と言いたいときに antisocial を選ぶと、意図しない強い非難になります。
 
-### social はほぼすべての社会的な話題に付く
+### social は社会の話題にも人の性格にも使える
 
-social には sociable のような「性格」の意味がなく、social media（ソーシャルメディア）、social class（社会階級）、social skills（対人スキル）、a social gathering（親睦の集まり）のように、社会や人との関わり全般を指す語として幅広く名詞を修飾します。sociable は人の性格以外にはほとんど使われません。
+social は social media（ソーシャルメディア）、social class（社会階級）、social skills（対人スキル）、a social gathering（親睦の集まり）のように、社会や人との関わり全般を指す語として幅広く名詞を修飾します。a very social person（とても社交的な人）のように sociable に近い意味でも使われます。一方の sociable は、主に人の性格や場の雰囲気の「愛想のよさ」に使います。
 
-### 名詞形は society で共通する
+### 語源は society と共通する
 
-sociable も social も、名詞形をたどると society（社会）に行き着きます。socialize（社交する・社会化する）という動詞もこの語根から派生しており、He doesn't socialize much.（彼はあまり人付き合いをしない）のように、sociable の意味に近い場面で使われます。
+sociable も social も、society（社会）と同じく、ラテン語 socius（仲間）にさかのぼります。socialize（社交する・社会化する）という動詞もこの語根から派生しており、He doesn't socialize much.（彼はあまり人付き合いをしない）のように、sociable の意味に近い場面で使われます。
 
 ### よくある誤用
 
 ⚠️ \`He gave a speech about sociable issues like poverty and education.\`（誤）。「社会の」という意味は **social**。sociable は人の性格「社交的な」を表す語なので、社会問題を形容することはできません。
 
-⚠️ \`My new coworker is very social; she always invites everyone to lunch and remembers everyone's name.\`（誤・不自然）。人の性格として「社交的な」は **sociable**。social は社会・社交全般を指す広い語なので、人の人付き合いの良さを直接ほめる文脈には sociable が自然です。`,keyPoints:[`sociable＝社交的な・人付き合いのよい（人の性格）`,`social＝社会の／社交の・親睦の（社会・集まり全般）`,`性格なら sociable、社会・集まりなら social`],quiz:[{id:`q-sociable-1`,question:`空所に入る適切な語はどれですか。「The government tackled ( ) inequality.（政府は社会的不平等に取り組んだ）」`,options:[`sociable`,`social`,`society`,`sociably`],correctAnswer:1,explanation:`「社会の（不平等）」は social です。`},{id:`q-sociable-2`,question:`「社交的な・人付き合いのよい」という意味の語はどれですか。`,options:[`social`,`society`,`socially`,`sociable`],correctAnswer:3,explanation:`人の性格「社交的な」は sociable です。`},{id:`q-sociable-3`,question:`空所に入る適切な語はどれですか。「She is not very ( ) and prefers to be alone.（彼女はあまり社交的でなく一人を好む）」`,options:[`social`,`society`,`socially`,`sociable`],correctAnswer:3,explanation:`性格「社交的な」は sociable です。`},{id:`q-sociable-4`,question:`「社会の／社交の（全般）」を表すのはどちらですか。`,options:[`sociable`,`social`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`social が「社会・社交（全般）」。sociable は人の性格です。`},{id:`q-sociable-5`,question:`空所に入る適切な語はどれですか。「The club holds a ( ) gathering every month.（クラブは毎月親睦会を開く）」`,options:[`sociable`,`social`,`society`,`sociably`],correctAnswer:1,explanation:`「親睦の（集まり）」は social（social gathering）です。`}]},{id:`canvas-canvass`,title:`canvas と canvass`,chapter:1,description:`s の数が違う。canvas「帆布・画布（キャンバス）」（名詞）、canvass「票や意見を求めて回る・世論調査する」（動詞）。`,content:`## s の数と品詞で見分ける
+💡 \`My new coworker is very social.\`（新しい同僚はとても社交的だ）は正しい英語です。social にも「人付き合いが好きな」の意味があります。性格をはっきり言いたいときは sociable も使えます。`,keyPoints:[`sociable＝社交的な・人付き合いのよい（人の性格）`,`social＝社会の／社交の・親睦の（社会・集まり全般）`,`社会・集まりは social。性格の「社交的」は sociable（social も使える）`],quiz:[{id:`q-sociable-1`,question:`空所に入る適切な語はどれですか。「The government tackled ( ) inequality.（政府は社会的不平等に取り組んだ）」`,options:[`sociable`,`social`,`society`,`sociably`],correctAnswer:1,explanation:`「社会の（不平等）」は social です。`},{id:`q-sociable-2`,question:`「社交的な・人付き合いのよい」という意味の語はどれですか。`,options:[`social`,`society`,`socially`,`sociable`],correctAnswer:3,explanation:`人の性格「社交的な」は sociable です。`},{id:`q-sociable-3`,question:`空所に入る適切な語はどれですか。「She is not very ( ) and prefers to be alone.（彼女はあまり社交的でなく一人を好む）」`,options:[`social`,`society`,`socially`,`sociable`],correctAnswer:3,explanation:`性格「社交的な」は sociable です。`},{id:`q-sociable-4`,question:`「社会の／社交の（全般）」を表すのはどちらですか。`,options:[`sociable`,`social`,`どちらも`,`どちらも違う`],correctAnswer:1,explanation:`social が「社会・社交（全般）」。sociable は人の性格です。`},{id:`q-sociable-5`,question:`空所に入る適切な語はどれですか。「The club holds a ( ) gathering every month.（クラブは毎月親睦会を開く）」`,options:[`sociable`,`social`,`society`,`sociably`],correctAnswer:1,explanation:`「親睦の（集まり）」は social（social gathering）です。`}]},{id:`canvas-canvass`,title:`canvas と canvass`,chapter:1,description:`s の数が違う。canvas「帆布・画布（キャンバス）」（名詞）、canvass「票や意見を求めて回る・世論調査する」（動詞）。`,content:`## s の数と品詞で見分ける
 
 **s がひとつ（canvas）かふたつ（canvass）**かで、意味も品詞も変わります。
 
@@ -5711,9 +5711,9 @@ sociable も social も、名詞形をたどると society（社会）に行き�
 
 🎯 覚え方：**s ひとつの canvas は「画布・帆布（もの）」、s ふたつの canvass は「（票などを求めて）回る（動作）」**。絵を描く布なら canvas、選挙運動・調査なら canvass。
 
-### canvass の語源は「布でふるいにかける」
+### canvass の出発点は帆布の canvas
 
-canvass は canvas と同じ語源をたどり、古フランス語で「布を通してふるい分ける」という意味の語に由来します。布の目を通して選り分けるという具体的な動作が、やがて「一軒一軒訪ねて意見や票を選り分ける・調べて回る」という比喩的な意味に転じました。綴りに s が2つあるのは、この動詞用法を名詞の canvas と区別するために16世紀ごろ定着した書き分けです。
+canvass は canvas の綴りの違いとして1500年ごろに現れた動詞で、もとは帆布の上に人を載せて放り上げる（またはふるう）という意味だったと考えられています。そこから「ふるい分けるようによく調べる・議論する」、さらに「票を求めて回る」へと意味が広がりました。今は標準的に、布の canvas は s 1つ、この動詞の canvass は s 2つと書き分けます。
 
 ### canvass は選挙運動以外の「聞いて回る」場面にも使う
 
@@ -5727,7 +5727,7 @@ canvas は元来テントや帆に使われた丈夫な麻布を指し、canvas 
 
 ⚠️ \`The painter stretched a new canvass before starting the portrait.\`（誤）。絵を描く「画布」は **canvas**（s が1つ）。canvass は「票などを求めて回る」を表す動詞なので、布地を指すことはできません。
 
-⚠️ \`Volunteers plan to canvas the neighborhood for votes next weekend.\`（誤）。「（票を求めて）回る」という動詞は **canvass**（s が2つ）。canvas は名詞「画布」を表す語なので、動詞として使うことはできません。`,keyPoints:[`canvas＝名詞「帆布・画布（キャンバス）」（s ひとつ）`,`canvass＝動詞「票・意見を求めて回る・世論調査する」（s ふたつ）`,`ものなら canvas、動作なら canvass`],quiz:[{id:`q-canvas-1`,question:`空所に入る適切な語はどれですか。「Candidates ( ) voters before the election.（候補者は選挙前に有権者を回って支持を求める）」`,options:[`canvass`,`canvas`,`canvases`,`canvassed'`],correctAnswer:0,explanation:`「票を求めて回る」は動詞 canvass（s ふたつ）です。`},{id:`q-canvas-2`,question:`「帆布・画布（キャンバス）」という意味の名詞はどれですか。`,options:[`canvas`,`canvass`,`canvasses`,`canvassing`],correctAnswer:0,explanation:`「画布・帆布」は canvas（s ひとつ）です。`},{id:`q-canvas-3`,question:`空所に入る適切な語はどれですか。「The tent is made of strong ( ).（テントは丈夫な帆布でできている）」`,options:[`canvas`,`canvass`,`canvasses`,`canvassed`],correctAnswer:0,explanation:`生地の「帆布」は canvas です。`},{id:`q-canvas-4`,question:`s がふたつで「票・意見を求めて回る」動詞はどちらですか。`,options:[`canvass`,`canvas`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`canvass（s ふたつ・動詞）。canvas（s ひとつ・名詞）です。`},{id:`q-canvas-5`,question:`空所に入る適切な語はどれですか。「They ( ) opinions on the new policy.（新政策への意見を広く集めた）」`,options:[`canvas`,`canvassed`,`canvases`,`canvasing`],correctAnswer:1,explanation:`「意見を集める・世論調査する」は canvass の過去 canvassed です。`}]},{id:`straight-strait`,title:`straight と strait`,chapter:4,description:`同音 /streɪt/。straight「まっすぐな・率直な」（形容詞・副詞）、strait「海峡／苦境」（名詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`Volunteers plan to canvas the neighborhood for votes next weekend.\`（誤）。「（票を求めて）回る」という動詞は **canvass**（s が2つ）。この意味の動詞は canvass と綴るのが標準です（辞書によっては canvas の綴りもまれな形として載っています）。`,keyPoints:[`canvas＝名詞「帆布・画布（キャンバス）」（s ひとつ）`,`canvass＝動詞「票・意見を求めて回る・世論調査する」（s ふたつ）`,`ものなら canvas、動作なら canvass`],quiz:[{id:`q-canvas-1`,question:`空所に入る適切な語はどれですか。「Candidates ( ) voters before the election.（候補者は選挙前に有権者を回って支持を求める）」`,options:[`canvass`,`canvas`,`canvases`,`canvassed'`],correctAnswer:0,explanation:`「票を求めて回る」は動詞 canvass（s ふたつ）です。`},{id:`q-canvas-2`,question:`「帆布・画布（キャンバス）」という意味の名詞はどれですか。`,options:[`canvas`,`canvass`,`canvasses`,`canvassing`],correctAnswer:0,explanation:`「画布・帆布」は canvas（s ひとつ）です。`},{id:`q-canvas-3`,question:`空所に入る適切な語はどれですか。「The tent is made of strong ( ).（テントは丈夫な帆布でできている）」`,options:[`canvas`,`canvass`,`canvasses`,`canvassed`],correctAnswer:0,explanation:`生地の「帆布」は canvas です。`},{id:`q-canvas-4`,question:`s がふたつで「票・意見を求めて回る」動詞はどちらですか。`,options:[`canvass`,`canvas`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`canvass（s ふたつ・動詞）。canvas（s ひとつ・名詞）です。`},{id:`q-canvas-5`,question:`空所に入る適切な語はどれですか。「They ( ) opinions on the new policy.（新政策への意見を広く集めた）」`,options:[`canvas`,`canvassed`,`canvases`,`canvasing`],correctAnswer:1,explanation:`「意見を集める・世論調査する」は canvass の過去 canvassed です。`}]},{id:`straight-strait`,title:`straight と strait`,chapter:4,description:`同音 /streɪt/。straight「まっすぐな・率直な」（形容詞・副詞）、strait「海峡／苦境」（名詞）。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **straight と strait は同じ発音 /streɪt/（同音異義語）**。意味とスペルで決めます。
 
@@ -5839,7 +5839,7 @@ inn は現代の大型ホテルではなく、**昔ながらの小さな宿・�
 
 ### in の派生語で判別を強化
 
-前置詞・副詞の **in** からは、形容詞 **indoor**（屋内の）や句動詞 **check in**（チェックインする）・**give in**（屈する）のように多くの語が作られます。**inn は「宿屋」という意味がはっきりした独立の語**で、in のような複合語の広がりは持ちません。迷ったら in の中心義「〜の中に」に立ち返るのが近道です。`,keyPoints:[`in と inn は同音 /ɪn/`,`in＝前置詞「〜の中に」。in time/in fact/in generalなど熟語が豊富`,`inn＝名詞「宿屋」（nがふたつ）。innkeeper/motor innなど昔ながらの宿を指す`,`地名やパブ名にInnが付くのは歴史ある宿の語感`],quiz:[{id:`q-in-1`,question:`空所に入る適切な語はどれですか。「They spent the night at a country ( ).（彼らは田舎の宿で一泊した）」`,options:[`inn`,`in`,`ins`,`inns'`],correctAnswer:0,explanation:`宿泊施設の「宿屋」は inn（n ふたつ）です。`},{id:`q-in-2`,question:`「〜の中に・〜に」を表す前置詞はどれですか。`,options:[`inn`,`inns`,`in`,`inning`],correctAnswer:2,explanation:`前置詞「〜の中に」は in です。`},{id:`q-in-3`,question:`in と inn の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /ɪn/ で同音異義語です。`},{id:`q-in-4`,question:`空所に入る適切な語はどれですか。「Let's talk about the ( ) and outs of the new policy.（新方針の詳しい事情を話し合おう）」`,options:[`inn`,`in`,`inns`,`inning`],correctAnswer:1,explanation:`「詳しい事情・仕組み」はthe ins and outsという熟語です。`},{id:`q-in-5`,question:`n がふたつで「宿屋」を意味するのはどちらですか。`,options:[`inn`,`in`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`inn（n ふたつ）＝宿屋。in は前置詞です。`}]},{id:`hangar-hanger`,title:`hangar と hanger`,chapter:4,description:`同音 /ˈhæŋər/。hangar「格納庫（飛行機の）」、hanger「ハンガー（衣類掛け）」。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+前置詞・副詞の **in** からは、形容詞 **indoor**（屋内の）や句動詞 **check in**（チェックインする）・**give in**（屈する）のように多くの語が作られます。**inn は「宿屋」という意味がはっきりした独立の語**で、in のような複合語の広がりは持ちません。迷ったら in の中心義「〜の中に」に立ち返るのが近道です。`,keyPoints:[`in と inn は同音 /ɪn/`,`in＝前置詞「〜の中に」。in time/in fact/in generalなど熟語が豊富`,`inn＝名詞「宿屋」（nがふたつ）。innkeeper/motor innなど昔ながらの宿を指す`,`地名やパブ名にInnが付くのは歴史ある宿の語感`],quiz:[{id:`q-in-1`,question:`空所に入る適切な語はどれですか。「They spent the night at a country ( ).（彼らは田舎の宿で一泊した）」`,options:[`inn`,`in`,`ins`,`inns'`],correctAnswer:0,explanation:`宿泊施設の「宿屋」は inn（n ふたつ）です。`},{id:`q-in-2`,question:`「〜の中に・〜に」を表す前置詞はどれですか。`,options:[`inn`,`inns`,`in`,`inning`],correctAnswer:2,explanation:`前置詞「〜の中に」は in です。`},{id:`q-in-3`,question:`in と inn の発音の関係はどれですか。`,options:[`母音が違う`,`子音が違う`,`同じ発音（同音異義語）`,`アクセントが違う`],correctAnswer:2,explanation:`どちらも /ɪn/ で同音異義語です。`},{id:`q-in-4`,question:`空所に入る適切な語はどれですか。「Let's talk about the ( ) and outs of the new policy.（新方針の詳しい事情を話し合おう）」`,options:[`inns`,`ins`,`inn`,`innings`],correctAnswer:1,explanation:`「詳しい事情・仕組み」はthe ins and outsという熟語です。inが複数形のinsになります。`},{id:`q-in-5`,question:`n がふたつで「宿屋」を意味するのはどちらですか。`,options:[`inn`,`in`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`inn（n ふたつ）＝宿屋。in は前置詞です。`}]},{id:`hangar-hanger`,title:`hangar と hanger`,chapter:4,description:`同音 /ˈhæŋər/。hangar「格納庫（飛行機の）」、hanger「ハンガー（衣類掛け）」。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **hangar と hanger は同じ発音 /ˈhæŋər/（同音異義語）**。末尾 **-ar と -er**、意味で決めます。
 
@@ -5857,9 +5857,9 @@ inn は現代の大型ホテルではなく、**昔ながらの小さな宿・�
 
 **hanger 系**：**a coat hanger**（コートハンガー）のような日用品の複合語に加え、軽蔑的な口語表現 **a hanger-on**（（利益目当てで）くっついて離れない人・取り巻き）という比喩的な使い方もあります。**hangar は航空機専用の語**で、この種の比喩表現は作りません。
 
-### hangar はフランク語で「家の囲い地」を意味した
+### hangar はもともと「小屋」を指した
 
-hangar はフランス語 hangar（小屋・格納庫）を経て、古フランク語 haimgard（haim「家・村」+ gard「囲い地」）に由来する。「飛行機の格納庫」という意味で英語に定着したのは1902年と比較的新しく、hang（掛ける）に由来する hanger とは語源も成り立ちもまったく異なる。
+hangar はフランス語 hangar（小屋・格納庫）を経て、古フランク語 haimgard（haim「家・村」+ gard「囲い地」）に由来するとされる。「飛行機の格納庫」という意味で英語に定着したのは1902年と比較的新しく、hang（掛ける）に由来する hanger とは語源も成り立ちもまったく異なる。
 
 ### 針金ハンガーは1903年に社員が即興で発明した
 
@@ -5915,7 +5915,7 @@ immigrant（入ってくる移住者）・emigrant（出ていく移住者）に
 
 ### annual・biennial・perennial は植物の生活環でも使われる専門用語
 
-園芸学では、種から発芽して1年以内に開花・結実して枯れる植物を annual（一年草）、発芽した年は葉や根だけを育て翌年に開花・結実する植物を biennial（二年草）、3年以上にわたって生き続ける植物を perennial（多年草）と呼びます。biennial のこの用法は「2年に1回のイベント」とは別で、植物が2年がかりで生活環を一周することを指しており、英熟語のbiennialが持つ「2年」という数字の感覚がそのまま生きています。
+園芸学では、種から発芽して1年以内に開花・結実して枯れる植物を annual（一年草）、発芽した年は葉や根だけを育て翌年に開花・結実する植物を biennial（二年草）、3年以上にわたって生き続ける植物を perennial（多年草）と呼びます。biennial のこの用法は「2年に1回のイベント」とは別で、植物が2年がかりで生活環を一周することを指しており、行事について言う biennial が持つ「2年」という数字の感覚がそのまま生きています。
 
 ### biannual は実は英語話者にとっても紛らわしい語
 
@@ -6141,7 +6141,7 @@ elicit は elicit a response（反応を引き出す）、elicit information fro
 
 ⚠️ \`The reporter's question failed to illicit any useful information.\`（誤）。「（反応・情報を）引き出す」は動詞 **elicit**（l が1つ）。illicit は「不法の」を表す形容詞なので、動詞の位置には使えません。
 
-⚠️ \`Police seized a large shipment of elicit drugs at the port.\`（誤）。「不法の・違法の」は **illicit**（l が2つ）。elicit は「引き出す」を表す動詞なので、薬物を形容する形容詞としては使えません。`,keyPoints:[`elicit と illicit はほぼ同音 /ɪˈlɪsɪt/`,`elicit＝動詞「（反応・情報を）引き出す」`,`illicit＝形容詞「不法の・違法の」（il-＋licit）`],quiz:[{id:`q-elicit-1`,question:`空所に入る適切な語はどれですか。「They were arrested for ( ) trade.（彼らは違法取引で逮捕された）」`,options:[`elicit`,`elicited`,`illicit`,`elicits`],correctAnswer:2,explanation:`「不法の・違法の（取引）」は illicit です。`},{id:`q-elicit-2`,question:`「（反応・情報を）引き出す」という意味の動詞はどれですか。`,options:[`illicit`,`illicitly`,`illicits`,`elicit`],correctAnswer:3,explanation:`動詞「引き出す」は elicit です。`},{id:`q-elicit-3`,question:`空所に入る適切な語はどれですか。「The teacher tried to ( ) answers from the class.（先生はクラスから答えを引き出そうとした）」`,options:[`illicit`,`illicitly`,`illicit'`,`elicit`],correctAnswer:3,explanation:`「答えを引き出す」は動詞 elicit です。`},{id:`q-elicit-4`,question:`il-（not）＋licit（合法）で「不法の」を意味するのはどちらですか。`,options:[`illicit`,`elicit`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`illicit が「不法の」。elicit は動詞「引き出す」です。`},{id:`q-elicit-5`,question:`空所に入る適切な語はどれですか。「Her comment ( ) laughter from the audience.（彼女の一言は観客の笑いを誘った）」`,options:[`elicited`,`illicit`,`illicitly`,`illicit`],correctAnswer:0,explanation:`「（笑いを）引き出した・誘った」は elicit の過去 elicited です。`}]},{id:`berth-birth`,title:`berth と birth`,chapter:4,description:`同音 /bɜːrθ/。berth「停泊所・（列車などの）寝台」、birth「誕生・出産」。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
+⚠️ \`Police seized a large shipment of elicit drugs at the port.\`（誤）。「不法の・違法の」は **illicit**（l が2つ）。elicit は「引き出す」を表す動詞なので、薬物を形容する形容詞としては使えません。`,keyPoints:[`elicit と illicit はほぼ同音 /ɪˈlɪsɪt/`,`elicit＝動詞「（反応・情報を）引き出す」`,`illicit＝形容詞「不法の・違法の」（il-＋licit）`],quiz:[{id:`q-elicit-1`,question:`空所に入る適切な語はどれですか。「They were arrested for ( ) trade.（彼らは違法取引で逮捕された）」`,options:[`elicit`,`elicited`,`illicit`,`elicits`],correctAnswer:2,explanation:`「不法の・違法の（取引）」は illicit です。`},{id:`q-elicit-2`,question:`「（反応・情報を）引き出す」という意味の動詞はどれですか。`,options:[`illicit`,`illicitly`,`illicits`,`elicit`],correctAnswer:3,explanation:`動詞「引き出す」は elicit です。`},{id:`q-elicit-3`,question:`空所に入る適切な語はどれですか。「The teacher tried to ( ) answers from the class.（先生はクラスから答えを引き出そうとした）」`,options:[`illicit`,`illicitly`,`illicit'`,`elicit`],correctAnswer:3,explanation:`「答えを引き出す」は動詞 elicit です。`},{id:`q-elicit-4`,question:`il-（not）＋licit（合法）で「不法の」を意味するのはどちらですか。`,options:[`illicit`,`elicit`,`どちらも`,`どちらも違う`],correctAnswer:0,explanation:`illicit が「不法の」。elicit は動詞「引き出す」です。`},{id:`q-elicit-5`,question:`空所に入る適切な語はどれですか。「Her comment ( ) laughter from the audience.（彼女の一言は観客の笑いを誘った）」`,options:[`elicited`,`illicit`,`illicitly`,`illicitness`],correctAnswer:0,explanation:`「（笑いを）引き出した・誘った」は elicit の過去 elicited です。`}]},{id:`berth-birth`,title:`berth と birth`,chapter:4,description:`同音 /bɜːrθ/。berth「停泊所・（列車などの）寝台」、birth「誕生・出産」。意味とスペルで判断。`,content:`## 音は同じ、意味とスペルで見分ける
 
 **berth と birth は同じ発音 /bɜːrθ/（同音異義語）**。意味とスペルで決めます。
 
@@ -6488,7 +6488,7 @@ customer は「習慣・関税」を意味するラテン語 custuma に由来�
 
 ### よくある誤用
 
-⚠️ \`The law firm has thousands of loyal customers who return every month to buy legal services.\`（誤・不自然）。弁護士事務所のような専門サービスを継続的に依頼する人は **client**。customer は店で商品を買う客を表す語なので、専門家への依頼人を指すには弱すぎます。
+⚠️ \`The law firm has thousands of loyal customers who return every month to buy legal services.\`（誤・不自然）。弁護士事務所のような専門サービスを継続的に依頼する人は **client**。customer は店で商品を買う客を表す語なので、専門家への依頼人を指すには合いません。
 
 ⚠️ \`The convenience store thanked its clients for their support during the anniversary sale.\`（誤・不自然）。コンビニで買い物をする「客」は **customer**。client は専門的サービスを契約的に依頼する人を表す語なので、小売店の客には合いません。`,keyPoints:[`customer＝商品・サービスを買う客（小売や飲食）`,`client＝専門的サービスを依頼する人（法律・会計・広告など）`,`病院は patient、ホテルは guest など業種別の語もある`],quiz:[{id:`q-client-1`,question:`空所に入る適切な語はどれですか。「The café has many regular ( ).（そのカフェには常連客が多い）」`,options:[`clients`,`patients`,`guests`,`customers`],correctAnswer:3,explanation:`店で買う客は customer です。`},{id:`q-client-2`,question:`空所に入る適切な語はどれですか。「The lawyer met her ( ) before the trial.（弁護士は裁判前に依頼人と会った）」`,options:[`client`,`customer`,`buyer`,`shopper`],correctAnswer:0,explanation:`弁護士に依頼する人は client です。`},{id:`q-client-3`,question:`広告代理店が取引する企業を指すのに適した語はどれですか。`,options:[`client`,`customer`,`passenger`,`guest`],correctAnswer:0,explanation:`専門サービスの契約相手は client です。`},{id:`q-client-4`,question:`病院で治療を受ける人を指す語はどれですか。`,options:[`client`,`customer`,`guest`,`patient`],correctAnswer:3,explanation:`医療機関では patient を使います。`},{id:`q-client-5`,question:`customer と client の違いの説明として適切なものはどれですか。`,options:[`customer は専門サービスの依頼人、client は買い物客`,`customer は商品を買う客、client は専門サービスを依頼する人`,`両者は完全に同義`,`client は無料の利用者だけを指す`],correctAnswer:1,explanation:`買う人が customer、専門的な依頼をする人が client です。`}]},{id:`confusing-confused`,title:`confusing と confused`,chapter:3,description:`感情動詞の -ing 形と -ed 形。confusing は「（物事が）混乱させる」、confused は「（人が）混乱している」。`,content:`## -ing は原因、-ed は受け手の状態
 
@@ -6673,7 +6673,7 @@ teach someone a lesson（〜に思い知らせる・懲らしめる）は、実�
 
 ### -en は形容詞・名詞を動詞に変える生産的な接尾辞
 
-lessen の -en は、less（少ない）という形容詞を「少なくする」という動詞に変える接尾辞で、同じパターンは widen（widen＝広げる、wide＋en）、strengthen（強める、strength＋en）、weaken（弱める、weak＋en）にも見られます。この -en の働きを知っていると、見慣れない -en 動詞に出会ったときも「〜の状態にする」という意味を推測しやすくなります。
+lessen の -en は、less（少ない）という形容詞を「少なくする」という動詞に変える接尾辞で、同じパターンは widen（広げる、wide＋en）、strengthen（強める、strength＋en）、weaken（弱める、weak＋en）にも見られます。この -en の働きを知っていると、見慣れない -en 動詞に出会ったときも「〜の状態にする」という意味を推測しやすくなります。
 
 ### lesson は不可算の「授業」と可算の「1コマ」の両方に使う
 
@@ -6699,11 +6699,11 @@ lesson は a piano lesson（ピアノのレッスン1回）のように具体的
 
 💡 seem は主観的な印象を述べる語で、断定を避けたいときに便利です（It seems that 〜／He seems to know her.）。
 
-🎯 覚え方：**sew（縫う）と同じ「ea」が seam、see（見える）と同じ「ee」が seem**。
+🎯 覚え方：**see（見える）と同じ「ee」を持つのが seem、残る seam が縫い目**。
 
 ### seam は布以外にも使われる
 
-seam は衣服の縫い目だけでなく、a coal seam（石炭の炭層）のように地質学でも使われ、層と層の境目という共通のイメージでつながっています。burst at the seams（縫い目がはじけるほどいっぱいだ）は、人や物であふれかえっている様子を表す成句で、19世紀に定着したとされ、きつすぎる衣服の縫い目が今にもはじけそうな比喩から来ています。come apart at the seams（縫い目がほどけてバラバラになる＝物事が破綻する）も同じ縫い目の比喩の否定的な側面です。
+seam は衣服の縫い目だけでなく、a coal seam（石炭の炭層）のように地質学でも使われ、層と層の境目という共通のイメージでつながっています。burst at the seams（縫い目がはじけるほどいっぱいだ）は、人や物であふれかえっている様子を表す成句で、きつすぎる衣服の縫い目が今にもはじけそうな様子にたとえた言い方です。come apart at the seams（縫い目がほどけてバラバラになる＝物事が破綻する）も同じ縫い目の比喩の否定的な側面です。
 
 ### seem は状態を表す動詞で進行形にしにくい
 
@@ -6763,17 +6763,17 @@ It seems that he was right.（彼が正しかったようだ）や He seems to h
 
 **目に見えて触れるものなら statue**。美術館・公園・記念碑の話題で出てきます。
 
-**「法律で」と言い換えられるなら statute**。statutory（法定の・法律上の）という形容詞とセットで覚えると強くなります（statutory holiday＝法定休日）。
+**「法律で」と言い換えられるなら statute**。statutory（法定の・法律上の）という形容詞とセットで覚えると強くなります（statutory holiday＝法律で定められた祝日）。
 
 **人の大きさや評価の話なら stature**。物理的な背丈（a man of short stature）と、比喩的な「格」（gain in stature＝評価が高まる）の両方に使えます。
 
 ### よくある誤用
 
-⚠️ 「法令で定められている」を \`by statue\` と書くと「彫像によって」になってしまいます。法律の話では u が2つの **statute**。
+⚠️ 「法令で定められている」を \`by statue\` と書くと「彫像によって」になってしまいます。法律の話では t が3つある **statute**（stat**u**te）。彫像の statue は t が2つで、末尾が -ue です。
 
 ⚠️ stature を「彫像」の意味で使うのも誤りです。**-ure で終わるのは人の背丈や格**、と語尾で切り分けます。
 
-🎯 覚え方：**-ue は美術の像、-ute は法の条文、-ure は人の丈**。-ure は nature / future と同じ語尾だと考えると、人物評価の stature に結びつきます。`,keyPoints:[`statue＝彫像（美術）`,`statute＝制定法・法令（法律。形容詞は statutory）`,`stature＝身長・（人物の）力量や名声`],quiz:[{id:`q-statue-1`,question:`空所に入る適切な語はどれですか。「They unveiled a ( ) of the founder.（創設者の像を除幕した）」`,options:[`statue`,`statute`,`stature`,`statuary`],correctAnswer:0,explanation:`彫像は statue です。`},{id:`q-statue-2`,question:`空所に入る適切な語はどれですか。「This procedure is required by ( ).（この手続きは法令で義務づけられている）」`,options:[`statue`,`statute`,`stature`,`statuary`],correctAnswer:1,explanation:`議会が定めた法は statute です。`},{id:`q-statue-3`,question:`空所に入る適切な語はどれですか。「He was a leader of great ( ).（彼は非常に評価の高い指導者だった）」`,options:[`stature`,`statue`,`statute`,`statues`],correctAnswer:0,explanation:`人物の「格・名声」は stature です。`},{id:`q-statue-4`,question:`statute の形容詞形はどれですか。`,options:[`statuesque`,`statutory`,`statural`,`statuary`],correctAnswer:1,explanation:`statutory（法定の）です。statutory holiday＝法定休日。`},{id:`q-statue-5`,question:`3語の対応として正しいものはどれですか。`,options:[`statue＝法令／statute＝彫像／stature＝身長`,`statue＝彫像／statute＝法令／stature＝身長・力量`,`statue＝身長／statute＝彫像／stature＝法令`,`3語とも同義`],correctAnswer:1,explanation:`美術＝statue、法律＝statute、人物評価＝stature です。`}]},{id:`ingenious-ingenuous`,title:`ingenious と ingenuous`,chapter:1,description:`ingenious「独創的な・巧妙な」、ingenuous「純真な・率直な」。i と u の1文字でほめ方の中身が変わる。`,content:`## 頭のよさか、裏表のなさか
+🎯 覚え方：**-ue は美術の像、-ute は法の条文、-ure は人の丈**。-ure は nature / future と同じ語尾だと考えると、人物評価の stature に結びつきます。`,keyPoints:[`statue＝彫像（美術）`,`statute＝制定法・法令（法律。形容詞は statutory）`,`stature＝身長・（人物の）力量や名声`],quiz:[{id:`q-statue-1`,question:`空所に入る適切な語はどれですか。「They unveiled a ( ) of the founder.（創設者の像を除幕した）」`,options:[`statue`,`statute`,`stature`,`statuary`],correctAnswer:0,explanation:`彫像は statue です。`},{id:`q-statue-2`,question:`空所に入る適切な語はどれですか。「This procedure is required by ( ).（この手続きは法令で義務づけられている）」`,options:[`statue`,`statute`,`stature`,`statuary`],correctAnswer:1,explanation:`議会が定めた法は statute です。`},{id:`q-statue-3`,question:`空所に入る適切な語はどれですか。「He was a leader of great ( ).（彼は非常に評価の高い指導者だった）」`,options:[`stature`,`statue`,`statute`,`statues`],correctAnswer:0,explanation:`人物の「格・名声」は stature です。`},{id:`q-statue-4`,question:`statute の形容詞形はどれですか。`,options:[`statuesque`,`statutory`,`statural`,`statuary`],correctAnswer:1,explanation:`statutory（法定の）です。statutory holiday＝法律で定められた祝日。`},{id:`q-statue-5`,question:`3語の対応として正しいものはどれですか。`,options:[`statue＝法令／statute＝彫像／stature＝身長`,`statue＝彫像／statute＝法令／stature＝身長・力量`,`statue＝身長／statute＝彫像／stature＝法令`,`3語とも同義`],correctAnswer:1,explanation:`美術＝statue、法律＝statute、人物評価＝stature です。`}]},{id:`ingenious-ingenuous`,title:`ingenious と ingenuous`,chapter:1,description:`ingenious「独創的な・巧妙な」、ingenuous「純真な・率直な」。i と u の1文字でほめ方の中身が変わる。`,content:`## 頭のよさか、裏表のなさか
 
 **ingenious と ingenuous はどちらもほめ言葉に使えますが、ほめている中身が違います**。前者は発想の巧みさ、後者は性格の素直さです。
 
@@ -7292,7 +7292,7 @@ take in・take on・take off は take のあとに続く前置詞・副詞ごと
 | 熟語 | 前置詞・副詞のイメージ | 代表的な意味 |
 | --- | --- | --- |
 | take **in** | in（内側へ取り込む） | 理解する・だます・（人を）泊める・（服を）詰める |
-| take **on** | on（表面に負わせる） | （仕事・責任）を引き受ける・（性質を）帯びる・（乗客を）乗せる |
+| take **on** | on（表面に負わせる） | （仕事・責任）を引き受ける・（人を）雇う・（性質を）帯びる・（乗客を）乗せる |
 | take **off** | off（本体から離れる） | 離陸する・急成長する・脱ぐ・急いで立ち去る・差し引く |
 
 ### take in の使い分け
@@ -7301,7 +7301,7 @@ take in は「情報や人を自分の内側に取り込む」イメージが核
 
 ### take on の使い分け
 
-take on は「自分の表面・肩に負わせる」イメージです。**仕事や責任を引き受ける**（take on more work）が最も頻出し、そこから「新しい性質を帯びる」（the town took on a festive mood）、バスや船が「乗客を乗せる」（the bus stopped to take on passengers）へ広がります。
+take on は「自分の表面・肩に負わせる」イメージです。**仕事や責任を引き受ける**（take on more work）が最も頻出し、ほかに**人を雇う**（take on new staff）、「新しい性質を帯びる」（the town took on a festive mood）、バスや船が「乗客を乗せる」（the bus stopped to take on passengers）へ広がります。
 
 ### take off の使い分け
 
@@ -7311,9 +7311,9 @@ take off は「本体から離れる」イメージが核です。飛行機の**
 
 ⚠️ \`I was taken off by his lies.\`（誤）。だまされたは take **in**（be taken in by）。take off に「だます」の意味はありません。
 
-⚠️ \`The company decided to take in more staff.\`（誤・意図不明瞭）。「仕事を引き受ける」なら take **on**。take in を人に使うと「保護する・住まわせる」の意味になり、雇用の文脈では誤解を招きます。
+⚠️ \`The company decided to take in more staff.\`（誤・意図不明瞭）。「人を新しく雇う」なら take **on**。take in を人に使うと「保護する・住まわせる」の意味になり、雇用の文脈では誤解を招きます。
 
-🎯 覚え方：**in＝内側に取り込む（だます・理解する・泊める）**、**on＝表面に負わせる（引き受ける・帯びる）**、**off＝本体から離れる（離陸する・脱ぐ・立ち去る）**。`,keyPoints:[`take in＝理解する・だます（be taken in by）・（人を）泊める・（服を）詰める`,`take on＝仕事や責任を引き受ける・性質を帯びる・（乗客を）乗せる`,`take off＝離陸する・急成長する・脱ぐ・急いで立ち去る・差し引く`,`前置詞のイメージ＝in（取り込む）／on（負わせる）／off（離れる）で意味の方向が決まる`],quiz:[{id:`q-takein-1`,question:`空所に入る適切な語はどれですか。「I was completely taken ( ) by his fake credentials.」`,options:[`off`,`on`,`in`,`over`],correctAnswer:2,explanation:`「だまされる」は be taken in by で表します。`},{id:`q-takein-2`,question:`空所に入る適切な語はどれですか。「She had to take ( ) extra shifts to cover her colleague.」`,options:[`on`,`in`,`off`,`after`],correctAnswer:0,explanation:`仕事・責任を引き受けるは take on。`},{id:`q-takein-3`,question:`空所に入る適切な語はどれですか。「Sales of the new product really took ( ) after the ad campaign.」`,options:[`in`,`on`,`off`,`over`],correctAnswer:2,explanation:`急成長する・爆発的に売れるは take off。`},{id:`q-takein-4`,question:`「飛行機が離陸した」を表す文はどれですか。`,options:[`The plane took in.`,`The plane took on.`,`The plane took off.`,`The plane took after.`],correctAnswer:2,explanation:`離陸するは take off です。`},{id:`q-takein-5`,question:`take in・take on・take off の前置詞・副詞が運ぶイメージの組み合わせとして正しいものはどれですか。`,options:[`in＝離れる／on＝取り込む／off＝負わせる`,`in＝取り込む／on＝負わせる／off＝離れる`,`in＝負わせる／on＝離れる／off＝取り込む`,`3つとも同じイメージ`],correctAnswer:1,explanation:`in は内側への取り込み、on は表面への負荷、off は本体からの離脱を表します。`}]},{id:`take-to-take-apart`,title:`take to と take apart`,chapter:5,hubId:`take`,description:`同じ take でも to は「好きになる・馴染む」、apart は「分解する・酷評する」。心が近づくか、バラバラにするかの違いです。`,content:`## 好きになる相手か、バラバラにする対象か
+🎯 覚え方：**in＝内側に取り込む（だます・理解する・泊める）**、**on＝表面に負わせる（引き受ける・帯びる）**、**off＝本体から離れる（離陸する・脱ぐ・立ち去る）**。`,keyPoints:[`take in＝理解する・だます（be taken in by）・（人を）泊める・（服を）詰める`,`take on＝仕事や責任を引き受ける・（人を）雇う・性質を帯びる・（乗客を）乗せる`,`take off＝離陸する・急成長する・脱ぐ・急いで立ち去る・差し引く`,`前置詞のイメージ＝in（取り込む）／on（負わせる）／off（離れる）で意味の方向が決まる`],quiz:[{id:`q-takein-1`,question:`空所に入る適切な語はどれですか。「I was completely taken ( ) by his fake credentials.」`,options:[`off`,`on`,`in`,`over`],correctAnswer:2,explanation:`「だまされる」は be taken in by で表します。`},{id:`q-takein-2`,question:`空所に入る適切な語はどれですか。「She had to take ( ) extra shifts to cover her colleague.」`,options:[`on`,`in`,`off`,`after`],correctAnswer:0,explanation:`仕事・責任を引き受けるは take on。`},{id:`q-takein-3`,question:`空所に入る適切な語はどれですか。「Sales of the new product really took ( ) after the ad campaign.」`,options:[`in`,`on`,`off`,`over`],correctAnswer:2,explanation:`急成長する・爆発的に売れるは take off。`},{id:`q-takein-4`,question:`「飛行機が離陸した」を表す文はどれですか。`,options:[`The plane took in.`,`The plane took on.`,`The plane took off.`,`The plane took after.`],correctAnswer:2,explanation:`離陸するは take off です。`},{id:`q-takein-5`,question:`take in・take on・take off の前置詞・副詞が運ぶイメージの組み合わせとして正しいものはどれですか。`,options:[`in＝離れる／on＝取り込む／off＝負わせる`,`in＝取り込む／on＝負わせる／off＝離れる`,`in＝負わせる／on＝離れる／off＝取り込む`,`3つとも同じイメージ`],correctAnswer:1,explanation:`in は内側への取り込み、on は表面への負荷、off は本体からの離脱を表します。`}]},{id:`take-to-take-apart`,title:`take to と take apart`,chapter:5,hubId:`take`,description:`同じ take でも to は「好きになる・馴染む」、apart は「分解する・酷評する」。心が近づくか、バラバラにするかの違いです。`,content:`## 好きになる相手か、バラバラにする対象か
 
 take to と take apart は意味の方向がほぼ正反対です。to は「対象へ引き寄せられる」イメージ、apart は「ひとまとまりを部品に分ける」イメージで、そこから比喩の意味が伸びています。
 
@@ -7341,7 +7341,7 @@ to は「対象に向かって近づく」方向、apart は「ひとまとま�
 
 ⚠️ \`He didn't take apart the new job.\`（誤・意図不明瞭）。新しい仕事に馴染まなかったなら take **to**（否定形 didn't take to）。take apart は分解・酷評の意味なので、仕事という抽象的な対象には不自然です。
 
-⚠️ \`The critics took to the film harshly.\`（誤）。酷評したなら take **apart**。take to はポジティブな「好きになる」方向にしか使いません。harshly（手厳しく）のような副詞と take to は意味的に矛盾します。
+⚠️ \`The critics took to the film harshly.\`（誤）。酷評したなら take **apart**。人や作品を目的語にする take to は「好きになる」の意味です（take to drinking のように「〜する習慣がつく」の意味もあります）。harshly（手厳しく）のような副詞と take to は意味的に矛盾します。
 
 🎯 覚え方：**to＝相手に引き寄せられて好きになる**、**apart＝バラバラにして中身を検証する**（物理的分解も比喩的批判も同じ動作の延長）。`,keyPoints:[`take to＝人や物事を好きになる・馴染む（take to ... like a duck to water）`,`take apart＝物を分解する、または人の議論・作品を徹底的に批判する`,`take to は対象へ引き寄せられるイメージ、take apart はバラバラにするイメージ`,`take apart を仕事や環境に使うのは不自然（馴染む・馴染まないは take to）`],quiz:[{id:`q-taketo-1`,question:`空所に入る適切な語はどれですか。「Surprisingly, my daughter took ( ) swimming like a duck to water.」`,options:[`apart`,`to`,`over`,`after`],correctAnswer:1,explanation:`すぐに馴染む・好きになるという意味なので take to。`},{id:`q-taketo-2`,question:`空所に入る適切な語はどれですか。「The critics took the new film completely ( ), calling it a disaster.」`,options:[`to`,`apart`,`in`,`on`],correctAnswer:1,explanation:`作品を徹底的に批判するという意味なので take apart。`},{id:`q-taketo-3`,question:`take to の言い換えとして最も適切なものはどれですか。`,options:[`dismantle`,`criticize severely`,`begin to like`,`resemble`],correctAnswer:2,explanation:`take to は「好きになる・馴染む」＝begin to like に近い意味です。`},{id:`q-taketo-4`,question:`「エンジンを分解して原因を調べた」を表す文として自然なものはどれですか。`,options:[`He took to the engine to find the cause.`,`He took the engine apart to find the cause.`,`He took over the engine to find the cause.`,`He took after the engine to find the cause.`],correctAnswer:1,explanation:`物理的に分解するという意味では take apart を使います。`},{id:`q-taketo-5`,question:`take to と take apart の関係として正しい説明はどれですか。`,options:[`どちらも「好きになる」という同じ意味`,`to は対象へ近づくイメージ、apart はバラバラにするイメージで意味の方向がほぼ逆`,`apart は take to の丁寧な言い方`,`どちらも物理的に分解する動作を表す`],correctAnswer:1,explanation:`to（近づく）と apart（離れて散らばる）は空間イメージが逆方向です。`}]},{id:`take-back-take-down`,title:`take back と take down`,chapter:5,hubId:`take`,description:`同じ take でも back は「発言を撤回する・返品する」、down は「書き留める・取り壊す」。過去へ引き戻すか、下へ落とすかの違いです。`,content:`## 過去へ引き戻すのか、下へ落とすのか
 
@@ -7429,13 +7429,13 @@ bring up の中心は「（子どもを）養育する、しつける」で、"S
 
 ⚠️ \`I don't want to bring on this topic again.\`（誤）。話題を持ち出すのは bring **up**。bring on に「話題に出す」の意味はありません。
 
-⚠️ \`Her parents brought up her allergy.\`（誤・意味不明瞭）。アレルギーを「引き起こした」なら bring **on**。bring up は基本的に子育てか話題の意味で使われます。
+⚠️ \`The dust brought up an asthma attack.\`（誤）。ほこりがぜんそくの発作を「引き起こした」なら brought **on**。bring up に「発作を起こさせる」の意味はありません。
 
 🎯 覚え方：**on＝症状や能力を前面に押し出す（発症させる／鍛える）**、**up＝上へ引き上げて育てる（養育する／話題を持ち出す）**。`,keyPoints:[`bring on＝（望ましくない事態・病気）を引き起こす／（選手など）を指導し上達させる`,`bring up＝（子を）育てる（brought up が定番）／（話題を）持ち出す`,`症状・体調の話なら bring on、子育て・話題提起の話なら bring up`,`「育てる」意味が重なるので、目的語が「症状の原因」か「人格形成・話題」かで判別する`],quiz:[{id:`q-bringon-1`,question:`空所に入る適切な語はどれですか。「Lack of sleep can bring ( ) severe headaches.」`,options:[`up`,`on`,`about`,`around`],correctAnswer:1,explanation:`症状を引き起こすは bring on。`},{id:`q-bringon-2`,question:`空所に入る適切な語はどれですか。「She was born and brought ( ) in a small fishing village.」`,options:[`on`,`about`,`up`,`around`],correctAnswer:2,explanation:`育てられたは be brought up。`},{id:`q-bringon-3`,question:`空所に入る適切な語はどれですか。「I hate to bring this ( ), but the deadline is tomorrow.」`,options:[`on`,`up`,`about`,`over`],correctAnswer:1,explanation:`話題を持ち出すは bring up。`},{id:`q-bringon-4`,question:`bring on の対象として自然なものはどれですか。`,options:[`a child`,`a topic`,`a migraine`,`a contract`],correctAnswer:2,explanation:`bring on は症状・不快な事態を引き起こす意味で使われます。`},{id:`q-bringon-5`,question:`bring on と bring up の違いとして最も正確なものはどれですか。`,options:[`on は症状・能力を前面に出す、up は人格を育て話題を引き上げる`,`両者に意味の違いはない`,`on は話題に使う、up は病気に使う`,`on は子育てにしか使わない`],correctAnswer:0,explanation:`on は発症・訓練、up は養育・話題提起という違いがあります。`}]},{id:`bring-back-bring-forward`,title:`bring back と bring forward`,chapter:5,hubId:`bring`,description:`同じ bring でも back は「思い出させる・復活させる」、forward は「予定を早める・提案する」。過去に戻すか、未来を手前に引き寄せるかの違いです。`,content:`## 過去に戻すのか、予定を手前に引き寄せるのか
 
 bring back と bring forward はどちらも「bring＋方向を表す副詞」ですが、時間軸上の向きが逆です。
 
-- **bring back** … 過去にあったものを**思い出させる・復活させる**。
+- **bring back** … 物を**持ち帰る・返す**、過去にあったものを**思い出させる・復活させる**。
 - **bring forward** … 予定の日時を**早める**、または議題・証拠を**提案する・提示する**。
 
 | 熟語 | 中心の意味 | 典型的な目的語 |
@@ -7457,7 +7457,7 @@ back は「後ろ（過去）へ戻る」方向、forward は「前（未来・�
 
 ### よくある誤用
 
-⚠️ \`Can you bring forward my old bicycle from the garage?\`（誤）。物理的に持ってくるだけなら単に bring。過去の思い出や流行を「蘇らせる」文脈でなければ bring back は使いません（この文自体は bring back も不要で、単純な bring で十分です）。
+⚠️ \`Can you bring forward my old bicycle from the garage?\`（誤）。物を持ってきてほしいなら bring（元の場所へ戻すなら bring back）。bring forward は予定を早める、案や証拠を出すという意味で、自転車には使いません。
 
 ⚠️ \`The company decided to bring back the deadline by two weeks.\`（誤）。締め切りを早めるなら bring **forward**。bring back は過去への回帰を表すので、期限を早める（未来方向の変更）には使えません。
 
@@ -7516,7 +7516,7 @@ call on（フォーマルには call upon）は「（人に）正式に〜する
 
 ⚠️ \`This crisis calls on immediate reform.\`（誤）。状況が求めているのは call **for**。call on の目的語は人でなければなりません。
 
-⚠️ \`The activists called for the mayor to step down.\`（実は成立しますが要注意）。call for は「〜という行動」を目的語にでき、call on は「人＋to不定詞」で同じ内容を表せます。両方使えても、**call for reform** と **call on the mayor to resign** のように、目的語の種類が違う点は変わりません。
+💡 \`The activists called for the mayor to step down.\` は正しい文です。call for は「〜という行動」を目的語にでき、call on は「人＋to不定詞」で同じ内容を表せます。両方使えても、**call for reform** と **call on the mayor to resign** のように、目的語の種類が違う点は変わりません。
 
 🎯 覚え方：**for＝目的に向けて必要性を差し出す（状況が求める）**、**on＝対象に接触して働きかける（人に求める・訪ねる）**。`,keyPoints:[`call for＝（状況が）〜を必要とする／〜を公に要求する。主語は状況・事態が多い`,`call on（upon）＝（人・団体に）正式に要求する／〜を訪問する。目的語は必ず人`,`call on the government to act のように「人＋to不定詞」の形が定型`,`主語が状況か人か、目的語が行動か人かで判別する`],quiz:[{id:`q-callfor-1`,question:`空所に入る適切な語はどれですか。「This delicate situation calls ( ) careful diplomatic handling.」`,options:[`on`,`for`,`up`,`off`],correctAnswer:1,explanation:`状況が必要としているは call for。`},{id:`q-callfor-2`,question:`空所に入る適切な語はどれですか。「Human rights groups have called ( ) the government to release the prisoners.」`,options:[`for`,`on`,`off`,`up`],correctAnswer:1,explanation:`人・団体に要求するは call on（+ to不定詞）。`},{id:`q-callfor-3`,question:`空所に入る適切な語はどれですか。「I called ( ) my grandmother on my way home from work.」`,options:[`for`,`on`,`up`,`off`],correctAnswer:1,explanation:`人を短時間訪問するは call on。`},{id:`q-callfor-4`,question:`call for の主語として最も自然なものはどれですか。`,options:[`the government`,`the committee members`,`the current economic crisis`,`my neighbor`],correctAnswer:2,explanation:`call for は状況・事態が主語になることが多い熟語です。`},{id:`q-callfor-5`,question:`call on の目的語として文法的に自然なものはどれですか。`,options:[`a solution`,`the mayor`,`urgent reform`,`more funding`],correctAnswer:1,explanation:`call on の目的語は人・団体です。`}]},{id:`call-off-call-up`,title:`call off と call up`,chapter:5,hubId:`call`,description:`call off は「（予定）を中止する」、call up は「電話をかける・記憶を呼び起こす・招集する」。離脱と呼び出しでイメージが正反対です。`,content:`## 中止するか、呼び出すか
 
@@ -7543,7 +7543,7 @@ call up の最も日常的な意味は「電話をかける」で、"I'll call y
 
 ⚠️ \`The company decided to call up the merger.\`（誤）。合併を中止したのは call **off**。call up に「中止する」の意味はありません。
 
-⚠️ \`They called off him to discuss the contract.\`（誤）。電話をかけたのは call **up**。call off は中止の意味しか持たず、人を目的語にして「連絡する」ようには使いません。
+⚠️ \`They called off him to discuss the contract.\`（誤）。電話をかけたのは call **up**。call off は「中止する」「（犬や人の攻撃を）やめさせる」という意味で、電話で連絡する意味では使いません。
 
 🎯 覚え方：**off＝進行中のものを切り離して無効化する（中止する）**、**up＝相手や記憶を手元に呼び上げる（電話する・思い出す・招集する）**。`,keyPoints:[`call off＝（予定していたこと）を中止する。目的語は行事・計画（cancel に置換可）`,`call up＝電話をかける／記憶を呼び起こす／（予備役を）招集する`,`call off は「切り離して無効化する」、call up は「呼び上げる」という正反対のイメージ`,`軍事ニュースの call up（招集）と日常会話の call up（電話する）は同じ熟語`],quiz:[{id:`q-calloff-1`,question:`空所に入る適切な語はどれですか。「Organizers were forced to call ( ) the outdoor concert due to the storm.」`,options:[`up`,`off`,`on`,`for`],correctAnswer:1,explanation:`予定を中止するは call off。`},{id:`q-calloff-2`,question:`空所に入る適切な語はどれですか。「The old photograph called ( ) vivid memories of her hometown.」`,options:[`off`,`for`,`up`,`on`],correctAnswer:2,explanation:`記憶を呼び起こすは call up。`},{id:`q-calloff-3`,question:`空所に入る適切な語はどれですか。「Thousands of army reservists were called ( ) during the crisis.」`,options:[`off`,`up`,`for`,`on`],correctAnswer:1,explanation:`予備役を招集するは call up。`},{id:`q-calloff-4`,question:`call off の言い換えとして最も適切なものはどれですか。`,options:[`cancel`,`phone`,`evoke`,`summon`],correctAnswer:0,explanation:`call off は cancel（中止する）に置換できます。`},{id:`q-calloff-5`,question:`call off と call up のイメージの違いとして正しいものはどれですか。`,options:[`off＝切り離して無効化する、up＝呼び上げる`,`off＝呼び上げる、up＝切り離す`,`両方とも同じイメージ`,`off＝招集する、up＝中止する`],correctAnswer:0,explanation:`off は進行中のものを切り離して無効化、up は相手や記憶を呼び上げるイメージです。`}]},{id:`call-in-call-out`,title:`call in と call out`,chapter:5,hubId:`call`,description:`同じ call でも in は「呼び寄せる・短時間立ち寄る」、out は「大声で言う・公然と非難する」。内側に呼ぶか、外に向けて発するかの違いです。`,content:`## 内側に呼び寄せるのか、外に向けて発するのか
 
@@ -7601,11 +7601,11 @@ back は「相手からの働きかけに対して、同じ経路を通って応
 
 ### よくある誤用
 
-⚠️ \`I'm sorry, I was called back from the meeting for an emergency.\`（誤）。会議から呼び出されて中座したなら was called **away**。call back は電話をかけ直す意味なので、会議からの中座には使いません。
+💡 call back には「呼び戻す」の意味もあり、He was called back from vacation.（休暇先から呼び戻された）は正しい文です。会議の途中で別の用事に呼ばれて**席を外す**ことを言うなら、離れる側に目を向けた be called **away** を使います。
 
 ⚠️ \`Could you call away later? I missed your call.\`（誤）。折り返し電話してほしいなら call **back**。call away は呼び出されて場を離れる意味なので、電話を頼む文脈には使えません。
 
-🎯 覚え方：**back＝電話という働きかけに折り返し応じる（かけ直す）**、**away＝その場から呼び出されて引き離される（中座する）**。`,keyPoints:[`call back＝かかってきた電話に折り返し電話する`,`be called away＝別の用事のために今いる場所（会議など）から呼び出されて離れる`,`back は電話という働きかけへの応答、away は場からの引き離しを表す`,`電話のかけ直しは call back、会議からの中座は be called away`],quiz:[{id:`q-callbackaway-1`,question:`空所に入る適切な語はどれですか。「I missed her call, so I will call her ( ) after lunch.」`,options:[`away`,`back`,`off`,`out`],correctAnswer:1,explanation:`折り返し電話するという意味なので call back。`},{id:`q-callbackaway-2`,question:`空所に入る適切な語はどれですか。「The doctor was called ( ) to deal with an emergency.」`,options:[`back`,`away`,`for`,`on`],correctAnswer:1,explanation:`呼び出されてその場を離れるという意味なので called away。`},{id:`q-callbackaway-3`,question:`be called away の意味として最も適切なものはどれですか。`,options:[`折り返し電話する`,`用事のために呼び出されてその場を離れる`,`電話を取り次ぐ`,`大声で呼ぶ`],correctAnswer:1,explanation:`be called away は緊急の用事などで中座することを表します。`},{id:`q-callbackaway-4`,question:`「彼女はあとで折り返すと言った」を最も自然に表す文はどれですか。`,options:[`She said she would call away later.`,`She said she would call back later.`,`She said she would call off later.`,`She said she would call on later.`],correctAnswer:1,explanation:`折り返し電話するという意味では call back が使われます。`},{id:`q-callbackaway-5`,question:`call back と call away の違いとして正しい説明はどれですか。`,options:[`両方とも同じ意味で置き換え可能`,`call back は電話に折り返し応じる、call away は用事で場を離れる`,`call back は場を離れる、call away は電話に応じる`,`意味の違いとは無関係`],correctAnswer:1,explanation:`電話の応答が call back、場からの引き離しが call away です。`}]},{id:`put-off-put-across`,title:`put off と put across`,chapter:5,hubId:`put`,description:`put off は「延期する・嫌にさせる」、put across は「（考えを）わかりやすく伝える」。同じ put でも向きがまったく違います。`,content:`## 遠ざけるか、伝え切るか
+🎯 覚え方：**back＝電話という働きかけに折り返し応じる（かけ直す）**、**away＝その場から呼び出されて引き離される（中座する）**。`,keyPoints:[`call back＝かかってきた電話に折り返し電話する`,`be called away＝別の用事のために今いる場所（会議など）から呼び出されて離れる`,`back は電話という働きかけへの応答、away は場からの引き離しを表す`,`電話のかけ直しは call back、会議からの中座は be called away`],quiz:[{id:`q-callbackaway-1`,question:`空所に入る適切な語はどれですか。「I missed her call, so I will call her ( ) after lunch.」`,options:[`away`,`back`,`off`,`out`],correctAnswer:1,explanation:`折り返し電話するという意味なので call back。`},{id:`q-callbackaway-2`,question:`空所に入る適切な語はどれですか。「The doctor was called ( ) to deal with an emergency.（急患の対応で呼び出されて席を外した）」`,options:[`off`,`away`,`for`,`on`],correctAnswer:1,explanation:`呼び出されてその場を離れるという意味なので called away。`},{id:`q-callbackaway-3`,question:`be called away の意味として最も適切なものはどれですか。`,options:[`折り返し電話する`,`用事のために呼び出されてその場を離れる`,`電話を取り次ぐ`,`大声で呼ぶ`],correctAnswer:1,explanation:`be called away は緊急の用事などで中座することを表します。`},{id:`q-callbackaway-4`,question:`「彼女はあとで折り返すと言った」を最も自然に表す文はどれですか。`,options:[`She said she would call away later.`,`She said she would call back later.`,`She said she would call off later.`,`She said she would call on later.`],correctAnswer:1,explanation:`折り返し電話するという意味では call back が使われます。`},{id:`q-callbackaway-5`,question:`call back と call away の違いとして正しい説明はどれですか。`,options:[`両方とも同じ意味で置き換え可能`,`call back は電話に折り返し応じる、call away は用事で場を離れる`,`call back は場を離れる、call away は電話に応じる`,`意味の違いとは無関係`],correctAnswer:1,explanation:`電話の応答が call back、場からの引き離しが call away です。`}]},{id:`put-off-put-across`,title:`put off と put across`,chapter:5,hubId:`put`,description:`put off は「延期する・嫌にさせる」、put across は「（考えを）わかりやすく伝える」。同じ put でも向きがまったく違います。`,content:`## 遠ざけるか、伝え切るか
 
 put off と put across はどちらも「put＋前置詞」ですが、off が運ぶ「遠ざける」イメージと across が運ぶ「渡す」イメージが正反対の方向を向いています。
 
@@ -7777,7 +7777,7 @@ get along with（get on with もほぼ同義）は「（人と）友好的な関
 
 ### 使い分けの手がかり
 
-**get around の目的語は「問題・規則・場所・情報」など人以外**が中心です。**get along with の目的語は必ず「人」**で、resolve/circumvent に置換できる get around とは違い、have a good relationship with に置換できます。
+**get around の目的語は「問題・規則・場所・情報」など人以外**が中心です。**「仲良くする」の get along with の目的語は「人」**で（仕事などを目的語にすると「進み具合」を言い、How are you getting along with your work? のように使います）、resolve/circumvent に置換できる get around とは違い、have a good relationship with に置換できます。
 
 ### なぜ直訳で読み解けないか
 
@@ -7789,7 +7789,7 @@ around は「対象の周りを回り込む」イメージなので、get around
 
 ⚠️ \`The rumor got along quickly.\`（誤）。噂が広まったのは get **around**。get along with に「広まる」の意味はありません。
 
-🎯 覚え方：**around＝周りを回り込む（回避する・移動する・広まる）**、**along with＝相手と並んで進む（人とうまくやる）**。`,keyPoints:[`get around＝（問題・規則）を回避する／あちこち移動する／（情報が）広まる`,`get along with＝（人と）うまくやっていく。目的語は必ず人`,`get around の対象は問題・場所・情報など人以外が中心`,`around＝周りを回り込む、along with＝並んで一緒に進む、という前置詞イメージの違い`],quiz:[{id:`q-getaround-1`,question:`空所に入る適切な語はどれですか。「Clever lawyers sometimes find ways to get ( ) the regulations.」`,options:[`along with`,`around`,`through`,`over`],correctAnswer:1,explanation:`規則を回避するは get around。`},{id:`q-getaround-2`,question:`空所に入る適切な語はどれですか。「I’m glad to say I get ( ) my new roommate really well.」`,options:[`around`,`over`,`along with`,`through`],correctAnswer:2,explanation:`人とうまくやっていくは get along with。`},{id:`q-getaround-3`,question:`空所に入る適切な語はどれですか。「Word ( ) that the CEO was planning to resign.」`,options:[`got over`,`got through`,`got along`,`got around`],correctAnswer:3,explanation:`情報・噂が広まるは get around。`},{id:`q-getaround-4`,question:`get along with の言い換えとして最も適切なものはどれですか。`,options:[`have a good relationship with`,`avoid`,`circumvent`,`travel to`],correctAnswer:0,explanation:`get along with は人と良好な関係を持つという意味です。`},{id:`q-getaround-5`,question:`get around の目的語として自然でないものはどれですか。`,options:[`a strict rule`,`the city`,`the news`,`her coworker`],correctAnswer:3,explanation:`人が目的語になるのは get along with 側です。`}]},{id:`get-away-with-get-out-of`,title:`get away with と get out of`,chapter:5,hubId:`get`,description:`同じ get でも away with は「罰を逃れる」、out of は「義務を逃れる」。どちらも「逃れる」系だが、逃れる対象が違います。`,content:`## 罰を逃れるのか、義務を逃れるのか
+🎯 覚え方：**around＝周りを回り込む（回避する・移動する・広まる）**、**along with＝相手と並んで進む（人とうまくやる）**。`,keyPoints:[`get around＝（問題・規則）を回避する／あちこち移動する／（情報が）広まる`,`get along with＝（人と）うまくやっていく（仕事などには「進み具合」の意味）`,`get around の対象は問題・場所・情報など人以外が中心`,`around＝周りを回り込む、along with＝並んで一緒に進む、という前置詞イメージの違い`],quiz:[{id:`q-getaround-1`,question:`空所に入る適切な語はどれですか。「Clever lawyers sometimes find ways to get ( ) the regulations.」`,options:[`along with`,`around`,`through`,`over`],correctAnswer:1,explanation:`規則を回避するは get around。`},{id:`q-getaround-2`,question:`空所に入る適切な語はどれですか。「I’m glad to say I get ( ) my new roommate really well.」`,options:[`around`,`over`,`along with`,`through`],correctAnswer:2,explanation:`人とうまくやっていくは get along with。`},{id:`q-getaround-3`,question:`空所に入る適切な語はどれですか。「Word ( ) that the CEO was planning to resign.」`,options:[`got over`,`got through`,`got along`,`got around`],correctAnswer:3,explanation:`情報・噂が広まるは get around。`},{id:`q-getaround-4`,question:`get along with の言い換えとして最も適切なものはどれですか。`,options:[`have a good relationship with`,`avoid`,`circumvent`,`travel to`],correctAnswer:0,explanation:`get along with は人と良好な関係を持つという意味です。`},{id:`q-getaround-5`,question:`get around の目的語として自然でないものはどれですか。`,options:[`a strict rule`,`the city`,`the news`,`her coworker`],correctAnswer:3,explanation:`人が目的語になるのは get along with 側です。`}]},{id:`get-away-with-get-out-of`,title:`get away with と get out of`,chapter:5,hubId:`get`,description:`同じ get でも away with は「罰を逃れる」、out of は「義務を逃れる」。どちらも「逃れる」系だが、逃れる対象が違います。`,content:`## 罰を逃れるのか、義務を逃れるのか
 
 get away with と get out of はどちらも「うまく逃れる」という点で似ていますが、逃れる対象が異なります。この違いを整理すると混同を防げます。
 
@@ -7837,7 +7837,7 @@ get by は「十分でない資源（お金・時間・道具など）で、何�
 
 ### get down to の使い分け
 
-get down to は「それまで後回しにしていたことに、真剣に集中して取り組み始める」という意味で、"Before we get down to business, I'd like to thank you all for coming today." のように、会議の冒頭で本題に入る場面などで頻出します。get down to work（仕事に本腰を入れる）のように動名詞を伴うことも多い表現です。
+get down to は「それまで後回しにしていたことに、真剣に集中して取り組み始める」という意味で、"Before we get down to business, I'd like to thank you all for coming today." のように、会議の冒頭で本題に入る場面などで頻出します。get down to work（仕事に本腰を入れる）のように名詞が続くほか、get down to working のように動名詞も続けられます。
 
 ### なぜ直訳で読み解けないか
 
@@ -7880,7 +7880,7 @@ into は「内部へ突入する」イメージなので、run into は進行中
 
 ⚠️ \`We ran into the whole presentation before the meeting.\`（誤）。発表を通しで確認したのは run **through**。run into は一瞬の出来事に使い、通し練習のような継続的な動作には使いません。
 
-🎯 覚え方：**into＝不意に何かへ突入する（出会う・ぶつかる）**、**through＝最初から最後まで貫通する（通しで確認する・使い切る）**。`,keyPoints:[`run into＝偶然出会う／困難にぶつかる／衝突する（encounter unexpectedly）`,`run through＝一通り目を通す・練習する／性質が一貫して現れる／使い切る`,`run into は一瞬の不意の出来事、run through は始めから終わりまでの過程`,`into＝突入する、through＝貫通する、という前置詞イメージの違いが核`],quiz:[{id:`q-runinto-1`,question:`空所に入る適切な語はどれですか。「I ( ) an old friend from college at the airport yesterday.」`,options:[`ran through`,`ran into`,`ran around`,`ran along`],correctAnswer:1,explanation:`偶然出会ったのは run into。`},{id:`q-runinto-2`,question:`空所に入る適切な語はどれですか。「Let’s ( ) the main points one more time before the meeting.」`,options:[`run into`,`run through`,`run over`,`run out`],correctAnswer:1,explanation:`一通り確認するのは run through。`},{id:`q-runinto-3`,question:`空所に入る適切な語はどれですか。「The project ( ) serious funding problems last month.」`,options:[`ran through`,`ran along`,`ran into`,`ran around`],correctAnswer:2,explanation:`困難にぶつかったのは run into。`},{id:`q-runinto-4`,question:`run through の言い換えとして最も適切なものはどれですか。`,options:[`encounter unexpectedly`,`collide with`,`go over quickly`,`avoid`],correctAnswer:2,explanation:`run through は「一通り確認する」という意味です。`},{id:`q-runinto-5`,question:`run into と run through の違いとして正しいものはどれですか。`,options:[`into は不意の遭遇・衝突、through は始めから終わりまでの通過`,`両者に意味の違いはない`,`into は使い切る、through は出会う`,`into は練習する、through はぶつかる`],correctAnswer:0,explanation:`into は突入・衝突のイメージ、through は貫通・通過のイメージです。`}]},{id:`run-out-of-run-down`,title:`run out of と run down`,chapter:5,hubId:`run`,description:`run out of は「〜を使い果たす」、run down は「（電池等が）切れる・けなす・車でひく」。枯渇の主語が「人」か「物」かで文型が変わります。`,content:`## 使い果たすか、消耗・下落するか
+🎯 覚え方：**into＝不意に何かへ突入する（出会う・ぶつかる）**、**through＝最初から最後まで貫通する（通しで確認する・使い切る）**。`,keyPoints:[`run into＝偶然出会う／困難にぶつかる／衝突する（encounter unexpectedly）`,`run through＝一通り目を通す・練習する／性質が一貫して現れる／使い切る`,`run into は一瞬の不意の出来事、run through は始めから終わりまでの過程`,`into＝突入する、through＝貫通する、という前置詞イメージの違いが核`],quiz:[{id:`q-runinto-1`,question:`空所に入る適切な語はどれですか。「I ( ) an old friend from college at the airport yesterday.」`,options:[`ran through`,`ran into`,`ran around`,`ran along`],correctAnswer:1,explanation:`偶然出会ったのは run into。`},{id:`q-runinto-2`,question:`空所に入る適切な語はどれですか。「Let’s ( ) the main points one more time before the meeting.」`,options:[`run into`,`run through`,`run off`,`run out`],correctAnswer:1,explanation:`一通り確認するのは run through。`},{id:`q-runinto-3`,question:`空所に入る適切な語はどれですか。「The project ( ) serious funding problems last month.」`,options:[`ran through`,`ran along`,`ran into`,`ran around`],correctAnswer:2,explanation:`困難にぶつかったのは run into。`},{id:`q-runinto-4`,question:`run through の言い換えとして最も適切なものはどれですか。`,options:[`encounter unexpectedly`,`collide with`,`go over quickly`,`avoid`],correctAnswer:2,explanation:`run through は「一通り確認する」という意味です。`},{id:`q-runinto-5`,question:`run into と run through の違いとして正しいものはどれですか。`,options:[`into は不意の遭遇・衝突、through は始めから終わりまでの通過`,`両者に意味の違いはない`,`into は使い切る、through は出会う`,`into は練習する、through はぶつかる`],correctAnswer:0,explanation:`into は突入・衝突のイメージ、through は貫通・通過のイメージです。`}]},{id:`run-out-of-run-down`,title:`run out of と run down`,chapter:5,hubId:`run`,description:`run out of は「〜を使い果たす」、run down は「（電池等が）切れる・けなす・車でひく」。枯渇の主語が「人」か「物」かで文型が変わります。`,content:`## 使い果たすか、消耗・下落するか
 
 run out of と run down はどちらも「尽きる」に関わる意味を持ちますが、主語と文型が異なります。
 
@@ -8002,7 +8002,7 @@ out は「隠れていたものが外部に公然と現れる」イメージな�
 
 ⚠️ \`It turned into that he was right all along.\`（誤）。判明したのは turn **out**（it turned out that ...）。turn into は that節をとりません。
 
-🎯 覚え方：**out＝隠れていた結果が表に出る（判明する）**、**into＝別の状態の中へ入れ替わる（変身する）**。`,keyPoints:[`turn out＝〜だと判明する・結果として〜になる（it turned out that .../turn out to be ...）`,`turn into＝（別のものに）変化する・変身する`,`turn out は「結果が明らかになる」視点、turn into は「別の実体に置き換わる」視点`,`名詞形 turnout（来場者数・投票率）は turn out から派生`],quiz:[{id:`q-turnout-1`,question:`空所に入る適切な語はどれですか。「It later ( ) that the rumor was completely false.」`,options:[`turned into`,`turned out`,`turned up`,`turned down`],correctAnswer:1,explanation:`判明したのは turn out（it turned out that ...）。`},{id:`q-turnout-2`,question:`空所に入る適切な語はどれですか。「Water will ( ) ice if the temperature drops low enough.」`,options:[`turn out`,`turn into`,`turn up`,`turn down`],correctAnswer:1,explanation:`別の物質に変化するのは turn into。`},{id:`q-turnout-3`,question:`空所に入る適切な語はどれですか。「The trip we planned as a relaxing weekend ( ) a stressful ordeal.」`,options:[`turned out`,`turned into`,`turned up`,`turned down`],correctAnswer:1,explanation:`別の状況に変わり果てたのは turn into。`},{id:`q-turnout-4`,question:`「その計画は失敗だと判明した」を表す文はどれですか。`,options:[`The plan turned into a disaster.`,`The plan turned out to be a disaster.`,`The plan turned up a disaster.`,`The plan turned down a disaster.`],correctAnswer:1,explanation:`「〜だと判明した」は turn out to be。`},{id:`q-turnout-5`,question:`turn out と turn into の違いとして正しいものはどれですか。`,options:[`out＝結果が明らかになる、into＝別の実体に置き換わる`,`両者に意味の違いはない`,`out＝変身する、into＝判明する`,`into は that 節を伴うのが定型`],correctAnswer:0,explanation:`turn out は結果の判明、turn into は変身・変化を表します。`}]},{id:`turn-down-turn-up`,title:`turn down と turn up`,chapter:5,hubId:`turn`,description:`turn down は「断る・音量等を下げる」、turn up は「現れる・見つかる・音量等を上げる」。断るか現れるか、下げるか上げるかの2軸があります。`,content:`## 断るか現れるか、下げるか上げるか
+🎯 覚え方：**out＝隠れていた結果が表に出る（判明する）**、**into＝別の状態の中へ入れ替わる（変身する）**。`,keyPoints:[`turn out＝〜だと判明する・結果として〜になる（it turned out that .../turn out to be ...）`,`turn into＝（別のものに）変化する・変身する`,`turn out は「結果が明らかになる」視点、turn into は「別の実体に置き換わる」視点`,`名詞形 turnout（来場者数・投票率）は turn out から派生`],quiz:[{id:`q-turnout-1`,question:`空所に入る適切な語はどれですか。「It later ( ) that the rumor was completely false.」`,options:[`turned into`,`turned out`,`turned up`,`turned down`],correctAnswer:1,explanation:`判明したのは turn out（it turned out that ...）。`},{id:`q-turnout-2`,question:`空所に入る適切な語はどれですか。「Water will ( ) ice if the temperature drops low enough.」`,options:[`turn out`,`turn into`,`turn up`,`turn down`],correctAnswer:1,explanation:`別の物質に変化するのは turn into。`},{id:`q-turnout-3`,question:`空所に入る適切な語はどれですか。「The trip we planned as a relaxing weekend ( ) a stressful ordeal.」`,options:[`turned on`,`turned into`,`turned up`,`turned down`],correctAnswer:1,explanation:`別の状況に変わり果てたのは turn into。`},{id:`q-turnout-4`,question:`「その計画は失敗だと判明した」を表す文はどれですか。`,options:[`The plan turned into a disaster.`,`The plan turned out to be a disaster.`,`The plan turned up a disaster.`,`The plan turned down a disaster.`],correctAnswer:1,explanation:`「〜だと判明した」は turn out to be。`},{id:`q-turnout-5`,question:`turn out と turn into の違いとして正しいものはどれですか。`,options:[`out＝結果が明らかになる、into＝別の実体に置き換わる`,`両者に意味の違いはない`,`out＝変身する、into＝判明する`,`into は that 節を伴うのが定型`],correctAnswer:0,explanation:`turn out は結果の判明、turn into は変身・変化を表します。`}]},{id:`turn-down-turn-up`,title:`turn down と turn up`,chapter:5,hubId:`turn`,description:`turn down は「断る・音量等を下げる」、turn up は「現れる・見つかる・音量等を上げる」。断るか現れるか、下げるか上げるかの2軸があります。`,content:`## 断るか現れるか、下げるか上げるか
 
 turn down と turn up は音量調整の対義語としてだけでなく、それぞれ独立した比喩的な意味も持つ紛らわしい組み合わせです。
 
@@ -8033,7 +8033,7 @@ down は「下方に押し下げる」イメージなので、turn down は相�
 
 ⚠️ \`My lost wallet finally turned down in the sofa.\`（誤）。見つかったのは turn **up**。turn down に「見つかる」の意味はありません。
 
-🎯 覚え方：**down＝低い位置へ退ける（断る・音量を下げる）**、**up＝表に浮かび上がらせる（見つかる・現れる・音量を上げる）**。`,keyPoints:[`turn down＝（申し出等）を断る（reject）／音量・温度等を下げる（decrease）`,`turn up＝（なくしたものが）見つかる／（人が）現れる／音量・温度等を上げる（increase）`,`turn down と turn up は音量・温度の文脈では対義語`,`down＝低い位置へ退ける、up＝表に浮かび上がらせる、という前置詞イメージの違い`],quiz:[{id:`q-turndown-1`,question:`空所に入る適切な語はどれですか。「He politely ( ) the invitation to the gala.」`,options:[`turned up`,`turned down`,`turned into`,`turned out`],correctAnswer:1,explanation:`招待を断ったのは turn down。`},{id:`q-turndown-2`,question:`空所に入る適切な語はどれですか。「Don’t worry, your missing glove will probably ( ) somewhere.」`,options:[`turn down`,`turn up`,`turn into`,`turn out`],correctAnswer:1,explanation:`なくしたものが見つかるのは turn up。`},{id:`q-turndown-3`,question:`空所に入る適切な語はどれですか。「Could you ( ) the air conditioner? It’s freezing in here.」`,options:[`turn up`,`turn down`,`turn out`,`turn into`],correctAnswer:1,explanation:`温度・音量を下げるのは turn down。`},{id:`q-turndown-4`,question:`「彼女は会議に現れなかった」を表す文はどれですか。`,options:[`She never turned down for the meeting.`,`She never turned up for the meeting.`,`She never turned into the meeting.`,`She never turned out for the meeting.`],correctAnswer:1,explanation:`人が現れる・到着するは turn up。`},{id:`q-turndown-5`,question:`turn down と turn up が対義語になる文脈はどれですか。`,options:[`音量・温度の調整`,`判明する話`,`変身の話`,`人間関係の話`],correctAnswer:0,explanation:`音量や温度を上げる・下げるという文脈で、turn up と turn down は対義語になります。`}]},{id:`turn-on-turn-off`,title:`turn on と turn off`,chapter:5,hubId:`turn`,description:`同じ turn でも on は「電源を入れる・急に牙をむく」、off は「電源を切る・興味を失わせる」。スイッチのon/offだけでなく、人間関係や興味にも使われます。`,content:`## スイッチだけでなく、人の態度や興味にも使われる
+🎯 覚え方：**down＝低い位置へ退ける（断る・音量を下げる）**、**up＝表に浮かび上がらせる（見つかる・現れる・音量を上げる）**。`,keyPoints:[`turn down＝（申し出等）を断る（reject）／音量・温度等を下げる（decrease）`,`turn up＝（なくしたものが）見つかる／（人が）現れる／音量・温度等を上げる（increase）`,`turn down と turn up は音量・温度の文脈では対義語`,`down＝低い位置へ退ける、up＝表に浮かび上がらせる、という前置詞イメージの違い`],quiz:[{id:`q-turndown-1`,question:`空所に入る適切な語はどれですか。「He politely ( ) the invitation to the gala.」`,options:[`turned up`,`turned down`,`turned into`,`turned out`],correctAnswer:1,explanation:`招待を断ったのは turn down。`},{id:`q-turndown-2`,question:`空所に入る適切な語はどれですか。「Don’t worry, your missing glove will probably ( ) somewhere.」`,options:[`turn down`,`turn up`,`turn into`,`turn out`],correctAnswer:1,explanation:`なくしたものが見つかるのは turn up。`},{id:`q-turndown-3`,question:`空所に入る適切な語はどれですか。「Could you ( ) the heater? It’s boiling in here.（暑すぎるので暖房を弱めてもらえますか）」`,options:[`turn up`,`turn down`,`turn out`,`turn into`],correctAnswer:1,explanation:`温度・音量を下げるのは turn down。`},{id:`q-turndown-4`,question:`「彼女は会議に現れなかった」を表す文はどれですか。`,options:[`She never turned down for the meeting.`,`She never turned up for the meeting.`,`She never turned into the meeting.`,`She never turned out for the meeting.`],correctAnswer:1,explanation:`人が現れる・到着するは turn up。`},{id:`q-turndown-5`,question:`turn down と turn up が対義語になる文脈はどれですか。`,options:[`音量・温度の調整`,`判明する話`,`変身の話`,`人間関係の話`],correctAnswer:0,explanation:`音量や温度を上げる・下げるという文脈で、turn up と turn down は対義語になります。`}]},{id:`turn-on-turn-off`,title:`turn on と turn off`,chapter:5,hubId:`turn`,description:`同じ turn でも on は「電源を入れる・急に牙をむく」、off は「電源を切る・興味を失わせる」。スイッチのon/offだけでなく、人間関係や興味にも使われます。`,content:`## スイッチだけでなく、人の態度や興味にも使われる
 
 turn on と turn off は電気製品のスイッチ操作としてよく知られていますが、そこから人間関係や興味・関心にまで意味が広がる典型的な熟語ペアです。
 
@@ -8099,7 +8099,7 @@ hold off と hold out はどちらも「困難な状況で持ちこたえる」�
 
 | 熟語 | 中心の意味 | 典型的な使われ方 |
 | --- | --- | --- |
-| hold **off** | （決定・行動）を先延ばしにする／（雨や敵を）食い止める | hold off on a decision／hold off the rain, the enemy |
+| hold **off** | （決定・行動）を先延ばしにする／（敵などを）寄せ付けない／（雨が）降らずにいる | hold off on a decision／hold off the enemy／the rain held off |
 | hold **out** | 持ちこたえる・耐える／（手や希望を）差し出す | hold out against attackers／hold out hope |
 
 ### hold off の使い分け
@@ -8124,7 +8124,7 @@ off は「距離を保って接触を断つ」イメージなので、hold off �
 
 ⚠️ \`Let's hold out the meeting until Friday.\`（誤）。会議を先延ばしにするのは hold **off**（on）。hold out に「延期する」の意味はありません。
 
-🎯 覚え方：**off＝距離を置いて始めさせない（先延ばし・食い止める）**、**out＝限界まで手を伸ばして耐える（持ちこたえる・差し出す）**。`,keyPoints:[`hold off＝（決定・行動）を先延ばしにする／（雨・敵を）食い止める（postpone）`,`hold out＝持ちこたえる・耐える／（希望・手を）差し出す（endure/offer）`,`hold off は「まだ始めない・始まらせない」、hold out は「限界まで持ちこたえる」`,`off＝距離を置く、out＝外へ伸ばす、という前置詞イメージの違いが核`],quiz:[{id:`q-holdoff-1`,question:`空所に入る適切な語はどれですか。「We decided to ( ) on signing the contract until next week.」`,options:[`hold out`,`hold off`,`hold up`,`hold back`],correctAnswer:1,explanation:`決定を先延ばしにするのは hold off (on)。`},{id:`q-holdoff-2`,question:`空所に入る適切な語はどれですか。「The defenders managed to ( ) against the siege for months.」`,options:[`hold off`,`hold out`,`hold back`,`hold up`],correctAnswer:1,explanation:`持ちこたえたのは hold out。`},{id:`q-holdoff-3`,question:`空所に入る適切な語はどれですか。「Fortunately, the storm ( ) until after the outdoor wedding.」`,options:[`held out`,`held back`,`held off`,`held up`],correctAnswer:2,explanation:`嵐がまだ始まらなかったのは hold off。`},{id:`q-holdoff-4`,question:`hold out の言い換えとして最も適切なものはどれですか。`,options:[`postpone`,`endure`,`reject`,`reveal`],correctAnswer:1,explanation:`hold out は「持ちこたえる」（endure）の意味です。`},{id:`q-holdoff-5`,question:`hold off と hold out の違いとして正しいものはどれですか。`,options:[`off＝距離を置いて始めさせない、out＝限界まで持ちこたえる`,`両者に意味の違いはない`,`off＝希望を差し出す、out＝先延ばしにする`,`out は必ず物理的な動作にしか使わない`],correctAnswer:0,explanation:`hold off は先延ばし・阻止、hold out は持ちこたえる・差し出すという違いがあります。`}]},{id:`hold-up-hold-back`,title:`hold up と hold back`,chapter:5,hubId:`hold`,description:`hold up は「遅らせる・強盗する・持ちこたえる」、hold back は「進行を阻む・感情や情報を抑える」。多義の hold up と、抑制に特化した hold back の違いです。`,content:`## 多義の hold up と、抑制の hold back
+🎯 覚え方：**off＝距離を置いて始めさせない（先延ばし・食い止める）**、**out＝限界まで手を伸ばして耐える（持ちこたえる・差し出す）**。`,keyPoints:[`hold off＝（決定・行動）を先延ばしにする／（敵を）寄せ付けない／（雨が）降らずにいる`,`hold out＝持ちこたえる・耐える／（希望・手を）差し出す（endure/offer）`,`hold off は「まだ始めない・始まらせない」、hold out は「限界まで持ちこたえる」`,`off＝距離を置く、out＝外へ伸ばす、という前置詞イメージの違いが核`],quiz:[{id:`q-holdoff-1`,question:`空所に入る適切な語はどれですか。「We decided to ( ) on signing the contract until next week.」`,options:[`hold out`,`hold off`,`hold over`,`hold onto`],correctAnswer:1,explanation:`決定を先延ばしにするのは hold off (on)。`},{id:`q-holdoff-2`,question:`空所に入る適切な語はどれですか。「The defenders managed to ( ) against the siege for months.」`,options:[`hold off`,`hold out`,`hold back`,`hold up`],correctAnswer:1,explanation:`持ちこたえたのは hold out。`},{id:`q-holdoff-3`,question:`空所に入る適切な語はどれですか。「Fortunately, the storm ( ) until after the outdoor wedding.」`,options:[`held out`,`held back`,`held off`,`held up`],correctAnswer:2,explanation:`嵐がまだ始まらなかったのは hold off。`},{id:`q-holdoff-4`,question:`hold out の言い換えとして最も適切なものはどれですか。`,options:[`postpone`,`endure`,`reject`,`reveal`],correctAnswer:1,explanation:`hold out は「持ちこたえる」（endure）の意味です。`},{id:`q-holdoff-5`,question:`hold off と hold out の違いとして正しいものはどれですか。`,options:[`off＝距離を置いて始めさせない、out＝限界まで持ちこたえる`,`両者に意味の違いはない`,`off＝希望を差し出す、out＝先延ばしにする`,`out は必ず物理的な動作にしか使わない`],correctAnswer:0,explanation:`hold off は先延ばし・阻止、hold out は持ちこたえる・差し出すという違いがあります。`}]},{id:`hold-up-hold-back`,title:`hold up と hold back`,chapter:5,hubId:`hold`,description:`hold up は「遅らせる・強盗する・持ちこたえる」、hold back は「進行を阻む・感情や情報を抑える」。多義の hold up と、抑制に特化した hold back の違いです。`,content:`## 多義の hold up と、抑制の hold back
 
 hold up は文脈によって意味が大きく変わる多義語ですが、hold back は一貫して「抑える・押しとどめる」という意味に絞られます。
 
@@ -8185,7 +8185,7 @@ on は「今の状態に接触し続ける」イメージ、over は「本来の
 
 ⚠️ \`The committee decided to hold on the vote until next month.\`（誤・意図不明瞭）。採決を来月まで持ち越すなら hold **over**。hold on は「待つ・つかまる」の意味なので、決定を先送りする文脈では不自然です。
 
-🎯 覚え方：**on＝今の状態を保ち続ける（待つ・つかまる・耐える）**、**over＝期限の向こうへ持ち越す（延期する・上映延長する）**。`,keyPoints:[`hold on＝電話で待つ、しっかりつかまる、苦しい状況で持ちこたえる`,`hold over＝決定や案件をあとの時点まで延期する、好評の上映・公演を延長する`,`on は今の状態を保ち続けるイメージ、over は期限の向こうへ持ち越すイメージ`,`電話の保留は hold on、決定の先送りは hold over（混同しやすいので要注意）`],quiz:[{id:`q-holdon-1`,question:`空所に入る適切な語はどれですか。「Could you hold ( ) a moment while I get the file?」`,options:[`over`,`on`,`off`,`up`],correctAnswer:1,explanation:`電話や会話で待ってもらうという意味なので hold on。`},{id:`q-holdon-2`,question:`空所に入る適切な語はどれですか。「The final decision was held ( ) until the board could review it.」`,options:[`on`,`over`,`out`,`back`],correctAnswer:1,explanation:`決定を後の時点まで延期するという意味なので hold over。`},{id:`q-holdon-3`,question:`hold over の意味として最も適切なものはどれですか。`,options:[`しっかりつかまる`,`決定や上映をあとに持ち越す`,`電話で待つ`,`苦しい状況で耐える`],correctAnswer:1,explanation:`hold over は決定や興行を後の時点まで持ち越す意味です。`},{id:`q-holdon-4`,question:`「その映画は好評につき上映が延長された」を最も自然に表す文はどれですか。`,options:[`The film was held on for another week.`,`The film was held over for another week.`,`The film was held up for another week.`,`The film was held back for another week.`],correctAnswer:1,explanation:`上映期間を延長するという意味では hold over が使われます。`},{id:`q-holdon-5`,question:`hold on と hold over の違いとして正しい説明はどれですか。`,options:[`両方とも同じ意味で置き換え可能`,`hold on は今の状態を保ち続ける、hold over はあとの時点まで持ち越す`,`hold on はあとの時点まで持ち越す、hold over は今の状態を保ち続ける`,`意味の違いとは無関係`],correctAnswer:1,explanation:`今を保持するのが hold on、期限の先へ持ち越すのが hold over です。`}]},{id:`hold-together-hold-against`,title:`hold together と hold against`,chapter:5,hubId:`hold`,description:`同じ hold でも together は「バラバラにならず団結・一体を保つ」、against は「過去の過ちを理由に悪印象を持ち続ける」。まとまりを保つか、悪材料として握り続けるかの違いです。`,content:`## まとまりを保つのか、悪材料として握り続けるのか
+🎯 覚え方：**on＝今の状態を保ち続ける（待つ・つかまる・耐える）**、**over＝期限の向こうへ持ち越す（延期する・上映延長する）**。`,keyPoints:[`hold on＝電話で待つ、しっかりつかまる、苦しい状況で持ちこたえる`,`hold over＝決定や案件をあとの時点まで延期する、好評の上映・公演を延長する`,`on は今の状態を保ち続けるイメージ、over は期限の向こうへ持ち越すイメージ`,`電話の保留は hold on、決定の先送りは hold over（混同しやすいので要注意）`],quiz:[{id:`q-holdon-1`,question:`空所に入る適切な語はどれですか。「Could you hold ( ) a moment while I get the file?」`,options:[`over`,`on`,`off`,`up`],correctAnswer:1,explanation:`電話や会話で待ってもらうという意味なので hold on。`},{id:`q-holdon-2`,question:`空所に入る適切な語はどれですか。「The final decision was held ( ) until the board could review it.」`,options:[`on`,`over`,`out`,`together`],correctAnswer:1,explanation:`決定を後の時点まで延期するという意味なので hold over。`},{id:`q-holdon-3`,question:`hold over の意味として最も適切なものはどれですか。`,options:[`しっかりつかまる`,`決定や上映をあとに持ち越す`,`電話で待つ`,`苦しい状況で耐える`],correctAnswer:1,explanation:`hold over は決定や興行を後の時点まで持ち越す意味です。`},{id:`q-holdon-4`,question:`「その映画は好評につき上映が延長された」を最も自然に表す文はどれですか。`,options:[`The film was held on for another week.`,`The film was held over for another week.`,`The film was held up for another week.`,`The film was held back for another week.`],correctAnswer:1,explanation:`上映期間を延長するという意味では hold over が使われます。`},{id:`q-holdon-5`,question:`hold on と hold over の違いとして正しい説明はどれですか。`,options:[`両方とも同じ意味で置き換え可能`,`hold on は今の状態を保ち続ける、hold over はあとの時点まで持ち越す`,`hold on はあとの時点まで持ち越す、hold over は今の状態を保ち続ける`,`意味の違いとは無関係`],correctAnswer:1,explanation:`今を保持するのが hold on、期限の先へ持ち越すのが hold over です。`}]},{id:`hold-together-hold-against`,title:`hold together と hold against`,chapter:5,hubId:`hold`,description:`同じ hold でも together は「バラバラにならず団結・一体を保つ」、against は「過去の過ちを理由に悪印象を持ち続ける」。まとまりを保つか、悪材料として握り続けるかの違いです。`,content:`## まとまりを保つのか、悪材料として握り続けるのか
 
 hold together と hold against はどちらも「保持する」という hold の核から出ていますが、保持する対象が異なります。
 
