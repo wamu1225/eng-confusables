@@ -10619,7 +10619,7 @@ imply の名詞形は implication（含意・暗示）、infer の名詞形は i
 
 ### 語源から見た意志の向き
 
-refuse はラテン語 refundere（注ぎ戻す）に由来し、差し出されたものを「押し返す・受け取らない」というイメージがあるとされます。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。
+refuse は古フランス語を経て英語に入った語です。もとのラテン語は、refundere（注ぎ戻す）に結びつける説や、refutare（反駁する）と recusare（拒む）が混ざったとする説があり、はっきりしません。reject はラテン語 reicere（投げ返す）に由来し、いったん検討したうえで「投げ返す・退ける」という評価・選別のプロセスを経たニュアンスを持ちます。
 
 ### refuse は物にも人にも使える柔軟さがある
 
@@ -17435,7 +17435,7 @@ almost は almost never（めったに〜ない）・almost always（ほとん�
 
 ⚠️ \`Almost students in the class passed the final exam.\`（誤）。「ほとんどの学生」のように名詞を直接修飾するなら **most**。almost は副詞なので、名詞を直接修飾することはできません（almost all students なら可）。
 
-⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most に「もう少しで」の意味はありません（What I like most のように動詞にかかる most は「いちばん」という意味です）。`,
+⚠️ \`I most finished the report before the deadline, but a few sections are still missing.\`（誤）。「もう少しで・ほとんど」という副詞は **almost**。most はアメリカ英語の口語で most everyone（ほとんどみんな）のように almost に近い使い方をすることがありますが、この文のように動詞にかけて「もう少しで」の意味にすることは、ふつうしません（What I like most のように動詞にかかる most は「いちばん」という意味です）。`,
     keyPoints: [
       'almost＝副詞。名詞を直接修飾しない',
       '「ほとんどの〜」は most 〜 または almost all 〜',
@@ -20582,7 +20582,7 @@ back は「相手からの働きかけに対して、同じ経路を通って応
       {
         id: 'q-callbackaway-2',
         question: '空所に入る適切な語はどれですか。「The doctor was called ( ) to deal with an emergency.（急患の対応で呼び出されて席を外した）」',
-        options: ['off', 'away', 'for', 'on'],
+        options: ['off', 'away', 'for', 'of'],
         correctAnswer: 1,
         explanation: '呼び出されてその場を離れるという意味なので called away。',
       },
@@ -24633,7 +24633,7 @@ in は「内側へ」という方向だけを示すので、「押し入る」�
 
 ⚠️ \`Burglars broke into last night.\`（誤・文法不備）。目的語なしで「泥棒が押し入った」なら Burglars broke **in** last night。break into は目的語を必要とするので、対象を示さずには使えません。
 
-⚠️ \`She wanted to break in the advertising business.\`（誤）。広告業界に参入したいなら break **into** the advertising business。break in に「（業界に）参入する」の使い方はないので、break into を使います。
+⚠️ \`She wanted to break in the advertising business.\`（誤）。広告業界に参入したいなら break **into** the advertising business。break in にも breaking in as a reporter（記者として仕事を始める）のような言い方はありますが、このように業界を続けて「参入する」と言うときは break into を使います。
 
 🎯 覚え方：**押し入った先を言わないなら in**、**何に押し入るか・何を始めるかを言うなら into**。`,
     keyPoints: [
@@ -27038,7 +27038,7 @@ close down と close in on はどちらも close の比喩用法ですが、down
 
 ### close down の使い分け
 
-close down は「事業や施設が営業や活動をやめる」という意味で、"The factory closed down after decades of operation." のように使われます。イギリス英語ではテレビ・ラジオ局が「その日の放送を終了する」という意味でも使われます。一日の終わりに店を閉める close up と違い、**廃業や閉鎖**を指すことが多い表現です（closed down for the winter のような一時的な休業に使うこともあります）。
+close down は「事業や施設が営業や活動をやめる」という意味で、"The factory closed down after decades of operation." のように使われます。イギリス英語ではテレビ・ラジオ局が「その日の放送を終了する」という意味でも使われます。一日の終わりに店を閉める close up と違い、**廃業や閉鎖**を指すことが多い表現です。
 
 ### close in on の使い分け
 
@@ -30625,7 +30625,7 @@ down は「役職という一段高い場所から段差を下りる」イメー
       },
       {
         id: 'q-stepdown-2',
-        question: '空所に入る適切な語はどれですか。「A senior colleague had to ( ) to calm both sides when the negotiation turned hostile.」',
+        question: '空所に入る適切な語はどれですか。「A senior colleague had to ( ) to calm both sides when the negotiation turned hostile.（交渉が険悪になったので、先輩が仲裁に入らなければならなかった）」',
         options: ['step down', 'step up', 'step in', 'step on'],
         correctAnswer: 2,
         explanation: '仲裁に入ったのは step in。',
