@@ -12821,7 +12821,7 @@ pick out には、曲の音を一つずつたどって弾く、という使い�
 - She only picked at her lunch.（彼女は昼食を少しつついただけだった）
 - He kept picking at every tiny mistake I made.（彼は私の小さなミスをいちいち責め続けた）
 
-1つ目は、気が進まずにほんの少しだけ食べる様子です。2つ目の「あら探し」の意味は Merriam-Webster に載っている使い方です。
+1つ目は、気が進まずにほんの少しだけ食べる様子です。2つ目は「あら探し」の意味です。
 
 ### どちらを使うか
 
@@ -12887,7 +12887,7 @@ pick through は through の後ろに調べる対象を置きます。
 
 ### どちらを使うか
 
-目的語が**意見・作品・演技**で、言いたいのが**批判**なら pick apart です。目的語が**物の山**で、言いたいのが**探す・選び取る**なら pick through です。なお Cambridge に pick through はありますが pick apart の見出しは見当たらず、pick apart の意味は Merriam-Webster で確認できます。
+目的語が**意見・作品・演技**で、言いたいのが**批判**なら pick apart です。目的語が**物の山**で、言いたいのが**探す・選び取る**なら pick through です。
 
 ### 間違えやすい形
 
@@ -13485,8 +13485,6 @@ wear away は目的語をとる形と、とらない形の両方があります�
 
 - He has worn through the soles of his shoes.（彼は靴底に穴があくまで履いた）
 - I always wear through my socks at the heel.（いつも靴下のかかとに穴があく）
-
-wear through の意味は Merriam-Webster で確認できます。
 
 ### どちらを使うか
 
