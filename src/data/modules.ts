@@ -691,7 +691,7 @@ rest assured that ~（〜だから安心してください）という決まり�
 
 ⚠️ \`I ensure you that everything will be fine.\`（誤）。人を「安心させる・保証する」は **assure**（目的語は人）。ensure は事柄を確実にする語で、人を目的語にとる「安心させる」の意味では使いません。
 
-⚠️ \`We need to assure that the door is locked before leaving.\`（誤）。事柄を「確実にする」は **ensure**。assure は人を安心させる語なので、事実・状態を確実にする文脈には使えません。`,
+💡 事柄を「確実にする」は **ensure** がふつうです（We need to ensure that the door is locked before leaving.）。assure にも「確実にする」の語義を載せる辞書がありますが、中心は人を安心させる意味です。`,
     keyPoints: [
       'ensure＝事を確実にする',
       'assure＝人を安心させる（目的語は人）',
@@ -701,7 +701,7 @@ rest assured that ~（〜だから安心してください）という決まり�
       {
         id: 'q-ens-1',
         question: '空所に入る適切な語はどれですか。「Please ( ) that all windows are closed.（全部の窓が閉まっているのを確実に）」',
-        options: ['assure', 'assuring', 'ensure', 'assured'],
+        options: ['sure', 'assuring', 'ensure', 'assured'],
         correctAnswer: 2,
         explanation: '対象が「事柄」を確実にするので ensure。',
       },
@@ -17516,7 +17516,7 @@ customer は「習慣・関税」を意味するラテン語 custuma に由来�
 
 ⚠️ \`The law firm has thousands of loyal customers who return every month to buy legal services.\`（誤・不自然）。弁護士事務所のような専門サービスを継続的に依頼する人は **client**。customer は店で商品を買う客を表す語なので、専門家への依頼人を指すには合いません。
 
-⚠️ \`The convenience store thanked its clients for their support during the anniversary sale.\`（誤・不自然）。コンビニで買い物をする「客」は **customer**。client は専門的サービスを契約的に依頼する人を表す語なので、小売店の客には合いません。`,
+💡 コンビニで買い物をする「客」は **customer** と言うのがふつうです。client にも店の客を指す用法が辞書にありますが、専門的なサービスを依頼する人を指すのが中心です。`,
     keyPoints: [
       'customer＝商品・サービスを買う客（小売や飲食）',
       'client＝専門的サービスを依頼する人（法律・会計・広告など）',
@@ -17526,7 +17526,7 @@ customer は「習慣・関税」を意味するラテン語 custuma に由来�
       {
         id: 'q-client-1',
         question: '空所に入る適切な語はどれですか。「The café has many regular ( ).（そのカフェには常連客が多い）」',
-        options: ['clients', 'patients', 'passengers', 'customers'],
+        options: ['customs', 'patients', 'passengers', 'customers'],
         correctAnswer: 3,
         explanation: '店で買う客は customer です。',
       },
@@ -22910,7 +22910,7 @@ up は「バラバラなものを引き上げてひとまとまりにする」�
     quiz: [
       {
         id: 'q-makeupoff-1',
-        question: '空所に入る適切な語はどれですか。「They had a huge argument but made ( ) the next morning.」',
+        question: '空所に入る適切な語はどれですか。「They had a huge argument but made ( ) the next morning.」（二人は大げんかしたが、翌朝には仲直りした）',
         options: ['over', 'up', 'out', 'for'],
         correctAnswer: 1,
         explanation: '仲直りするという意味なので make up。',
@@ -24732,7 +24732,7 @@ across は「向こう側から視界を横切って入ってくる」イメー�
     quiz: [
       {
         id: 'q-comeacross-1',
-        question: '空所に入る適切な語はどれですか。「While sorting through old boxes, I ( ) my grandmother’s diary.」',
+        question: '空所に入る適切な語はどれですか。「While sorting through old boxes, I ( ) my grandmother’s diary.」（古い箱を整理していて、祖母の日記を偶然見つけた）',
         options: ['came up with', 'came across', 'came about', 'came out'],
         correctAnswer: 1,
         explanation: '偶然見つけたのは come across。',
@@ -26469,7 +26469,7 @@ out は「計算・思考の過程を経て答えを外へ導き出す」イメ�
       },
       {
         id: 'q-workout-2',
-        question: '空所に入る適切な語はどれですか。「She’s been ( ) her Spanish pronunciation for months now.」',
+        question: '空所に入る適切な語はどれですか。「She’s been ( ) her Spanish pronunciation for months now.」（彼女は何か月もスペイン語の発音の練習に取り組んでいる）',
         options: ['working out', 'working off', 'working on', 'working up'],
         correctAnswer: 2,
         explanation: '継続的に取り組んでいるのは work on。',
@@ -26902,7 +26902,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
       },
       {
         id: 'q-backout-2',
-        question: '空所に入る適切な語はどれですか。「Slowly, she ( ) the growling dog.」',
+        question: '空所に入る適切な語はどれですか。「Slowly, she ( ) the growling dog.」（うなる犬から、彼女はゆっくり後ずさりした）',
         options: ['backed out of', 'backed away from', 'backed up', 'backed away with'],
         correctAnswer: 1,
         explanation: '物理的に後ずさりしたのは back away from。',
@@ -27940,7 +27940,7 @@ in は「中へ入ってくる」動き、down は「下へ倒れる」動きを
       },
       {
         id: 'q-blowindown-2',
-        question: '空所に入る適切な語はどれですか。「The old fence was blown ( ) in last night\'s storm.」',
+        question: '空所に入る適切な語はどれですか。「The old fence was blown ( ) in last night\'s storm.」（古いフェンスは昨夜の嵐で吹き倒された）',
         options: ['through', 'down', 'up', 'off'],
         correctAnswer: 1,
         explanation: '強風で倒れるという意味なので blow down。',
@@ -28548,7 +28548,7 @@ through は「表面を突き抜けて奥まで見通す」イメージなので
       {
         id: 'q-seethrough-2',
         question: '空所に入る適切な語はどれですか。「Don’t worry about the catering — I’ll ( ) it.」',
-        options: ['see through', 'see off', 'see to', 'see out'],
+        options: ['see through', 'see off', 'see to', 'see up'],
         correctAnswer: 2,
         explanation: '手配を引き受けるのは see to。',
       },
@@ -30367,14 +30367,14 @@ out は「駐車スペースや合意の枠組みの外へ引き出る」イメ�
       {
         id: 'q-pullout-2',
         question: '空所に入る適切な語はどれですか。「She had to ( ) to answer an urgent phone call.」（急ぎの電話に出るため、車を道の端に寄せなければならなかった）',
-        options: ['pull out', 'pull off', 'pull over', 'pull through'],
+        options: ['pull out', 'pull apart', 'pull over', 'pull through'],
         correctAnswer: 2,
         explanation: '車を道端に寄せて止めたのは pull over。',
       },
       {
         id: 'q-pullout-3',
         question: '空所に入る適切な語はどれですか。「A car suddenly ( ) in front of us without signaling.」',
-        options: ['pulled apart', 'pulled out', 'pulled through', 'pulled off'],
+        options: ['pulled apart', 'pulled out', 'pulled through', 'pulled together'],
         correctAnswer: 1,
         explanation: '車線に出てきたのも pull out。',
       },
@@ -30884,7 +30884,7 @@ up は「情報が見つかって目の前に浮かび上がる」イメージ�
       },
       {
         id: 'q-lookup-2',
-        question: '空所に入る適切な語はどれですか。「Please look ( ) these documents and tell me if anything is missing.」',
+        question: '空所に入る適切な語はどれですか。「Please look ( ) these documents and tell me if anything is missing.」（この書類に目を通して、足りないものがあれば教えてください）',
         options: ['up', 'through', 'forward', 'ahead'],
         correctAnswer: 1,
         explanation: '書類を一通り見て確認するので look through。',
@@ -31046,7 +31046,7 @@ on は「身体や表面に接して載る」、away は「手元から離れて
       },
       {
         id: 'q-puton-2',
-        question: '空所に入る適切な語はどれですか。「Please put your clothes ( ) in the closet.」',
+        question: '空所に入る適切な語はどれですか。「Please put your clothes ( ) in the closet.」（服はクローゼットにしまってください）',
         options: ['on', 'away', 'by', 'out'],
         correctAnswer: 1,
         explanation: '服をクローゼットにしまうので put away。',
@@ -33316,7 +33316,7 @@ in は「内側に」なので、keep in は「中にとどめておく」です
       },
       {
         id: 'q-keepat-2',
-        question: `「The teacher ( ) the students in after school.」の空所に入る語はどれですか。`,
+        question: `「The teacher ( ) the students in after school.」（先生は放課後、生徒たちを居残りさせた）の空所に入る語はどれですか。`,
         options: ['kept', 'gave', 'took', 'put'],
         correctAnswer: 0,
         explanation: '居残りにさせたので kept in です。',
