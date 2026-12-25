@@ -3632,7 +3632,7 @@ a crash course（速習コース）は、短期間に詰め込んで学ぶ集中
 
 these colors clash（この色の組み合わせは合わない）のように、clash はファッションの世界で色や柄が調和しない状態にも使われます。意見の対立と同じく、「両立しないものがぶつかる」という核から生まれた用法です。
 
-crush には orange crush（オレンジスカッシュ＝果汁を搾った飲み物）のように、「搾る」という原義がそのまま残った食品名もあります。have a crush on someone（〜に片思いする）の「片思い」の意味は19世紀に広まった俗語で、この意味になった経緯ははっきりしていません。
+crush には orange crush（オレンジスカッシュ＝果汁を搾った飲み物）のように、「搾る」という原義がそのまま残った食品名もあります。have a crush on someone（〜に片思いする）の「片思い」の意味は19世紀にアメリカの俗語として現れたもので、この意味になった経緯ははっきりしていません。
 
 ### よくある誤用
 
@@ -22040,7 +22040,7 @@ off は「距離を保って接触を断つ」イメージなので、hold off �
     quiz: [
       {
         id: 'q-holdoff-1',
-        question: '空所に入る適切な語はどれですか。「We decided to ( ) on signing the contract until next week.」',
+        question: '空所に入る適切な語はどれですか。「We decided to ( ) on signing the contract until next week.（契約への署名は来週まで見合わせることにした）」',
         options: ['hold out', 'hold off', 'hold over', 'hold onto'],
         correctAnswer: 1,
         explanation: '決定を先延ばしにするのは hold off (on)。',
@@ -23695,7 +23695,7 @@ against は「相手と正面から向き合い、押し返す」イメージ、
       },
       {
         id: 'q-standagainstover-2',
-        question: '空所に入る適切な語はどれですか。「She hates it when her boss stands ( ) her while she works.」',
+        question: '空所に入る適切な語はどれですか。「She hates it when her boss stands ( ) her while she works.（彼女は仕事中に上司がそばで見張るのを嫌がる）」',
         options: ['against', 'over', 'for', 'up'],
         correctAnswer: 1,
         explanation: 'そばに立って監視するという意味なので stand over。',
@@ -24042,7 +24042,7 @@ into は「内部へ視線を入れて奥まで探る」イメージなので、
       },
       {
         id: 'q-lookinto-2',
-        question: '空所に入る適切な語はどれですか。「Could you quickly ( ) these numbers before the meeting starts? It’ll only take a minute.」',
+        question: '空所に入る適切な語はどれですか。「Could you quickly ( ) these numbers before the meeting starts? It’ll only take a minute.（会議の前にこの数字にざっと目を通してもらえますか。1分で済みます）」',
         options: ['look into', 'look over', 'look up to', 'look down on'],
         correctAnswer: 1,
         explanation: 'ざっと確認するのは look over。',
@@ -24401,7 +24401,7 @@ down は「構造が下方へ崩れ落ちる」イメージなので、break dow
       {
         id: 'q-breakdown-3',
         question: '空所に入る適切な語はどれですか。「Peace negotiations ( ) after both sides refused to compromise.」',
-        options: ['broke in', 'broke down', 'broke out', 'broke up'],
+        options: ['broke in', 'broke down', 'broke out', 'broke into'],
         correctAnswer: 1,
         explanation: '交渉が決裂したのは break down。',
       },
@@ -26462,7 +26462,7 @@ out は「計算・思考の過程を経て答えを外へ導き出す」イメ�
     quiz: [
       {
         id: 'q-workout-1',
-        question: '空所に入る適切な語はどれですか。「It took the team weeks to ( ) a viable solution.」',
+        question: '空所に入る適切な語はどれですか。「It took the team weeks to ( ) a viable solution.（実行可能な解決策を導き出すのに数週間かかった）」',
         options: ['work on', 'work out', 'work off', 'work in'],
         correctAnswer: 1,
         explanation: '解決策にたどり着いたのは work out。',
@@ -26563,7 +26563,7 @@ through は「入口から出口まで障害を貫通する」イメージなの
       },
       {
         id: 'q-workthrough-3',
-        question: '空所に入る適切な語はどれですか。「She spent all weekend ( ) a detailed marketing proposal.」',
+        question: '空所に入る適切な語はどれですか。「She spent all weekend ( ) a detailed marketing proposal.（彼女は週末ずっと、詳しいマーケティング企画書を練り上げていた）」',
         options: ['working off', 'working up', 'working in', 'working against'],
         correctAnswer: 1,
         explanation: '提案書を練り上げたのも work up。',
@@ -26895,7 +26895,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
     quiz: [
       {
         id: 'q-backout-1',
-        question: '空所に入る適切な語はどれですか。「The buyer ( ) the deal after discovering hidden damage.」',
+        question: '空所に入る適切な語はどれですか。「The buyer ( ) the deal after discovering hidden damage.（隠れた傷みが見つかり、買い手は取引から手を引いた）」',
         options: ['backed onto', 'backed out of', 'backed up', 'backed down'],
         correctAnswer: 1,
         explanation: '既に合意していた取引から手を引いたのは back out of。',
@@ -26909,7 +26909,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
       },
       {
         id: 'q-backout-3',
-        question: '空所に入る適切な語はどれですか。「The government appears to be ( ) its original tax proposal.」',
+        question: '空所に入る適切な語はどれですか。「The government appears to be ( ) its original tax proposal.（政府は当初の増税案から距離を置き始めているようだ）」',
         options: ['backing onto', 'backing away from', 'backing up', 'backing down'],
         correctAnswer: 1,
         explanation: 'まだ確定していない立場から距離を置くのは back away from。',
@@ -27162,7 +27162,7 @@ up は「隙間や傷口を詰めて閉じる」イメージなので、close up
       },
       {
         id: 'q-closeup-2',
-        question: '空所に入る適切な語はどれですか。「Authorities ( ) the beach after the oil spill.」',
+        question: '空所に入る適切な語はどれですか。「Authorities ( ) the beach after the oil spill.（油の流出を受け、当局は浜辺を立ち入り禁止にした）」',
         options: ['closed up', 'closed out', 'closed off', 'closed in on'],
         correctAnswer: 2,
         explanation: '立ち入り禁止にしたのは close off。',
@@ -27471,7 +27471,7 @@ count in と count off はどちらも count のあとに副詞が続く形で�
 | 熟語 | 中心の意味 | 典型的な文脈 |
 | --- | --- | --- |
 | count **in** | 参加者として数に入れる | a plan, an activity |
-| count **off** | 順に数え上げる・数えて分ける | soldiers counting off by twos, items on a list |
+| count **off** | 順に数え上げる・数えて分ける | soldiers counting off, items on a list |
 
 ### count in の使い分け
 
@@ -27479,7 +27479,7 @@ count in は「自分や誰かを、これから行う活動の参加者に含�
 
 ### count off の使い分け
 
-count off は「1, 2, 3…と順番に声に出して数える」という意味で、軍隊や集団行動で"The soldiers counted off by twos."（兵士たちは1、2、1、2と番号を唱えた）のように使われます。比喩的に、リストの項目を「1つずつ数え上げる・列挙する」（She counted off all the things she wanted to do.）という意味にも広がります。
+count off は「1, 2, 3…と順番に声に出して数える」という意味で、軍隊や集団行動で"The soldiers counted off from left to right."（兵士たちは左端から順に番号を唱えた）のように使われます。比喩的に、リストの項目を「1つずつ数え上げる・列挙する」（She counted off all the things she wanted to do.）という意味にも広がります。
 
 ### なぜ直訳で読み解けないか
 
@@ -29565,9 +29565,9 @@ off は「本体（その場）から離れて距離を取る」イメージな�
 
 ### よくある誤用
 
-⚠️ \`The farmer told the boys to clear away from his field.\`（誤）。「畑から出て行け」と人を追い払うなら clear **off** です。なお clear off は clear off the table（テーブルの上を片づける）のように、表面から物を取り除く意味でも使います。
+⚠️ \`The farmer told the boys to clear away from his field.\`（不自然）。「畑から出て行け」と人を追い払うなら、ふつうは clear **off** です。なお clear off は clear off the table（テーブルの上を片づける）のように、表面から物を取り除く意味でも使います。
 
-⚠️ \`The trespasser cleared away when the dog barked.\`（誤）。不法侵入者が立ち去ったのは clear **off**。clear away は物を対象にするのが基本です。
+⚠️ \`The trespasser cleared away when the dog barked.\`（不自然）。不法侵入者が立ち去ったなら、ふつうは clear **off**。clear away は物を対象にするのが基本です。
 
 🎯 覚え方：**off＝本体から離れて立ち去る（人が立ち去る）**、**away＝不要な物を取り除いて空間を作る（片付ける）**。`,
     keyPoints: [
@@ -29594,7 +29594,7 @@ off は「本体（その場）から離れて距離を取る」イメージな�
       {
         id: 'q-clearoff-3',
         question: '空所に入る適切な語はどれですか。「The suspect ( ) the moment he heard the sirens approaching.」',
-        options: ['cleared away', 'cleared up', 'cleared off', 'cleared with'],
+        options: ['cleared of', 'cleared up', 'cleared off', 'cleared with'],
         correctAnswer: 2,
         explanation: '慌てて立ち去ったのは clear off。',
       },
@@ -30798,7 +30798,7 @@ aside は「本流の脇へ身を引いて他者に道を譲る」イメージ�
       },
       {
         id: 'q-stepaside-2',
-        question: '空所に入る適切な語はどれですか。「I need to step ( ) for a moment to take this call.」',
+        question: '空所に入る適切な語はどれですか。「I need to step ( ) for a moment to take this call.（この電話に出るので、少し席を外します）」',
         options: ['up', 'out', 'down', 'in'],
         correctAnswer: 1,
         explanation: '少しの間その場を離れるという意味なので step out。',
@@ -32993,7 +32993,7 @@ back は「後ろへ」なので、stand back は「危険や人から離れて�
       {
         id: 'q-standup-2',
         question: `「Everyone, ( ) back from the fire!」の空所に入る語はどれですか。`,
-        options: ['stand', 'sit', 'take', 'put'],
+        options: ['stand', 'make', 'take', 'put'],
         correctAnswer: 0,
         explanation: '火から下がるので stand back です。',
       },
