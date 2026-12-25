@@ -715,7 +715,7 @@ rest assured that ~（〜だから安心してください）という決まり�
       {
         id: 'q-ens-3',
         question: '空所に入る適切な語はどれですか。「You should ( ) your house against fire.（火災に備えて家に保険をかけるべき）」',
-        options: ['ensure', 'assure', 'assure', 'insure'],
+        options: ['ensure', 'assure', 'reassure', 'insure'],
         correctAnswer: 3,
         explanation: '「保険をかける」は insure（insurance の in）。',
       },
@@ -4448,7 +4448,7 @@ piece は古フランス語 piece、俗ラテン語 *pettia を経て、ガリ�
       {
         id: 'q-peace-1',
         question: '空所に入る適切な語はどれですか。「I ate a ( ) of bread.（パンを一切れ食べた）」',
-        options: ['peace', 'peas', 'piece', 'peace'],
+        options: ['peace', 'peas', 'piece', 'pace'],
         correctAnswer: 2,
         explanation: '「一切れ」は piece。a piece of ~ の形です。',
       },
@@ -23249,27 +23249,27 @@ on は「対象に接触したまま先へ送る」イメージ、up は「差�
 
 ⚠️ \`She passed up the message to her colleague.\`（誤）。伝言を次の人に伝えるなら pass **on**。pass up は機会を逃す意味なので、情報伝達には使いません。
 
-⚠️ \`He passed on the chance to join the project.\`（誤・意図不明瞭）。せっかくの機会を断ったなら pass **up**。pass on だと「機会を誰かに譲った・伝えた」という別の意味に読めます。
+📖 pass on には「（申し出を）見送る・断る」という意味もあります（I'll pass on dessert.）。pass up は「逃すには惜しい機会を見送る」という含みで使うことが多い表現です。
 
 🎯 覚え方：**on＝受け取ったものを次へ送る（伝える・うつす）**、**up＝差し出されたものを手に取らない（機会を逃す・断る）**。`,
     keyPoints: [
-      'pass on＝情報・物・病気などを次の人に伝える・回す、死の婉曲表現としても使う',
+      'pass on＝情報・物・病気などを次の人に伝える・回す（死の婉曲表現や「見送る・断る」の意味もある）',
       'pass up＝機会や申し出を逃す・断る（chance, offer が典型的な目的語）',
       'on は受け取ったものを次へ送るイメージ、up は差し出されたものを受け取らないイメージ',
-      '伝言を伝えるのは pass on、チャンスを断るのは pass up（方向が逆）',
+      '伝言を伝えるのは pass on、惜しいチャンスを逃すのは pass up',
     ],
     quiz: [
       {
         id: 'q-passon-1',
         question: '空所に入る適切な語はどれですか。「Could you pass ( ) this message to the whole team?」',
-        options: ['up', 'on', 'off', 'out'],
+        options: ['up', 'on', 'off', 'for'],
         correctAnswer: 1,
         explanation: '伝言を次の人に伝えるという意味なので pass on。',
       },
       {
         id: 'q-passon-2',
         question: '空所に入る適切な語はどれですか。「He later regretted passing ( ) such a great opportunity.」',
-        options: ['on', 'up', 'for', 'away'],
+        options: ['out', 'up', 'for', 'away'],
         correctAnswer: 1,
         explanation: '機会を逃したという意味なので pass up。',
       },
@@ -23335,7 +23335,7 @@ around は「対象の周りをぐるりと回して全員に行き渡らせる�
 
 ⚠️ \`She was passed around for the manager position again.\`（誤）。昇進で見過ごされたなら was passed **over**。pass around は物や情報を回す意味なので、人事評価の見過ごしには使いません。
 
-⚠️ \`Could you pass this handout over to everyone?\`（誤・意図不明瞭）。資料を回覧してほしいなら pass this handout **around**。pass over は無視する・見過ごす意味なので、資料の回覧には不自然です。
+⚠️ \`The speaker passed around the sensitive topic.\`（誤）。話題に触れずに済ませたなら passed **over** the sensitive topic。pass around は物や情報を順に回すことです。なお pass 〜 over to 人 は「人に手渡す」の意味でも使います。
 
 🎯 覚え方：**around＝周りをぐるりと回して行き渡らせる（共有する）**、**over＝対象の上を素通りする（無視する・見過ごす）**。`,
     keyPoints: [
@@ -23369,7 +23369,7 @@ around は「対象の周りをぐるりと回して全員に行き渡らせる�
       {
         id: 'q-passaroundover-4',
         question: '「編集長はその原稿をスタッフに回してコメントをもらった」を最も自然に表す文はどれですか。',
-        options: ['The editor passed the copy over to get feedback.', 'The editor passed the copy around to get feedback.', 'The editor passed the copy up to get feedback.', 'The editor passed the copy on to get feedback.'],
+        options: ['The editor passed the copy by to get feedback.', 'The editor passed the copy around to get feedback.', 'The editor passed the copy up to get feedback.', 'The editor passed the copy off to get feedback.'],
         correctAnswer: 1,
         explanation: '順に回して共有するという意味では pass around が使われます。',
       },
@@ -23420,7 +23420,7 @@ for は「何かの代わりに、その象徴として立つ」イメージな�
 
 ### よくある誤用
 
-⚠️ \`I will stand by these values throughout my career.\`（不自然・意味は通じるが慣用は stand for が近い）。理念を象徴・支持する話は stand **for** がより自然です。
+⚠️ \`What does "UN" stand by?\`（誤）。略語が何を表すかは stand **for** です。なお stand by your values（自分の価値観を守り通す）は正しい言い方です。
 
 ⚠️ \`The doctors stood for the phone waiting for the call.\`（誤）。待機したのは stand **by**。stand for に「待機する」の意味はありません。
 
@@ -23531,7 +23531,7 @@ out は「背景から前方へ突出して立つ」イメージなので、stan
       {
         id: 'q-standout-3',
         question: '空所に入る適切な語はどれですか。「A true leader must be willing to ( ) unpopular causes.」',
-        options: ['stand out', 'stand by', 'stand up for', 'stand for himself'],
+        options: ['stand out', 'stand over', 'stand up for', 'stand in'],
         correctAnswer: 2,
         explanation: '不人気な主張を擁護するのは stand up for。',
       },
@@ -23588,7 +23588,7 @@ down は「地位から低い位置へ下がる」イメージ、in for は「�
 
 ### よくある誤用
 
-⚠️ \`She stood in for the committee chair last year.\`（誤・意図不明瞭）。自ら議長職を退いたなら stand **down** as the committee chair。stand in for は他人の代理をする意味なので、自分の辞任には使いません。
+⚠️ \`The chair stood in from his post last year.\`（誤）。自ら職を退いたなら stood **down** from his post。stand in (for) は他人の代理をする意味なので、自分の辞任には使いません。
 
 ⚠️ \`The vice president stood down for the president during his absence.\`（誤）。不在中の代理を務めたなら stand in **for**。stand down は退任の意味なので、代理を表すことはできません。
 
@@ -23696,7 +23696,7 @@ against は「相手と正面から向き合い、押し返す」イメージ、
       {
         id: 'q-standagainstover-2',
         question: '空所に入る適切な語はどれですか。「She hates it when her boss stands ( ) her while she works.」',
-        options: ['against', 'over', 'for', 'by'],
+        options: ['against', 'over', 'for', 'up'],
         correctAnswer: 1,
         explanation: 'そばに立って監視するという意味なので stand over。',
       },
@@ -23776,14 +23776,14 @@ out は「内部の着想を外部の現実として形にする」イメージ�
       {
         id: 'q-carryout-1',
         question: '空所に入る適切な語はどれですか。「The team will ( ) a series of safety inspections next week.」',
-        options: ['carry through', 'carry out', 'carry on', 'carry off'],
+        options: ['carry away', 'carry out', 'carry back', 'carry along'],
         correctAnswer: 1,
         explanation: '定例の点検を実行するのは carry out。',
       },
       {
         id: 'q-carryout-2',
         question: '空所に入る適切な語はどれですか。「Despite strong opposition, the mayor managed to ( ) the reform.」',
-        options: ['carry out', 'carry through', 'carry on', 'carry off'],
+        options: ['carry away', 'carry through', 'carry back', 'carry over'],
         correctAnswer: 1,
         explanation: '反対を押し切ってやり遂げたのは carry through。',
       },
@@ -23863,14 +23863,14 @@ on は「同じ状態のまま前へ持ち続ける」イメージなので、ca
       {
         id: 'q-carryon-1',
         question: '空所に入る適切な語はどれですか。「Please don’t stop on my account — ( ) with your work.」',
-        options: ['carry off', 'carry on', 'carry through', 'carry out'],
+        options: ['carry off', 'carry on', 'carry away', 'carry out'],
         correctAnswer: 1,
         explanation: '続けるよう促すのは carry on。',
       },
       {
         id: 'q-carryon-2',
         question: '空所に入る適切な語はどれですか。「Despite the technical difficulties, the actress ( ) the performance brilliantly.」',
-        options: ['carried on', 'carried out', 'carried off', 'carried through'],
+        options: ['carried away', 'carried over', 'carried off', 'carried back'],
         correctAnswer: 2,
         explanation: '難しい演技をやってのけたのは carry off。',
       },
@@ -24042,7 +24042,7 @@ into は「内部へ視線を入れて奥まで探る」イメージなので、
       },
       {
         id: 'q-lookinto-2',
-        question: '空所に入る適切な語はどれですか。「Could you quickly ( ) these numbers before the meeting starts?」',
+        question: '空所に入る適切な語はどれですか。「Could you quickly ( ) these numbers before the meeting starts? It’ll only take a minute.」',
         options: ['look into', 'look over', 'look up to', 'look down on'],
         correctAnswer: 1,
         explanation: 'ざっと確認するのは look over。',
@@ -24110,7 +24110,7 @@ up to は「高い位置にあるものを見上げる」イメージなので�
 
 ⚠️ \`She looks down on her mentor for guidance.\`（誤・意味が正反対）。手本として尊敬するのは look up **to**。look down on では「軽蔑している」という正反対の意味になってしまいます。
 
-⚠️ \`He looks up to people who cut in line.\`（不自然・文脈上ありえない）。列に割り込む人を軽視するのが自然な文脈なら look down **on**。
+⚠️ \`He looks down people who cut in line.\`（誤）。「見下す」は look down **on** で、on を落とせません。
 
 🎯 覚え方：**up to＝高い位置を見上げる（尊敬する）**、**down on＝低い位置を見下ろす（見下す）**。up/down の方向がそのまま評価の方向になります。`,
     keyPoints: [
@@ -24199,7 +24199,7 @@ after は「後ろについて見守る」イメージ、out for は「外側に
 
 ### よくある誤用
 
-⚠️ \`Could you look out for my dog while I'm on vacation?\`（誤・意図不明瞭）。継続的にペットの世話をしてほしいなら look **after**。look out for だと「犬に気をつけて（危険から守って）」という警戒のニュアンスが強くなり、日常的な世話の依頼としては不自然です。
+⚠️ \`Could you look my dog after while I'm on vacation?\`（誤）。look after は分けて使えないので、look **after** my dog の語順にします。
 
 ⚠️ \`You should look after pickpockets in this area.\`（誤）。スリを警戒するなら look out **for**。look after を使うと「スリの世話をする」という誤った意味になってしまいます。
 
@@ -24235,7 +24235,7 @@ after は「後ろについて見守る」イメージ、out for は「外側に
       {
         id: 'q-lookafter-4',
         question: '「兄はパーティーで弟のことを気にかけていた」を最も自然に表す文はどれですか。',
-        options: ['My brother looked after my younger brother at the party.', 'My brother looked out for my younger brother at the party.', 'My brother looked into my younger brother at the party.', 'My brother looked up to my younger brother at the party.'],
+        options: ['My brother looked out on my younger brother at the party.', 'My brother looked out for my younger brother at the party.', 'My brother looked into my younger brother at the party.', 'My brother looked up to my younger brother at the party.'],
         correctAnswer: 1,
         explanation: '危険がないよう気を配るという意味では look out for が自然です。',
       },
@@ -24401,7 +24401,7 @@ down は「構造が下方へ崩れ落ちる」イメージなので、break dow
       {
         id: 'q-breakdown-3',
         question: '空所に入る適切な語はどれですか。「Peace negotiations ( ) after both sides refused to compromise.」',
-        options: ['broke off', 'broke down', 'broke out', 'broke up'],
+        options: ['broke in', 'broke down', 'broke out', 'broke up'],
         correctAnswer: 1,
         explanation: '交渉が決裂したのは break down。',
       },
@@ -24481,7 +24481,7 @@ out は「内部に潜んでいたものが外部へ突発的に噴き出す」�
       {
         id: 'q-breakout-2',
         question: '空所に入る適切な語はどれですか。「After years of arguing, they finally decided to ( ).」',
-        options: ['break out', 'break up', 'break down', 'break off relations'],
+        options: ['break out', 'break up', 'break down', 'break in'],
         correctAnswer: 1,
         explanation: '恋人同士が別れたのは break up。',
       },
@@ -24605,21 +24605,21 @@ away は「本体から離れた場所へ」向かう方向、through は「障�
     chapter: 5,
     hubId: 'break',
     description: '同じ break でも in は「押し入る・新品を慣らす・口を挟む」、into は「不法侵入する・突然～し始める・新分野に参入する」。似た響きだが目的語の取り方が違います。',
-    content: `## 目的語を取らないか、取るかで意味の幅が変わる
+    content: `## 押し入る先を言うかどうかと、それぞれの比喩
 
-break in と break into はどちらも「force を使って中へ入る」イメージを共有していますが、break in は目的語を取らない自動詞的な使い方が中心で、break into はそこから比喩がさらに広がります。
+break in と break into はどちらも「力ずくで中へ入る」イメージを共有しています。「押し入る」の意味では、入る先を言わないなら break in、言うなら break into です。そこから先の比喩はそれぞれ違います。
 
 - **break in** … 泥棒が**押し入る**、靴などを**慣らす**、会話に**口を挟む**。
 - **break into** … 建物・車に**不法侵入する**、突然その動作を**し始める**、新しい市場・業界に**参入する**。
 
 | 熟語 | 中心の意味 | 典型的な目的語・文脈 |
 | --- | --- | --- |
-| break in | 押し入る（自動詞）／慣らす／口を挟む | burglars broke in（目的語なし）／ new shoes（慣らす） |
+| break in | 押し入る（目的語なし）／慣らす（目的語あり）／口を挟む | burglars broke in／ break in new shoes |
 | break into | 不法侵入する／突然し始める／参入する | a house, a car（侵入）／ a run, tears（突然～し始める）／ the market（参入） |
 
 ### break in の使い分け
 
-break in は「泥棒が力ずくで建物に押し入る」（The burglars broke in through the kitchen window.）という自動詞的な使い方が基本です。また「新しい靴や道具を使い込んで自分に馴染ませる」（I'm still breaking in this new pair of shoes.）、「人の会話に割り込む」という意味にも使われます。
+break in は「泥棒が力ずくで建物に押し入る」（The burglars broke in through the kitchen window.）という自動詞の使い方が基本です。また「新しい靴や道具を使い込んで自分に馴染ませる」（I'm still breaking in this new pair of shoes. のように、この意味では目的語をとります）、「人の会話に割り込む」という意味にも使われます。
 
 ### break into の使い分け
 
@@ -24627,19 +24627,19 @@ break into は「建物や車に力ずくで押し入る」（His apartment was 
 
 ### なぜ直訳で読み解けないか
 
-in は「内側へ入る」動作そのものに焦点があり目的語を必要としない自動詞的な使い方が中心、into は「特定の対象の内側へ」という到達点を明示するため目的語を伴います。break in は「押し入るという行為自体」を、break into は「何に押し入るか・何を突然始めるか」という対象を明確にする点が意味の違いになっています。
+in は「内側へ」という方向だけを示すので、「押し入る」の break in は入る先を言わずに使えます。into は「〜の内側へ」と到達点を示すので、あとに必ず対象が来ます。
 
 ### よくある誤用
 
 ⚠️ \`Burglars broke into last night.\`（誤・文法不備）。目的語なしで「泥棒が押し入った」なら Burglars broke **in** last night。break into は目的語を必要とするので、対象を示さずには使えません。
 
-⚠️ \`She wanted to break in the advertising business.\`（誤）。広告業界に参入したいなら break **into** the advertising business。break in は目的語を取らない自動詞的用法が基本なので、業界参入には break into を使います。
+⚠️ \`She wanted to break in the advertising business.\`（誤）。広告業界に参入したいなら break **into** the advertising business。break in に「（業界に）参入する」の使い方はないので、break into を使います。
 
-🎯 覚え方：**in＝押し入るという行為そのもの（目的語なし）**、**into＝何に押し入るか・何を始めるかを明示する（目的語を伴う）**。`,
+🎯 覚え方：**押し入った先を言わないなら in**、**何に押し入るか・何を始めるかを言うなら into**。`,
     keyPoints: [
-      'break in＝（自動詞的に）泥棒が押し入る、新品を慣らす、会話に口を挟む',
+      'break in＝泥棒が押し入る（目的語なし）、新品を慣らす（目的語あり）、会話に口を挟む',
       'break into＝建物・車に不法侵入する、突然～し始める（break into a run）、新市場・業界に参入する',
-      'break in は目的語を取らない行為そのもの、break into は目的語で対象を明示する',
+      '「押し入る」は、入る先を言わなければ break in、言えば break into',
       '業界参入や突然の動作開始には break into を使う（break in ではなく）',
     ],
     quiz: [
@@ -24666,22 +24666,22 @@ in は「内側へ入る」動作そのものに焦点があり目的語を必�
       },
       {
         id: 'q-breakinto-4',
-        question: 'break in の用法として正しいものはどれですか。',
-        options: ['break in the house', 'break in（目的語なし）', 'break in the market', 'break in the industry'],
+        question: '「（靴などを）慣らす」という意味の使い方として正しいものはどれですか。',
+        options: ['break into new shoes', 'break in new shoes', 'break new shoes into', 'break out new shoes'],
         correctAnswer: 1,
-        explanation: 'break in は目的語を取らない自動詞的な使い方が基本です。',
+        explanation: '「慣らす」は break in ＋ 目的語です（break them in の語順にもできます）。',
       },
       {
         id: 'q-breakinto-5',
         question: 'break in と break into の違いとして正しい説明はどれですか。',
         options: [
           '両方とも全く同じ意味で完全に置き換え可能',
-          'break in は目的語を取らない行為そのもの、break into は目的語で対象を明示する',
-          'break in は目的語を必要とし、break into は目的語を取らない',
-          '意味の違いとは無関係',
+          '「押し入る」では、break in は入る先を言わずに使え、break into は入る先が必要',
+          'break in は入る先が必要で、break into は入る先を言わない',
+          'break into は「靴を慣らす」の意味でも使う',
         ],
         correctAnswer: 1,
-        explanation: '目的語の有無が break in と break into の使い分けの鍵です。',
+        explanation: '入る先を言うかどうかで break in と break into を選びます。',
       },
     ],
   },
@@ -24797,7 +24797,7 @@ come by の1つ目の意味は「（入手しにくいものを）手に入れ�
 
 ### 使い分けの手がかり
 
-**come about は happen／occur に置換**でき、主語は必ず出来事・状況です。**come by は obtain／visit briefly に置換**でき、主語は必ず人です。「何が起こったか」を聞くなら about、「人が何を手に入れたか・どこに立ち寄ったか」を聞くなら by、と考えます。
+**come about は happen／occur に置換**でき、主語は必ず出来事・状況です。**come by は obtain／visit briefly に置換**でき、手に入れる側や立ち寄る側は人です。「何が起こったか」を聞くなら about、「人が何を手に入れたか・どこに立ち寄ったか」を聞くなら by、と考えます。
 
 ### なぜ直訳で読み解けないか
 
@@ -24812,7 +24812,7 @@ about は「周囲に生じ広がる」イメージなので、come about は出
 🎯 覚え方：**about＝出来事が周囲に生じる（起こる）**、**by＝人が脇を通りかかって得る（入手する・立ち寄る）**。`,
     keyPoints: [
       'come about＝（出来事が）起こる・生じる（happen/occur）。主語は必ず出来事',
-      'come by＝〜を入手する／立ち寄る（obtain/visit briefly）。主語は必ず人',
+      'come by＝〜を入手する／立ち寄る（obtain/visit briefly）。行為をするのは人',
       'come about は出来事の発生を述べる自動詞、come by は人の行動を述べる',
       'about＝周囲に生じる、by＝脇を通りかかる、という前置詞イメージの違い',
     ],
@@ -24919,10 +24919,10 @@ down with は「下方向へ、〜を伴って落ちていく」イメージで�
       },
       {
         id: 'q-comedown-3',
-        question: 'come down with の主語として自然でないものはどれですか。',
+        question: 'come down with の目的語として自然でないものはどれですか。',
         options: ['a fever', 'the flu', 'a cold', 'a new project'],
         correctAnswer: 3,
-        explanation: 'come down with は病気を表す語が主語・目的語になります。プロジェクトには使いません。',
+        explanation: 'come down with は病気を表す語を目的語にとります。プロジェクトには使いません。',
       },
       {
         id: 'q-comedown-4',
@@ -25066,7 +25066,7 @@ over は「対象の表面を上からなぞるように見渡す」イメージ
 
 ⚠️ \`She's going over a difficult time after the loss.\`（誤・意味の深さが合わない）。つらい経験をしているのは go **through**。go over だと単なる「見直し」になってしまいます。
 
-⚠️ \`Let's go through the main points quickly before we start.\`（不自然・「さっと」に through は重すぎる）。手短な確認なら go **over**。go through は詳細な精査を含意します。
+⚠️ \`The bill finally went over parliament.\`（誤）。法案が議会を通ったなら went **through** parliament。なお打ち合わせ前に要点をざっと確認する場合は go over のほか go through も使います。
 
 🎯 覚え方：**over＝表面をなぞって確認する（見直す・復習する）**、**through＝内部を通り抜ける（経験する・精査する・成立する）**。`,
     keyPoints: [
@@ -25079,7 +25079,7 @@ over は「対象の表面を上からなぞるように見渡す」イメージ
       {
         id: 'q-goover-1',
         question: '空所に入る適切な語はどれですか。「Let’s quickly ( ) the agenda before everyone arrives.」',
-        options: ['go through', 'go over', 'go without', 'go for'],
+        options: ['go under', 'go over', 'go without', 'go for'],
         correctAnswer: 1,
         explanation: 'さっと確認するのは go over。',
       },
@@ -25398,7 +25398,7 @@ keep up with は「相手の進度・変化に遅れずついていく」とい�
 
 ### keep off の使い分け
 
-keep off には複数の意味があります。1つは「（食べ物などを）控える」（The doctor told him to keep off fatty foods）。2つ目は「（話題に）触れない」（Let's keep off politics tonight）。3つ目は「（人や動物を）近づけない」（Keep off the grass. のような掲示表現が定番）です。
+keep off には複数の意味があります。1つは「（食べ物などを）控える」（The doctor told him to keep off fatty foods）。2つ目は「（話題に）触れない」（Let's keep off politics tonight）。3つ目は「（場所に）立ち入らない」（Keep off the grass.「芝生に入らないでください」という掲示が定番）です。
 
 ### 使い分けの手がかり
 
@@ -25497,7 +25497,7 @@ on は「同じ状態のまま前へ持ち続ける」イメージなので、ke
 
 ### よくある誤用
 
-⚠️ \`Please keep on the main topic during the discussion.\`（誤）。話題から逸れないよう求めるのは keep **to**。keep on はただの継続で、「枠を守る」意味を持ちません。
+⚠️ \`She always keeps on her promises.\`（誤）。約束を守るなら keeps **to** her promises。keep on は動作や状態を続けることで、「決めたことを守る」の意味はありません。
 
 ⚠️ \`He kept to complaining about the weather all day.\`（誤）。文句を言い続けたのは keep **on**（complaining）。keep to は動作の反復には使いません。
 
@@ -25929,7 +25929,7 @@ in は「内側へ入り込む・縮こまる」イメージで、日照時間�
 
 ### よくある誤用
 
-⚠️ \`The wedding day is drawing in.\`（誤・用法が不自然）。結婚式の日が近づいているなら draw **near**。draw in は日照時間が短くなる意味・人を巻き込む意味に限られ、一般的な出来事の接近には使いません。
+⚠️ \`The wedding day is drawing in.\`（誤・用法が不自然）。結婚式の日が近づいているなら draw **near**。draw in は日が短くなる・人を引き込む・（列車などが駅に）到着する、といった意味で、行事の日が近づくことには使いません。
 
 ⚠️ \`The nights are drawing near in autumn.\`（誤・用法が不自然）。秋に日が短くなる現象なら draw **in**。draw near は出来事や人が近づく意味なので、季節特有の日照変化の表現としては不自然です。
 
@@ -25937,7 +25937,7 @@ in は「内側へ入り込む・縮こまる」イメージで、日照時間�
     keyPoints: [
       'draw in＝秋冬が近づき日が短くなる（The evenings are drawing in.）、人を話や活動に巻き込む',
       'draw near＝行事・出来事・人などが時間的・空間的に近づく（幅広い対象に使える）',
-      'in は日照時間が縮むイメージに限定、near は一般的な「近づく」を表す',
+      '「近づく」の意味では、行事や試験の日には draw near を使う',
       '結婚式や試験が近づくのは draw near、秋が近づき日が短くなるのは draw in',
     ],
     quiz: [
@@ -25974,12 +25974,12 @@ in は「内側へ入り込む・縮こまる」イメージで、日照時間�
         question: 'draw in と draw near の違いとして正しい説明はどれですか。',
         options: [
           '両方とも全く同じ対象に使える',
-          'draw in は日照時間の変化・人を巻き込む意味に限定、draw near は幅広い対象の接近を表す',
-          'draw in は幅広い対象の接近、draw near は日照時間の変化に限定',
+          'draw in は日が短くなる・人を引き込む、draw near は行事や人が近づく',
+          'draw in は行事の日が近づく、draw near は日が短くなる',
           '意味の違いとは無関係',
         ],
         correctAnswer: 1,
-        explanation: 'draw in は季節・巻き込みに限定的、draw near は一般的な「近づく」を表します。',
+        explanation: '日が短くなる・人を引き込むのが draw in、行事や人が近づくのが draw near です。',
       },
     ],
   },
@@ -26104,7 +26104,7 @@ in は「抵抗の外殻を破って内側へ入り込む」イメージなの�
 
 ⚠️ \`Stone buildings gave in to glass towers over the century.\`（不自然）。世代交代を表すなら give way **to**。give in は人の意思的な服従に使われ、無生物の交代にはあまり使いません。
 
-⚠️ \`He gave way to her demands after a long argument.\`（成立するが微妙にずれる）。要求への服従を強調するなら give **in** to がより直接的です。give way to は「道を譲る」の含意が残ります。
+⚠️ \`He gave in her demands after a long argument.\`（誤）。要求を目的語にするなら gave **in to** her demands と to が必要です。なお gave way to her demands という言い方もできます。
 
 🎯 覚え方：**in＝抵抗を崩して内側へ入り込む（要求に屈する）**、**way to＝自分の通り道を譲る（道を譲る・取って代わられる）**。`,
     keyPoints: [
@@ -26117,7 +26117,7 @@ in は「抵抗の外殻を破って内側へ入り込む」イメージなの�
       {
         id: 'q-givein-1',
         question: '空所に入る適切な語はどれですか。「After weeks of pressure, the company finally ( ) to the union’s demands.」',
-        options: ['gave way', 'gave in', 'gave up', 'gave away'],
+        options: ['gave over', 'gave in', 'gave up', 'gave away'],
         correctAnswer: 1,
         explanation: '要求に屈したのは give in。',
       },
@@ -26277,20 +26277,20 @@ off は「物の表面から立ち上るように発する」イメージ、out 
 
 ⚠️ \`The volunteers gave off free water bottles to runners.\`（誤）。水を配ったなら give **out**。give off は匂いや熱などを発する意味なので、物を配る文脈には使いません。
 
-⚠️ \`The chemical gave out a strange smell.\`（誤・意図不明瞭）。化学物質が匂いを発したなら give **off**。give out は配る・尽きるの意味なので、匂いの発生源には使いません。
+⚠️ \`The old battery finally gave off.\`（誤）。電池が尽きたなら gave **out**。なお give out にも「（音や匂い・光などを）出す」の意味があり、匂いは give off でも give out でも表せます。
 
 🎯 覚え方：**off＝発生源から自然に立ち上る（匂い・熱・光を発する）**、**out＝内側の分を外へ出し切る（配る・尽きる・公表する）**。`,
     keyPoints: [
       'give off＝匂い・熱・光・ガスなどを発する（火や化学物質などが主語）',
       'give out＝大勢に配る、機械や体力が尽きる・止まる、情報が尽きる・公表される',
       'off は発生源から自然に立ち上るイメージ、out は持っている分を出し切るイメージ',
-      '物を配るのは give out、匂いや熱を発するのは give off（混同しやすいので要注意）',
+      '物を配る・尽きるのは give out、匂いや熱を発するのは主に give off',
     ],
     quiz: [
       {
         id: 'q-giveoff-1',
         question: '空所に入る適切な語はどれですか。「The burning wood gave ( ) a strong smell of smoke.」',
-        options: ['out', 'off', 'up', 'away'],
+        options: ['in', 'off', 'up', 'away'],
         correctAnswer: 1,
         explanation: '匂いを発するという意味なので give off。',
       },
@@ -26311,7 +26311,7 @@ off は「物の表面から立ち上るように発する」イメージ、out 
       {
         id: 'q-giveoff-4',
         question: '「マラソンの後、彼女の脚はついに限界を迎えた」を最も自然に表す文はどれですか。',
-        options: ['Her legs finally gave off after the marathon.', 'Her legs finally gave out after the marathon.', 'Her legs finally gave up after the marathon.', 'Her legs finally gave away after the marathon.'],
+        options: ['Her legs finally gave off after the marathon.', 'Her legs finally gave out after the marathon.', 'Her legs finally gave over after the marathon.', 'Her legs finally gave onto after the marathon.'],
         correctAnswer: 1,
         explanation: '体の一部が働かなくなるという意味では give out が使われます。',
       },
@@ -26357,7 +26357,7 @@ give onto something は「窓・扉・通路が、ある場所へ向けて開い
 
 ### なぜ直訳で読み解けないか
 
-over は「相手に行為を明け渡す＝やめさせる」というやや慣用的なイメージ、onto は「窓や扉の先が対象の上に接している」イメージを運びます。give over は「人に迷惑行為をやめるよう求める」口語表現、give onto は「建物の開口部が特定の場所へ通じている」という構造描写であり、主語が人か建物かという根本的な違いが意味の違いになっています。
+over は「やっていることを終わりにする」という慣用的な使い方、onto は「窓や扉の先が対象の上に接している」イメージを運びます。give over は「人に迷惑行為をやめるよう求める」口語表現、give onto は「建物の開口部が特定の場所へ通じている」という構造描写であり、主語が人か建物かという根本的な違いが意味の違いになっています。
 
 ### よくある誤用
 
@@ -26365,7 +26365,7 @@ over は「相手に行為を明け渡す＝やめさせる」というやや慣
 
 ⚠️ \`Give onto complaining, please!\`（誤）。文句を言うのをやめてほしいなら Give **over** complaining!。give onto は建物の位置関係を表す表現なので、人への要求には使えません。
 
-🎯 覚え方：**over＝迷惑な行為を相手に明け渡す＝やめさせる（人が主語）**、**onto＝開口部の先が対象に接している（建物が主語）**。`,
+🎯 覚え方：**over＝迷惑な行為はもう終わり（やめる・人が主語）**、**onto＝開口部の先が対象に接している（建物が主語）**。`,
     keyPoints: [
       'give over＝（英口語・命令形で）迷惑な行為をやめる（Give over complaining!）',
       'give onto＝窓・扉・通路がある場所に面している・通じている（建物の構造描写）',
@@ -26463,7 +26463,7 @@ out は「計算・思考の過程を経て答えを外へ導き出す」イメ�
       {
         id: 'q-workout-1',
         question: '空所に入る適切な語はどれですか。「It took the team weeks to ( ) a viable solution.」',
-        options: ['work on', 'work out', 'work through', 'work up'],
+        options: ['work on', 'work out', 'work off', 'work in'],
         correctAnswer: 1,
         explanation: '解決策にたどり着いたのは work out。',
       },
@@ -26550,7 +26550,7 @@ through は「入口から出口まで障害を貫通する」イメージなの
       {
         id: 'q-workthrough-1',
         question: '空所に入る適切な語はどれですか。「Therapy helped him ( ) his complicated feelings about the divorce.」',
-        options: ['work up', 'work through', 'work on', 'work out'],
+        options: ['work up', 'work through', 'work in', 'work at'],
         correctAnswer: 1,
         explanation: '複雑な感情を処理したのは work through。',
       },
@@ -26564,7 +26564,7 @@ through は「入口から出口まで障害を貫通する」イメージなの
       {
         id: 'q-workthrough-3',
         question: '空所に入る適切な語はどれですか。「She spent all weekend ( ) a detailed marketing proposal.」',
-        options: ['working through', 'working up', 'working on', 'working out'],
+        options: ['working off', 'working up', 'working in', 'working against'],
         correctAnswer: 1,
         explanation: '提案書を練り上げたのも work up。',
       },
@@ -26657,7 +26657,7 @@ off は「本体から切り離して外へ出す」イメージ、in は「別�
       {
         id: 'q-workoff-4',
         question: '「スピーチにもう少し冗談を盛り込んだら？」を最も自然に表す文はどれですか。',
-        options: ['Can\'t you work off a few more jokes into your speech?', 'Can\'t you work in a few more jokes into your speech?', 'Can\'t you work up a few more jokes into your speech?', 'Can\'t you work through a few more jokes into your speech?'],
+        options: ['Can\'t you work off a few more jokes?', 'Can\'t you work in a few more jokes?', 'Can\'t you work up a few more jokes?', 'Can\'t you work through a few more jokes?'],
         correctAnswer: 1,
         explanation: '要素を盛り込むという意味では work in が使われます。',
       },
@@ -26794,7 +26794,7 @@ up は「背後から押し上げて補強する」イメージなので、back 
 
 ### よくある誤用
 
-⚠️ \`He backed up his demand after the negotiation stalled.\`（誤・意味が逆）。要求を撤回したのは back **down**。back up だと逆に「要求を裏付けた」という意味になってしまいます。
+⚠️ \`The company backed down its controversial policy.\`（誤）。方針を引っ込めるなら backed down **from** (on) its policy と前置詞が必要です。back up を使うと「方針を支持した」という反対の意味になります。
 
 ⚠️ \`Remember to back down your work before the deadline.\`（誤）。データを保存するのは back **up**。back down にその意味はありません。
 
@@ -26881,7 +26881,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
 
 ### よくある誤用
 
-⚠️ \`She backed away from the contract just before signing.\`（成立するが弱い）。既に合意していた契約から抜けたことを明確にするなら back **out** of がより直接的です。
+⚠️ \`He backed out the deal at the last minute.\`（誤）。取引から手を引くなら backed out **of** the deal と of が必要です。
 
 ⚠️ \`He backed out from the barking dog.\`（誤・前置詞が不自然）。危険から後ずさりするのは back **away** from。back out of は具体的な約束・契約に使います。
 
@@ -26896,7 +26896,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
       {
         id: 'q-backout-1',
         question: '空所に入る適切な語はどれですか。「The buyer ( ) the deal after discovering hidden damage.」',
-        options: ['backed away from', 'backed out of', 'backed up', 'backed down'],
+        options: ['backed onto', 'backed out of', 'backed up', 'backed down'],
         correctAnswer: 1,
         explanation: '既に合意していた取引から手を引いたのは back out of。',
       },
@@ -26910,7 +26910,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
       {
         id: 'q-backout-3',
         question: '空所に入る適切な語はどれですか。「The government appears to be ( ) its original tax proposal.」',
-        options: ['backing out of', 'backing away from', 'backing up', 'backing down'],
+        options: ['backing onto', 'backing away from', 'backing up', 'backing down'],
         correctAnswer: 1,
         explanation: 'まだ確定していない立場から距離を置くのは back away from。',
       },
@@ -27003,7 +27003,7 @@ off は「圧力や接触を切り離して離れる」イメージ、onto は�
       {
         id: 'q-backoffonto-4',
         question: '「その犬がうなったので彼は後ずさりした」を最も自然に表す文はどれですか。',
-        options: ['He backed onto when the dog growled.', 'He backed off when the dog growled.', 'He backed out when the dog growled.', 'He backed up when the dog growled.'],
+        options: ['He backed onto when the dog growled.', 'He backed off when the dog growled.', 'He backed out when the dog growled.', 'He backed in when the dog growled.'],
         correctAnswer: 1,
         explanation: '物理的に後ずさりするという意味では back off が使われます。',
       },
@@ -27026,19 +27026,19 @@ off は「圧力や接触を切り離して離れる」イメージ、onto は�
     title: 'close down と close in on',
     chapter: 5,
     hubId: 'close',
-    description: 'close down は「（事業等が）永久に閉鎖する」、close in on は「〜に迫る・追い詰める」。完全に閉じるか、包囲を狭めるかの違いです。',
+    description: 'close down は「（事業などが）閉鎖する」、close in on は「〜に迫る・追い詰める」。完全に閉じるか、包囲を狭めるかの違いです。',
     content: `## 完全に閉じるか、包囲を狭めるか
 
 close down と close in on はどちらも close の比喩用法ですが、down の「シャッターを完全に下ろす」イメージと in on の「包囲網を狭める」イメージで、対象と結果が異なります。
 
 | 熟語 | 中心の意味 | 典型的な主語 |
 | --- | --- | --- |
-| close **down** | （事業・施設が）永久に閉鎖する | a factory, a shop, a TV station |
+| close **down** | （事業・施設が）閉鎖する | a factory, a shop, a TV station |
 | close **in on** | ～に迫る・追い詰める | hunters, police, deadline |
 
 ### close down の使い分け
 
-close down は「事業や施設が完全に、恒久的に営業を停止する」という意味で、"The factory closed down after decades of operation." のように使われます。イギリス英語ではテレビ・ラジオ局が「その日の放送を終了する」という意味でも使われます。close up（一時的な閉店）とは異なり、**再開の見込みがない終了**を表す点が特徴です。
+close down は「事業や施設が営業や活動をやめる」という意味で、"The factory closed down after decades of operation." のように使われます。イギリス英語ではテレビ・ラジオ局が「その日の放送を終了する」という意味でも使われます。一日の終わりに店を閉める close up と違い、**廃業や閉鎖**を指すことが多い表現です（closed down for the winter のような一時的な休業に使うこともあります）。
 
 ### close in on の使い分け
 
@@ -27046,11 +27046,11 @@ close in on は「包囲する側が対象との距離を徐々に詰めてい�
 
 ### 使い分けの手がかり
 
-**close down は cease operations permanently に置換**でき、主語は事業・施設です。**close in on は approach in order to catch／get closer to に置換**でき、主語は追跡する側の人・組織や、時間そのものです。「終わる」話か「迫る」話かで区別します。
+**close down は cease operations に置換**でき、主語は事業・施設です。**close in on は approach in order to catch／get closer to に置換**でき、主語は追跡する側の人・組織や、時間そのものです。「終わる」話か「迫る」話かで区別します。
 
 ### なぜ直訳で読み解けないか
 
-down は「シャッターを完全に下ろして二度と開けない」イメージなので、close down は事業や放送が恒久的に終わることを表します。in on は「対象を取り囲む輪を内側へ狭めていく」イメージなので、close in on は追跡や締め切りが対象との距離を詰めていく様子を表します。
+down は「シャッターを下ろす」イメージなので、close down は事業や放送が終わることを表します。in on は「対象を取り囲む輪を内側へ狭めていく」イメージなので、close in on は追跡や締め切りが対象との距離を詰めていく様子を表します。
 
 ### よくある誤用
 
@@ -27058,9 +27058,9 @@ down は「シャッターを完全に下ろして二度と開けない」イメ
 
 ⚠️ \`The old cinema closed in on last month.\`（誤・前置詞の欠落と誤用）。映画館が閉鎖したのは close **down**。close in on には対象語が必要です。
 
-🎯 覚え方：**down＝シャッターを完全に下ろす（永久閉鎖）**、**in on＝包囲網を狭める（迫る・追い詰める）**。`,
+🎯 覚え方：**down＝シャッターを下ろす（閉鎖）**、**in on＝包囲網を狭める（迫る・追い詰める）**。`,
     keyPoints: [
-      'close down＝（事業・施設が）永久に閉鎖する（cease operations permanently）',
+      'close down＝（事業・施設が）閉鎖する（cease operations）。廃業を指すことが多い',
       'close in on＝～に迫る・追い詰める（approach in order to catch）',
       'close down の主語は事業・施設、close in on の主語は追跡する側や時間',
       'down＝完全に閉じる、in on＝包囲を狭める、という前置詞イメージの違い',
@@ -27069,9 +27069,9 @@ down は「シャッターを完全に下ろして二度と開けない」イメ
       {
         id: 'q-closedown-1',
         question: '空所に入る適切な語はどれですか。「The old textile mill finally ( ) after 80 years in business.」',
-        options: ['closed in on', 'closed down', 'closed up', 'closed off'],
+        options: ['closed in on', 'closed down', 'closed on', 'closed off'],
         correctAnswer: 1,
-        explanation: '永久閉鎖したのは close down。',
+        explanation: '廃業・閉鎖したのは close down。',
       },
       {
         id: 'q-closedown-2',
@@ -27090,15 +27090,15 @@ down は「シャッターを完全に下ろして二度と開けない」イメ
       {
         id: 'q-closedown-4',
         question: 'close down の言い換えとして最も適切なものはどれですか。',
-        options: ['cease operations permanently', 'approach to catch', 'block access', 'shut temporarily'],
+        options: ['cease operations', 'approach to catch', 'block access', 'open for business'],
         correctAnswer: 0,
-        explanation: 'close down は恒久的な営業停止を意味します。',
+        explanation: 'close down は営業をやめる（閉鎖する）という意味です。',
       },
       {
         id: 'q-closedown-5',
         question: 'close down と close in on の違いとして正しいものはどれですか。',
         options: [
-          'down＝恒久的な閉鎖、in on＝包囲を狭めて迫る',
+          'down＝閉鎖、in on＝包囲を狭めて迫る',
           '両者に意味の違いはない',
           'down の方が「迫る」を意味する',
           'in on は事業の閉鎖に使う',
@@ -27125,7 +27125,7 @@ close up と close off はどちらも close の比喩用法ですが、up の�
 
 ### close up の使い分け
 
-close up の1つ目の意味は「（その日の営業を終えて）店を閉める」（The shop closes up at 6 p.m.）で、close down（恒久閉鎖）とは異なり**再開が前提**です。2つ目は「（傷口が）治癒してふさがる」（The wound closed up within a week）。3つ目は「（隊列などの）間隔を詰める」という意味もあります。
+close up の1つ目の意味は「（その日の営業を終えて）店を閉める」（The shop closes up at 6 p.m.）で、close down（閉鎖・廃業）とは違って、ふつうは**また開ける前提**です。2つ目は「（傷口が）治癒してふさがる」（The wound closed up within a week）。3つ目は「（隊列などの）間隔を詰める」という意味もあります。
 
 ### close off の使い分け
 
@@ -27163,7 +27163,7 @@ up は「隙間や傷口を詰めて閉じる」イメージなので、close up
       {
         id: 'q-closeup-2',
         question: '空所に入る適切な語はどれですか。「Authorities ( ) the beach after the oil spill.」',
-        options: ['closed up', 'closed down', 'closed off', 'closed in on'],
+        options: ['closed up', 'closed out', 'closed off', 'closed in on'],
         correctAnswer: 2,
         explanation: '立ち入り禁止にしたのは close off。',
       },
@@ -27177,7 +27177,7 @@ up は「隙間や傷口を詰めて閉じる」イメージなので、close up
       {
         id: 'q-closeup-4',
         question: 'close off の言い換えとして最も適切なものはどれですか。',
-        options: ['block access', 'shut temporarily', 'cease operations permanently', 'approach to catch'],
+        options: ['block access', 'shut temporarily', 'cease operations', 'approach to catch'],
         correctAnswer: 0,
         explanation: 'close off は「立ち入りを断つ」という意味です。',
       },
@@ -27185,13 +27185,13 @@ up は「隙間や傷口を詰めて閉じる」イメージなので、close up
         id: 'q-closeup-5',
         question: 'close up と close down の違いとして正しいものはどれですか。',
         options: [
-          'up＝再開前提の一時閉鎖、down＝恒久的な閉鎖',
+          'up＝その日の営業終了など一時的な閉店、down＝閉鎖・廃業',
           '両者に意味の違いはない',
-          'up の方が恒久的',
-          'down の方が一時的',
+          'up の方が廃業を表す',
+          'down の方が毎日の閉店を表す',
         ],
         correctAnswer: 0,
-        explanation: 'close up は一時的、close down は恒久的な閉鎖を表します。',
+        explanation: 'close up はその日の閉店などの一時的な閉鎖、close down は閉鎖・廃業を表すことが多い表現です。',
       },
     ],
   },
@@ -27314,7 +27314,7 @@ on は「相手の存在の上に自分の期待を積み重ねて置く」イ�
 
 ### よくある誤用
 
-⚠️ \`You can count me out on this project — I'll definitely help.\`（誤・意味が逆）。参加するなら count me **on** this... とはあまり言わず、通常は You can count on me. のように使う。count out は「参加しない」の意味になるため、協力の意思表示には count on を使う。
+⚠️ \`You can count me out on this project — I'll definitely help.\`（誤・意味が逆）。count me out は「私は抜きで」という意味です。協力するなら You can count **on** me. や Count me **in**. と言います。
 
 ⚠️ \`Please count on the change before handing it over.\`（誤）。お金を数えるのは count **out**。count on にお金を数える意味はありません。
 
@@ -27335,8 +27335,8 @@ on は「相手の存在の上に自分の期待を積み重ねて置く」イ�
       },
       {
         id: 'q-counton-2',
-        question: '空所に入る適切な語はどれですか。「If the trip involves camping in winter, you can ( ) me!」',
-        options: ['count on', 'count in', 'count out', 'count toward'],
+        question: '空所に入る適切な語はどれですか。「If the trip involves camping in winter, count me ( )! I can’t stand the cold.」',
+        options: ['in', 'on', 'out', 'off'],
         correctAnswer: 2,
         explanation: '参加しない意思を示すのは count me out。',
       },
@@ -27401,7 +27401,7 @@ toward は「目標に向かって近づいていく」イメージなので、c
 
 ### よくある誤用
 
-⚠️ \`His fluent English will count against him in the international role.\`（誤・意味が逆＝有利な要素のはず）。有利に働く要素は通常 count **toward**（あるいは work in his favor）と表現する。count against は不利な要素に使う。
+⚠️ \`His fluent English will count against him in the international role.\`（誤・意味が逆＝有利な要素のはず）。有利に働くなら count **in his favor** や work **in his favor** と言います。count against は不利な要素に使い、count toward は「合計の一部になる」という意味です。
 
 ⚠️ \`These extra hours count against your final grade.\`（意味が逆になりうる・要注意）。追加時間がプラスに加算されるなら count **toward**。against だと「マイナスに響く」という逆の意味になる。
 
@@ -27466,7 +27466,7 @@ toward は「目標に向かって近づいていく」イメージなので、c
 count in と count off はどちらも count のあとに副詞が続く形ですが、扱う対象が異なります。
 
 - **count in** … 人を仲間・参加者として**数に入れる**。
-- **count off** … 一定の間隔で**数え上げる**、人数を数えながら**分ける・脱落させる**。
+- **count off** … 一定の間隔で**数え上げる**、番号を唱えて**組に分ける**。
 
 | 熟語 | 中心の意味 | 典型的な文脈 |
 | --- | --- | --- |
@@ -27479,7 +27479,7 @@ count in は「自分や誰かを、これから行う活動の参加者に含�
 
 ### count off の使い分け
 
-count off は「1, 2, 3…と順番に声に出して数える」という意味で、軍隊や集団行動で"The soldiers counted off by twos."（2人ずつの組に分かれるよう番号を数えた）のように使われます。比喩的に、リストの項目を「1つずつ数え上げる・列挙する」（She counted off all the things she wanted to do.）という意味にも広がります。
+count off は「1, 2, 3…と順番に声に出して数える」という意味で、軍隊や集団行動で"The soldiers counted off by twos."（兵士たちは1、2、1、2と番号を唱えた）のように使われます。比喩的に、リストの項目を「1つずつ数え上げる・列挙する」（She counted off all the things she wanted to do.）という意味にも広がります。
 
 ### なぜ直訳で読み解けないか
 
@@ -27487,7 +27487,7 @@ in は「集団の内側へ加わる」イメージ、off は「一定の間隔�
 
 ### よくある誤用
 
-⚠️ \`The soldiers counted in by twos to form groups.\`（誤）。2人ずつ組を作るために番号を数えたなら count **off**。count in は参加者に含める意味なので、順番に数え上げる文脈には使いません。
+⚠️ \`The soldiers counted in by twos to form groups.\`（誤）。組分けのために番号を唱えたなら count **off**。count in は参加者に含める意味なので、順番に数え上げる文脈には使いません。
 
 ⚠️ \`If you're going to the party, count off me!\`（誤）。パーティーに参加したいという意思表示なら count **in**（Count me in!）。count off は数え上げる意味なので、この定型表現には使えません。
 
@@ -27731,7 +27731,7 @@ blow off と blow away はどちらも「吹く」の比喩ですが、off の�
 
 ### blow off の使い分け
 
-blow off は口語で「（約束していたことを）故意に果たさない、その場に現れない」という意味で、"He blew off our meeting without even calling." のように使われます。「（人からの誘いを）無視する・軽くあしらう」という意味でも使われ、恋愛関係の解消を指すこともあります。
+blow off は口語で「（約束していたことを）故意に果たさない、その場に現れない」という意味で、"He blew off our meeting without even calling." のように使われます。「（人や誘いを）無視する・軽くあしらう」という意味でも使われます。
 
 ### blow away の使い分け
 
@@ -27869,7 +27869,7 @@ out は「内側にあったものが一気に外へ出る」イメージ、thro
       {
         id: 'q-blowout-4',
         question: '「高速道路でタイヤがパンクした」を最も自然に表す文はどれですか。',
-        options: ['The tire blew through on the highway.', 'The tire blew out on the highway.', 'The tire blew off on the highway.', 'The tire blew up on the highway.'],
+        options: ['The tire blew through on the highway.', 'The tire blew out on the highway.', 'The tire blew off on the highway.', 'The tire blew over on the highway.'],
         correctAnswer: 1,
         explanation: 'タイヤが破裂するという意味では blow out が使われます。',
       },
@@ -27911,7 +27911,7 @@ blow in はくだけた言い方で、「誰かが前触れもなくひょっこ
 
 ### blow down の使い分け
 
-blow down は「強風が木や柵、看板などを倒す」という意味で、"The old fence was blown down in last night's storm." のように受け身でよく使われます。倒れる対象は常に物で、人には使いません。
+blow down は「強風が木や柵、看板などを倒す」という意味で、"The old fence was blown down in last night's storm." のように受け身でよく使われます。倒れるものとしては木・柵・看板などが典型です。
 
 ### なぜ直訳で読み解けないか
 
@@ -28006,7 +28006,7 @@ off は「本体から切り離して接続を断つ」イメージなので、c
 
 ### よくある誤用
 
-⚠️ \`He decided to cut off sugar completely from his diet.\`（成立するが cut off だと「唐突に断つ」ニュアンスが強い）。**徐々に減らす**という含みなら cut down **on**。cut off はより唐突・完全な遮断を示唆します。
+⚠️ \`He decided to cut off sugar from his diet.\`（不自然）。食事から砂糖を抜くなら cut **out** sugar、量を減らすなら cut down **on** sugar です。cut off は供給や接続を断つときに使います。
 
 ⚠️ \`The company cut down on the electricity supply to the building.\`（誤・意味が弱い）。電力供給を完全に止めたのは cut **off**。cut down on だと「少し減らした」程度の意味になってしまいます。
 
@@ -28027,10 +28027,10 @@ off は「本体から切り離して接続を断つ」イメージなので、c
       },
       {
         id: 'q-cutoff-2',
-        question: '空所に入る適切な語はどれですか。「My doctor told me to ( ) caffeine gradually, not all at once.」',
+        question: '空所に入る適切な語はどれですか。「My doctor said I don’t have to give up caffeine completely, but I should ( ) it.」',
         options: ['cut off', 'cut down on', 'cut out', 'cut in'],
         correctAnswer: 1,
-        explanation: '徐々に減らすのは cut down on。',
+        explanation: 'ゼロにせず量を減らすのは cut down on。it を目的語にするときは cut down on it の語順です。',
       },
       {
         id: 'q-cutoff-3',
@@ -28354,7 +28354,7 @@ in は「個々の空欄・穴を埋める」イメージなので、fill in は
 
 ⚠️ \`Can you fill out me on the meeting I missed?\`（誤）。情報を補うのは fill **in**（fill me in）。fill out にこの用法はありません。
 
-⚠️ \`Please fill in this application form entirely.\`（成立するが米語では fill out がより自然）。書類全体の記入は米語では fill **out** が好まれます（fill in も間違いではない）。
+⚠️ \`Please fill in me on the details.\`（誤）。代名詞は間に入れて fill **me in** on the details とします。なお申込書の記入は fill in も fill out も正しい表現です。
 
 🎯 覚え方：**in＝個別の空欄・情報の穴を埋める（fill me in）**、**out＝書類全体の輪郭を埋め尽くす（米語で書類記入）**。`,
     keyPoints: [
@@ -28374,7 +28374,7 @@ in は「個々の空欄・穴を埋める」イメージなので、fill in は
       {
         id: 'q-fillin-2',
         question: '空所に入る適切な語はどれですか。「Please ( ) this visa application form in full before submitting.」',
-        options: ['fill in for', 'fill up', 'fill out', 'fill in for'],
+        options: ['fill in for', 'fill up', 'fill out', 'fill over'],
         correctAnswer: 2,
         explanation: '書類全体への記入は米語で fill out が好まれます。',
       },
@@ -28439,7 +28439,7 @@ up は「容器の底から上端まで満たす」イメージなので、fill 
 
 ### よくある誤用
 
-⚠️ \`Can you fill up for me tomorrow? I have a doctor's appointment.\`（誤・forが抜けている）。代理を頼むのは fill **in for**。fill up に「代理を務める」の意味はありません。
+⚠️ \`Can you fill up for me tomorrow? I have a doctor's appointment.\`（誤）。代理を頼むのは fill **in** for（up ではなく in）。fill up に「代理を務める」の意味はありません。
 
 ⚠️ \`The stadium filled in quickly before the concert started.\`（誤）。会場がいっぱいになったのは fill **up**。fill in はこの文脈では使いません。
 
@@ -28701,7 +28701,7 @@ out は「終わりの地点まで一緒に出て行く」イメージ、in は�
 
 ⚠️ \`We stayed up all night to see out the New Year.\`（誤・意図不明瞭）。新年を祝って迎えたなら see **in** the New Year。see out は見送る・やり過ごす意味なので、新年を迎える祝賀のニュアンスには使いません（「今年を見送る」という意味であれば see out the year は成立します）。
 
-⚠️ \`Let me see you in to the door.\`（誤）。客を戸口まで見送るなら see **out**（see you out）。see in は新年など特定の到来を迎える意味に限られ、人を送り出す場面には使いません。
+⚠️ \`Let me see you in to the door.\`（誤）。客を戸口まで見送るなら see **out**（see you out）。see in に人を送り出す使い方はありません。
 
 🎯 覚え方：**out＝終わりの地点まで付き添う（見送る・やり過ごす）**、**in＝新しい始まりを迎え入れる（新年を迎える）**。`,
     keyPoints: [
@@ -28801,7 +28801,7 @@ over は「対象を表裏じっくりなぞって検討する」イメージな
       {
         id: 'q-thinkover-1',
         question: '空所に入る適切な語はどれですか。「I’ll need a few days to ( ) your job offer before deciding.」',
-        options: ['think up', 'think over', 'think back', 'think through'],
+        options: ['think up', 'think over', 'think back', 'think ahead'],
         correctAnswer: 1,
         explanation: '申し出をよく考えるのは think over。',
       },
@@ -28815,7 +28815,7 @@ over は「対象を表裏じっくりなぞって検討する」イメージな
       {
         id: 'q-thinkover-3',
         question: '空所に入る適切な語はどれですか。「Take some time to ( ) my proposal — there’s no rush.」',
-        options: ['think up', 'think over', 'think back on', 'think through'],
+        options: ['think up', 'think over', 'think back on', 'think ahead'],
         correctAnswer: 1,
         explanation: '提案を吟味するのも think over。',
       },
@@ -28888,7 +28888,7 @@ through は「入口から出口まで筋道を辿って考え抜く」イメー
       {
         id: 'q-thinkthrough-1',
         question: '空所に入る適切な語はどれですか。「Before quitting your job, you should really ( ) the financial consequences.」',
-        options: ['think back', 'think through', 'think up', 'think over quickly'],
+        options: ['think back', 'think through', 'think up', 'think aloud'],
         correctAnswer: 1,
         explanation: '結果を体系的に考え抜くのは think through。',
       },
@@ -28981,7 +28981,7 @@ of は「対象について頭の中に浮かぶ・関わる」イメージ、ou
       {
         id: 'q-thinkofout-2',
         question: '空所に入る適切な語はどれですか。「Their marketing plan was very carefully thought ( ).」',
-        options: ['of', 'out', 'back', 'over'],
+        options: ['of', 'out', 'back', 'aloud'],
         correctAnswer: 1,
         explanation: '細部まで考え抜かれたという意味なので thought out。',
       },
@@ -29116,7 +29116,7 @@ fall back on と fall through はどちらも「落ちる」の比喩ですが�
 
 ### fall back on の使い分け
 
-fall back on は「他に手段がなくなったときに、蓄えていたものや慣れ親しんだ方法に頼る」という意味で、"When the primary funding fell through, the charity had to fall back on private donations." のように使われます。受動態にはしません。
+fall back on は「他に手段がなくなったときに、蓄えていたものや慣れ親しんだ方法に頼る」という意味で、"When the primary funding fell through, the charity had to fall back on private donations." のように使われます。
 
 ### fall through の使い分け
 
@@ -29138,7 +29138,7 @@ back on は「前方の足場を失った人物が背後の安全網の上に倒
 
 🎯 覚え方：**back on＝後方の支えに倒れ込む（頼る）**、**through＝床を突き抜けて落ちる（失敗に終わる）**。`,
     keyPoints: [
-      'fall back on＝（最後の手段）に頼る（resort to）。主語は人・組織、受動態にしない',
+      'fall back on＝（最後の手段）に頼る（resort to）。主語は人・組織',
       'fall through＝（計画・取引等が）失敗に終わる（fail/collapse）。主語は必ず事象',
       'fall back on の主語は人、fall through の主語は計画・取引という文法的な違いで判別できる',
       'back on＝支えに倒れ込む、through＝床を突き抜けて落ちる、という前置詞イメージの違い',
@@ -29174,7 +29174,7 @@ back on は「前方の足場を失った人物が背後の安全網の上に倒
       },
       {
         id: 'q-fallback-5',
-        question: 'fall back on と fall through の違いとして正しいものはどれですか. ',
+        question: 'fall back on と fall through の違いとして正しいものはどれですか。',
         options: [
           '主語が人か事象かで判別できる',
           '両者に意味の違いはない',
@@ -29480,7 +29480,7 @@ up は「完全に良い状態まで持ち上げる」イメージなので、cl
 
 ⚠️ \`I hope the weather clears out by the weekend.\`（誤）。天候がよくなるのは clear **up**。clear out に天候の意味はありません。
 
-⚠️ \`We need to clear up the entire garage this weekend.\`（成立するがニュアンスが弱い）。不要品を徹底的に処分するなら clear **out** の方が「空にする」ニュアンスが強く出ます。
+⚠️ \`He grabbed the cash and cleared up.\`（誤）。さっさと立ち去ったなら cleared **out** です。clear up に「立ち去る」の意味はありません。
 
 🎯 覚え方：**up＝良い状態まで持ち上げる（晴れる・治る・解消する）**、**out＝中身を全て外へ出す（空にする・立ち去る）**。`,
     keyPoints: [
@@ -29499,8 +29499,8 @@ up は「完全に良い状態まで持ち上げる」イメージなので、cl
       },
       {
         id: 'q-clearup-2',
-        question: '空所に入る適切な語はどれですか。「We finally ( ) the old boxes in the attic last weekend.」',
-        options: ['cleared up', 'cleared away', 'cleared out', 'cleared off'],
+        question: '空所に入る適切な語はどれですか。「We finally ( ) all the old junk in the attic and threw it away.」',
+        options: ['cleared with', 'cleared of', 'cleared out', 'cleared in'],
         correctAnswer: 2,
         explanation: '不要品を処分して空にしたのは clear out。',
       },
@@ -29565,7 +29565,7 @@ off は「本体（その場）から離れて距離を取る」イメージな�
 
 ### よくある誤用
 
-⚠️ \`Please clear off the dishes after dinner.\`（誤・意味が変わる）。食器を片付けるのは clear **away**（またはclear the dishes away）。clear off は基本的に人が立ち去る意味で使われます。
+⚠️ \`The farmer told the boys to clear away from his field.\`（誤）。「畑から出て行け」と人を追い払うなら clear **off** です。なお clear off は clear off the table（テーブルの上を片づける）のように、表面から物を取り除く意味でも使います。
 
 ⚠️ \`The trespasser cleared away when the dog barked.\`（誤）。不法侵入者が立ち去ったのは clear **off**。clear away は物を対象にするのが基本です。
 
@@ -29580,21 +29580,21 @@ off は「本体（その場）から離れて距離を取る」イメージな�
       {
         id: 'q-clearoff-1',
         question: '空所に入る適切な語はどれですか。「"( )!" the farmer shouted at the trespassers.」',
-        options: ['Clear away', 'Clear up', 'Clear off', 'Clear out for'],
+        options: ['Clear away', 'Clear up', 'Clear off', 'Clear with'],
         correctAnswer: 2,
         explanation: '立ち去れという命令は Clear off!。',
       },
       {
         id: 'q-clearoff-2',
         question: '空所に入る適切な語はどれですか。「Could you help me ( ) the plates before we watch the movie?」',
-        options: ['clear off', 'clear away', 'clear up', 'clear out'],
+        options: ['clear of', 'clear away', 'clear with', 'clear in'],
         correctAnswer: 1,
         explanation: '食器を片付けるのは clear away。',
       },
       {
         id: 'q-clearoff-3',
         question: '空所に入る適切な語はどれですか。「The suspect ( ) the moment he heard the sirens approaching.」',
-        options: ['cleared away', 'cleared up', 'cleared off', 'cleared out completely'],
+        options: ['cleared away', 'cleared up', 'cleared off', 'cleared with'],
         correctAnswer: 2,
         explanation: '慌てて立ち去ったのは clear off。',
       },
@@ -29947,7 +29947,7 @@ back は「元いた場所より後ろの位置へ」向かう方向、away は�
       {
         id: 'q-dropback-4',
         question: '「その家の裏の土地は急に傾斜している」を最も自然に表す文はどれですか。',
-        options: ['The land drops back sharply behind the house.', 'The land drops away sharply behind the house.', 'The land drops off sharply behind the house.', 'The land drops out sharply behind the house.'],
+        options: ['The land drops back sharply behind the house.', 'The land drops away sharply behind the house.', 'The land drops in sharply behind the house.', 'The land drops out sharply behind the house.'],
         correctAnswer: 1,
         explanation: '地面が傾斜するという意味では drop away が使われます。',
       },
@@ -30087,7 +30087,7 @@ up は「組織図の先頭・上位に立つ」イメージなので、head up 
 
 ⚠️ \`He heads out the sales department.\`（誤）。部門を率いるのは head **up**。head out は「率いる」の意味を持たず、単純な出発を表します。
 
-⚠️ \`We're heading up to the party tonight.\`（成立するが意味が変わる）。パーティーへ出発するなら head **out**。head up はここでは「率いる」の意味になり文脈が不自然です（ただし物理的に「上へ向かう」の意味で使われることもあり文脈依存）。
+⚠️ \`She heads up to a team of ten engineers.\`（誤）。「率いる」の head up は目的語を直接とるので heads up a team とします。heading up to the party のように to を付けると「〜へ向かう」の意味になります。
 
 🎯 覚え方：**up＝組織の先頭に立つ（率いる）**、**out＝その場を出て向かう（出発する）**。`,
     keyPoints: [
@@ -30173,7 +30173,7 @@ back は「出発点という過去の位置へ戻る」イメージ、down は�
 
 ⚠️ \`Share prices headed back sharply after the scandal.\`（誤・意図不明瞭）。株価が下落したなら headed **down**。head back は元の場所へ戻る意味なので、価格の下落には使いません。
 
-⚠️ \`It's getting dark, so we should head down now.\`（誤・意図不明瞭）。帰宅を提案するなら head **back** now。head down は南へ向かう・値下がりする意味なので、帰路につく提案にはやや不自然です。
+⚠️ \`It's getting dark, so we should head back to home.\`（誤）。home は副詞なので to を付けず、head **back home**（または head home）とします。
 
 🎯 覚え方：**back＝出発点という過去の位置へ戻る（引き返す）**、**down＝地図やグラフの下方向へ進む（南下する・値下がりする）**。`,
     keyPoints: [
@@ -30192,7 +30192,7 @@ back は「出発点という過去の位置へ戻る」イメージ、down は�
       },
       {
         id: 'q-headbackdown-2',
-        question: '空所に入る適切な語はどれですか。「The currency headed ( ) sharply after the announcement.」',
+        question: '空所に入る適切な語はどれですか。「The currency headed ( ) sharply after the bad news, losing 5% of its value.」',
         options: ['back', 'down', 'up', 'out'],
         correctAnswer: 1,
         explanation: '通貨の価値が下落するという意味なので head down。',
@@ -30206,10 +30206,10 @@ back は「出発点という過去の位置へ戻る」イメージ、down は�
       },
       {
         id: 'q-headbackdown-4',
-        question: '「今週末は海岸のほうへ向かう予定だ」を最も自然に表す文はどれですか。',
-        options: ['We are heading back to the coast this weekend.', 'We are heading down to the coast this weekend.', 'We are heading up to the coast this weekend.', 'We are heading off to the coast this weekend.'],
+        question: '「その知らせを受けて株価は下がっていった」を最も自然に表す文はどれですか。',
+        options: ['Share prices headed back after the news.', 'Share prices headed down after the news.', 'Share prices headed up after the news.', 'Share prices headed out after the news.'],
         correctAnswer: 1,
-        explanation: '南や特定方向へ向かうという意味では head down が使われます。',
+        explanation: '価格が下がっていくという意味では head down が使われます。',
       },
       {
         id: 'q-headbackdown-5',
@@ -30619,21 +30619,21 @@ down は「役職という一段高い場所から段差を下りる」イメー
       {
         id: 'q-stepdown-1',
         question: '空所に入る適切な語はどれですか。「After 15 years as chairman, he decided to ( ).」',
-        options: ['step in', 'step down', 'step up', 'step back'],
+        options: ['step in', 'step down', 'step up', 'step on'],
         correctAnswer: 1,
         explanation: '辞任したのは step down。',
       },
       {
         id: 'q-stepdown-2',
-        question: '空所に入る適切な語はどれですか。「A senior colleague had to ( ) when the negotiation turned hostile.」',
-        options: ['step down', 'step up', 'step in', 'step back'],
+        question: '空所に入る適切な語はどれですか。「A senior colleague had to ( ) to calm both sides when the negotiation turned hostile.」',
+        options: ['step down', 'step up', 'step in', 'step on'],
         correctAnswer: 2,
         explanation: '仲裁に入ったのは step in。',
       },
       {
         id: 'q-stepdown-3',
         question: '空所に入る適切な語はどれですか。「The coach will ( ) at the end of this season to make way for a younger manager.」',
-        options: ['step in', 'step up', 'step down', 'step back'],
+        options: ['step in', 'step up', 'step down', 'step on'],
         correctAnswer: 2,
         explanation: '後任に道を譲って退任するのも step down。',
       },
@@ -30706,7 +30706,7 @@ up は「一段高い場所へ自ら踏み出す」イメージなので、step 
       {
         id: 'q-stepup-1',
         question: '空所に入る適切な語はどれですか。「When the manager quit unexpectedly, she ( ) to lead the team.」',
-        options: ['stepped back', 'stepped in', 'stepped up', 'stepped down'],
+        options: ['stepped back', 'stepped on', 'stepped up', 'stepped down'],
         correctAnswer: 2,
         explanation: '進んで責任を引き受けたのは step up。',
       },
@@ -30792,14 +30792,14 @@ aside は「本流の脇へ身を引いて他者に道を譲る」イメージ�
       {
         id: 'q-stepaside-1',
         question: '空所に入る適切な語はどれですか。「The CEO decided to step ( ) in favor of a younger successor.」',
-        options: ['out', 'aside', 'up', 'back'],
+        options: ['out', 'aside', 'up', 'in'],
         correctAnswer: 1,
         explanation: '後任に道を譲って退くという意味なので step aside。',
       },
       {
         id: 'q-stepaside-2',
         question: '空所に入る適切な語はどれですか。「I need to step ( ) for a moment to take this call.」',
-        options: ['aside', 'out', 'down', 'in'],
+        options: ['up', 'out', 'down', 'in'],
         correctAnswer: 1,
         explanation: '少しの間その場を離れるという意味なので step out。',
       },
@@ -30813,7 +30813,7 @@ aside は「本流の脇へ身を引いて他者に道を譲る」イメージ�
       {
         id: 'q-stepaside-4',
         question: '「彼女は新鮮な空気を吸いに少し外に出た」を最も自然に表す文はどれですか。',
-        options: ['She stepped aside to get some fresh air.', 'She stepped out to get some fresh air.', 'She stepped up to get some fresh air.', 'She stepped down to get some fresh air.'],
+        options: ['She stepped in to get some fresh air.', 'She stepped out to get some fresh air.', 'She stepped up to get some fresh air.', 'She stepped down to get some fresh air.'],
         correctAnswer: 1,
         explanation: '短時間その場を離れるという意味では step out が使われます。',
       },
@@ -30966,7 +30966,7 @@ up は「自分の手元・生活の中に引き上げて取り込む」、out �
       {
         id: 'q-takeup-2',
         question: '空所に入る適切な語はどれですか。「He took ( ) a loan to buy a house.」',
-        options: ['up', 'out', 'in', 'on'],
+        options: ['up', 'out', 'in', 'off'],
         correctAnswer: 1,
         explanation: 'ローンを組む（契約する）は take out a loan。',
       },
@@ -31835,7 +31835,7 @@ out は「外へ」、down は「下へ」と向きを示しますが、明か�
 
 ### よくある誤用
 
-⚠️ \`The lights went down in the whole town.\`（誤）。明かりが消えるのは go **out**（停電）。go down は「下がる」「止まる」の熟語です。
+⚠️ \`The lights went down in the whole town.\`（不自然）。停電で町の明かりが消えたなら went **out**。the lights went down は、劇場などで照明が落とされる場面の言い方です。
 
 ⚠️ \`Prices went out last year.\`（誤）。物価が下がるのは go **down**。
 
@@ -32161,7 +32161,7 @@ get across は「渡る」という直訳でも通じることがありますが
 
 ### よくある誤用
 
-⚠️ \`I couldn't get across my idea to him.\` は不自然に響きます。伝える内容は **get my idea across to him** のように、目的語を get と across のあいだに置くのが自然です。
+⚠️ \`I couldn't get across it to him.\`（誤）。代名詞は間に置いて get **it** across to him とします。名詞なら get my idea across も get across my idea も使えます。
 
 ⚠️ \`What are you getting across?\`（誤）。「何が言いたいの？」は **What are you getting at?** です。
 
@@ -32170,7 +32170,7 @@ get across は「渡る」という直訳でも通じることがありますが
       'get across＝（考えが）伝わる・伝える（get a point across）',
       'get at＝（物・情報に）届く。What are you getting at? は「何が言いたいの？」',
       '伝達なら across、到達・核心なら at',
-      'get across は伝える内容を目的語に置く（get my idea across）',
+      '代名詞は間に置く（get it across）',
     ],
     quiz: [
       {
@@ -32487,7 +32487,7 @@ go after は「追う」と覚えれば足りますが、go by は「通り過�
 
 ⚠️ \`Two weeks went after.\`（誤）。時が過ぎるのは **went by**。
 
-⚠️ \`You shouldn't go by the thief.\`（誤）。追いかけるなら **go after the thief**。
+⚠️ \`The police went by the thief for several blocks.\`（誤）。何ブロックも追いかけたなら **went after** the thief。go by は脇を通り過ぎることです。
 
 🎯 判断の手順：**追い求める→go after**、**通り過ぎる・時が過ぎる・従う→go by**。`,
     keyPoints: [
@@ -32500,7 +32500,7 @@ go after は「追う」と覚えれば足りますが、go by は「通り過�
       {
         id: 'q-goafter-1',
         question: `「The police ( ) after the robber.」の空所に入る適切な語はどれですか。`,
-        options: ['went', 'came', 'made', 'kept'],
+        options: ['went', 'put', 'held', 'turned'],
         correctAnswer: 0,
         explanation: '「追いかけた」は went after です。',
       },
@@ -32669,7 +32669,7 @@ set は「置く」ですが、ここでは「ある状態に置かれる」「�
       {
         id: 'q-setin-2',
         question: `「The workers ( ) to work as soon as the boss left.」の空所に入る適切な語はどれですか。`,
-        options: ['set', 'took', 'hung', 'got'],
+        options: ['set', 'put', 'hung', 'cut'],
         correctAnswer: 0,
         explanation: '人が取りかかるので set to work です。',
       },
@@ -32993,7 +32993,7 @@ back は「後ろへ」なので、stand back は「危険や人から離れて�
       {
         id: 'q-standup-2',
         question: `「Everyone, ( ) back from the fire!」の空所に入る語はどれですか。`,
-        options: ['stand', 'sit', 'take', 'go'],
+        options: ['stand', 'sit', 'take', 'put'],
         correctAnswer: 0,
         explanation: '火から下がるので stand back です。',
       },
@@ -33044,7 +33044,7 @@ down は「下へ」なので、fall down は「上から下へ落ちる」で�
 
 ### fall over の使い分け
 
-over は「ひっくり返って」を表し、fall over は「立っていたものが倒れる」です。The child fell over and started to cry.（子供は転んで泣き出した）、The vase fell over.（花瓶が倒れた）のように使います。**立っている状態から横に倒れる**点がポイントで。
+over は「ひっくり返って」を表し、fall over は「立っていたものが倒れる」です。The child fell over and started to cry.（子供は転んで泣き出した）、The vase fell over.（花瓶が倒れた）のように使います。**立っている状態から横に倒れる**点がポイントです。
 
 ### なぜ直訳で読み解けないか
 
@@ -33067,7 +33067,7 @@ over は「ひっくり返って」を表し、fall over は「立っていた�
       {
         id: 'q-falldown-1',
         question: `「The old wall ( ) down in the storm.」の空所に入る語はどれですか。`,
-        options: ['fell', 'went', 'held', 'cut'],
+        options: ['fell', 'put', 'held', 'cut'],
         correctAnswer: 0,
         explanation: '崩れ落ちたので fell down です。',
       },
@@ -33287,7 +33287,7 @@ at は「一点を狙う」前置詞なので、keep at は「同じことに取
 
 ### keep in の使い分け
 
-in は「内側に」なので、keep in は「中にとどめておく」です。The doctor kept her in the hospital for a week.（医者は彼女を1週間入院させた）、The teacher kept the students in after school.（先生は生徒を放課後に居残りさせた）のように使います。ほかに、学校では「居残りにする」意味でも使います。
+in は「内側に」なので、keep in は「中にとどめておく」です。The doctor kept her in the hospital for a week.（医者は彼女を1週間入院させた）、The teacher kept the students in after school.（先生は生徒を放課後に居残りさせた）のように使います。
 
 ### なぜ直訳で読み解けないか
 
@@ -33391,14 +33391,14 @@ up は「上へ」なので、go up は「上へ向かう」です。Prices have
       {
         id: 'q-goin-1',
         question: `「It's raining. Let's ( ) in.」の空所に入る語はどれですか。`,
-        options: ['go', 'take', 'turn', 'stand'],
+        options: ['go', 'take', 'bring', 'stand'],
         correctAnswer: 0,
         explanation: '中に入るので go in です。',
       },
       {
         id: 'q-goin-2',
         question: `「Prices have ( ) up recently.」の空所に入る語はどれですか。`,
-        options: ['gone', 'come', 'run', 'held'],
+        options: ['gone', 'made', 'put', 'set'],
         correctAnswer: 0,
         explanation: '物価が上がったので gone up です。',
       },
@@ -34346,7 +34346,7 @@ carry は「持って運ぶ」が核の動詞です。over は「境目を越え
 
 ### 見分けるポイント
 
-運ぶ先が**未来や別の場面**なら carry over、**過去**なら carry back です。延期や繰り越しの話に back は使いません。
+運ぶ先が**未来や別の場面**なら carry over、**過去**なら carry back です。延期や繰り越しの話に carry back は使いません。
 
 ### よくある誤用
 
@@ -34359,7 +34359,7 @@ carry は「持って運ぶ」が核の動詞です。over は「境目を越え
       'carry over＝持ち越す、延期する、繰り越す／（習慣が）別の場面に持ち込まれる（into 〜）',
       'carry back＝（音やにおいが）人を昔へ連れ戻す（carry 人 back to 〜）',
       '未来や別の場面へ運ぶなら over、過去へ運ぶなら back',
-      '延期の意味に back は使わない',
+      '延期の意味に carry back は使わない',
     ],
     quiz: [
       {
