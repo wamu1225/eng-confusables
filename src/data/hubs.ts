@@ -808,4 +808,46 @@ step は「（足を踏み出して）一歩進む」が核となる意味です
 step down は「役職という一段高い場所から段差を下りる」イメージで辞任・退任を表し、step in は「現場の内側へ足を踏み入れる」イメージから困難な状況への介入・仲裁を表します。step up は「一段高い場所へ自ら踏み出す」イメージから責任や量を引き受けることを、step back は「一歩後ろに下がって距離を置く」イメージから、感情的にならず冷静に状況を見つめ直すことを表します。step aside は「本流の脇へ身を引いて他人に道を譲る」イメージで地位の譲渡を表し、step out は「自分がその場を一時的に離れる」イメージで短時間の離席を表します。`,
     previewPairs: ['step down vs step in（辞任する／介入する・仲裁する）', 'step up vs step back（引き受ける・増やす／一歩引いて冷静になる）', 'step aside vs step out（地位を譲る／少し席を外す）'],
   },
+  {
+    id: 'pick',
+    verb: 'pick',
+    title: 'pick は前置詞・副詞でどう意味が変わる？',
+    description: "pick のあとに up・out・on・at などが付くと何が変わるか。拾う、選ぶ、いじめる、つつくといった意味をまとめたハブページ。",
+    content: `## pick は後ろの語で相手との向き合い方が変わる
+
+pick は単独では「選ぶ」「摘み取る」などの意味を持つ動詞です。後ろに副詞や前置詞が付くと、持ち上げる、見つけ出す、いじめる、あら探しをするなど、かなり離れた意味になります。一語ずつの足し算で推測せず、ひとまとまりで覚えるのが安全です。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| pick up | 持ち上げる、迎えに行く、自然に身につける、（景気などが）上向く |
+| pick out | 選び出す、見分ける |
+| pick on | （同じ人を）不当にいじめる |
+| pick at | （食べ物を）少しずつつつく、細かい欠点を責める |
+| pick off | 一つずつねらい撃つ |
+| pick over | 選り分けるためによく調べる |
+| pick apart | 細かく批判する |
+| pick through | まとまった物の中をあさって必要な物を取る |`,
+    previewPairs: ["pick up と pick out", "pick on と pick at", "pick off と pick over", "pick apart と pick through"],
+  },
+  {
+    id: 'talk',
+    verb: 'talk',
+    title: 'talk は前置詞・副詞でどう意味が変わる？',
+    description: "talk のあとに into・over・back・around などが付くと何が変わるか。説得、相談、口答え、話のそらし方をまとめたハブページ。",
+    content: `## talk は「話して相手や話題をどうするか」が後ろの語で決まる
+
+talk は「話す」です。後ろに付く語によって、話すことで相手を説得するのか、話題をじっくり検討するのか、相手を見下して話すのかが分かれます。人を目的語にする形と、話題を目的語にする形があるので、語順もいっしょに覚えてください。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| talk 人 into | 説得して〜させる |
+| talk 人 out of | 説得して〜をやめさせる |
+| talk over | （判断の前に）相談する |
+| talk through | 順を追って説明する、細部まで話し合う |
+| talk back | 口答えする |
+| talk down to | 見下した話し方をする |
+| talk around | 核心を避けて話す、説得して考えを変えさせる |
+| talk up | 熱心にほめて宣伝する |`,
+    previewPairs: ["talk into と talk out of", "talk over と talk through", "talk back と talk down to", "talk around と talk up"],
+  },
 ];
