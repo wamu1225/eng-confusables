@@ -850,4 +850,63 @@ talk は「話す」です。後ろに付く語によって、話すことで相
 | talk up | 熱心にほめて宣伝する |`,
     previewPairs: ["talk into と talk out of", "talk over と talk through", "talk back と talk down to", "talk around と talk up"],
   },
+  {
+    id: 'lay',
+    verb: 'lay',
+    title: 'lay は前置詞・副詞でどう意味が変わる？',
+    description: "lay のあとに off・out・down・aside などが付くと何が変わるか。解雇、説明、規則、貯え、備蓄などをまとめたハブページ。",
+    content: `## lay は「置く」を出発点に意味が広がる
+
+lay は「（物を）置く、横たえる」という他動詞です。過去形と過去分詞は laid です。後ろに付く語によって、解雇する、分かりやすく説明する、規則を定める、蓄える、といった意味になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| lay off | 一時解雇する・解雇する、（習慣などを）やめる |
+| lay out | 並べる、分かりやすく示す、（大金を）使う |
+| lay down | （武器を）置く、（規則を）定める |
+| lay aside | 脇に置く、蓄えておく |
+| lay on | （食事や催しを）用意する |
+| lay into | 激しく責める、襲いかかる |
+| lay up | 病気などで寝込ませる |
+| lay in | 先に備えて蓄える |`,
+    previewPairs: ["lay off と lay out", "lay down と lay aside", "lay on と lay into", "lay up と lay in"],
+  },
+  {
+    id: 'hand',
+    verb: 'hand',
+    title: 'hand は前置詞・副詞でどう意味が変わる？',
+    description: "hand のあとに in・out・over・down・back・on が付くと、誰から誰へ物が渡るのか。提出、配布、引き渡し、継承をまとめたハブページ。",
+    content: `## hand は後ろの語で「渡る向き」が決まる
+
+動詞の hand は「手渡す」です。後ろに付く語を見ると、物が誰のところへ動くのかが分かります。どれも目的語を間に置く形があり、代名詞は必ず間に入ります（hand it in）。
+
+| 熟語 | 渡る向き・意味 |
+| --- | --- |
+| hand in | 担当者や上の立場の人へ提出する |
+| hand out | 一人一人に配る |
+| hand over | 別の人に渡す、管理や責任を引き渡す |
+| hand down | 下の世代へ伝える、（判決を）言い渡す |
+| hand back | 渡してくれた人へ返す |
+| hand on | 次の人へ回す、引き継ぐ |`,
+    previewPairs: ["hand in と hand out", "hand over と hand down", "hand back と hand on"],
+  },
+  {
+    id: 'let',
+    verb: 'let',
+    title: 'let は前置詞・副詞でどう意味が変わる？',
+    description: "let のあとに down・off・in・out・on・up が付くと何が変わるか。がっかりさせる、見逃す、通す、漏らす、弱まるをまとめたハブページ。",
+    content: `## let の「させておく」が後ろの語で形を変える
+
+let は「（〜するのを）許す、させておく」という動詞です。過去形も過去分詞も let のままです。後ろに付く語によって、通す・出す、罰を与えない、期待を裏切る、秘密を漏らす、勢いが弱まる、といった意味になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| let down | 期待を裏切る、（服の丈を）伸ばす |
+| let off | 罰を与えずに済ませる、（花火などを）打ち上げる |
+| let in | 中に入れる |
+| let out | 外に出す、（声を）上げる、（服を）広げる |
+| let on | （秘密を）漏らす |
+| let up | （雨などが）弱まる、やむ |`,
+    previewPairs: ["let down と let off", "let in と let out", "let on と let up"],
+  },
 ];

@@ -35495,4 +35495,652 @@ talk down to は3語でひとまとまりで、相手は to の後ろに置き�
       },
     ],
   },
+  {
+    id: 'lay-off-lay-out',
+    title: "lay off と lay out",
+    chapter: 5,
+    hubId: 'lay',
+    description: "lay off は「解雇する」「（習慣を）やめる」、lay out は「並べる」「分かりやすく示す」。仕事を打ち切るのか、広げて見せるのかの違いです。",
+    content: `## 打ち切るのか、広げて示すのか
+
+| 熟語 | 主な意味 | よく一緒に使う語 |
+| --- | --- | --- |
+| lay **off** | 解雇する／やめる、控える | workers, staff／sweets, alcohol |
+| lay **out** | 並べる／分かりやすく示す／大金を払う | tools, clothes／a plan／money on |
+
+### lay off の例
+
+- The factory laid off fifty workers in March.（その工場は3月に50人を解雇した）
+- My doctor told me to lay off fried food for a while.（医者にしばらく揚げ物を控えるよう言われた）
+
+解雇の lay off は、ふつう仕事が足りないといった会社側の事情によるものです。くだけた言い方では lay off me（私に構わないで、責めるのをやめて）のようにも使います。
+
+### lay out の例
+
+- She laid her clothes out on the bed.（彼女はベッドの上に服を並べた）
+- The report lays out the risks very clearly.（その報告書は危険性をはっきり示している）
+- We had to lay out a lot of money on repairs.（修理に大金を払わなければならなかった）
+
+### どちらを使うか
+
+**人を仕事から外す、何かを断つ**なら off、**見えるように広げる、順序立てて説明する**なら out です。解雇の lay off は目的語を間にも後ろにも置けます（laid them off）。
+
+### 間違えやすい形
+
+⚠️ \`The manager laid off the new schedule at the meeting.\`（誤）。会議で予定を分かりやすく示したなら **laid out** です。
+
+⚠️ \`Because orders fell, the company laid out twenty people.\`（誤）。解雇は **laid off** です。laid someone out には「殴り倒す」などの意味があります。
+
+🎯 覚え方：**off は切り離す、out は外に広げて見せる**。`,
+    keyPoints: [
+      "lay off＝解雇する／（飲食や習慣を）やめる・控える",
+      "lay out＝並べる、分かりやすく示す、大金を払う",
+      "過去形は laid off / laid out",
+      "解雇は off、説明や配置は out",
+    ],
+    quiz: [
+      {
+        id: 'q-layoff-1',
+        question: "空所に入る適切な語はどれですか。「The company had to lay ( ) 200 employees.」（200人を解雇せざるをえなかった）",
+        options: ["off", "out", "in", "up"],
+        correctAnswer: 0,
+        explanation: "解雇するのは lay off です。",
+      },
+      {
+        id: 'q-layoff-2',
+        question: "空所に入る適切な語はどれですか。「He laid ( ) his plan in a short document.」（短い文書で計画を分かりやすく示した）",
+        options: ["off", "into", "on", "out"],
+        correctAnswer: 3,
+        explanation: "順序立てて示すのは lay out です。",
+      },
+      {
+        id: 'q-layoff-3',
+        question: "空所に入る適切な語はどれですか。「You should lay ( ) the chocolate for a week.」（1週間チョコレートを控えたほうがいい）",
+        options: ["out", "down", "in", "off"],
+        correctAnswer: 3,
+        explanation: "摂るのをやめるのは lay off です。",
+      },
+      {
+        id: 'q-layoff-4',
+        question: "「She laid out the cards on the table.」の意味はどれですか。",
+        options: ["カードをテーブルから片づけた", "カードを配るのをやめた", "カードをテーブルに並べた", "カードをしまい込んだ"],
+        correctAnswer: 2,
+        explanation: "lay out は見えるように並べることです。",
+      },
+      {
+        id: 'q-layoff-5',
+        question: "lay の過去形を使った正しい形はどれですか。",
+        options: ["They layed off many workers.", "They lain off many workers.", "They laid off many workers.", "They laied off many workers."],
+        correctAnswer: 2,
+        explanation: "lay の過去形は laid です。",
+      },
+    ],
+  },
+  {
+    id: 'lay-down-lay-aside',
+    title: "lay down と lay aside",
+    chapter: 5,
+    hubId: 'lay',
+    description: "lay down は「武器を置く」「規則を定める」、lay aside は「脇に置く」「蓄えておく」。下に置いて決めるのか、横によけて取っておくのかの違いです。",
+    content: `## 下に置くのか、脇によけるのか
+
+| 熟語 | 主な意味 | 典型的な目的語 |
+| --- | --- | --- |
+| lay **down** | 武器を置く／（公式に）定める | arms, weapons／rules, conditions |
+| lay **aside** | 脇に置く、いったんやめる／蓄える | a book, differences／money |
+
+### lay down の例
+
+- The rebels agreed to lay down their weapons.（反乱軍は武器を置くことに同意した）
+- The school lays down strict rules about phones.（その学校は携帯電話について厳しい規則を定めている）
+
+lay down your arms は「戦うのをやめる」ということです。規則の意味では、as laid down in the contract（契約で定められているとおり）のような受け身もよく使います。
+
+### lay aside の例
+
+- She laid the newspaper aside and looked up.（彼女は新聞を脇に置いて顔を上げた）
+- Let's lay our differences aside and work together.（意見の違いはひとまず置いて、協力しよう）
+- He lays a little aside every month for his retirement.（彼は老後のために毎月少しずつ蓄えている）
+
+### どちらを使うか
+
+**降参して武器を手放す、決まりを打ち立てる**話なら lay down、**今は使わないので横へ、あるいは将来のために取っておく**話なら lay aside です。
+
+### 間違えやすい形
+
+⚠️ \`The committee laid aside the conditions that all members must follow.\`（全員が守る条件を定めた、の意味では誤り）。条件を定めるのは **laid down** です。laid aside だと条件をいったん棚上げしたことになります。
+
+⚠️ \`The school has layed down new rules.\`（誤）。lay の過去分詞は **laid** です（has **laid** down）。
+
+🎯 覚え方：**down は置いて決着をつける、aside は横へよけて後に回す**。`,
+    keyPoints: [
+      "lay down＝武器を置く、規則や条件を定める",
+      "lay aside＝脇に置く、いったん中止する、将来のために蓄える",
+      "lay down your arms は戦いをやめること",
+      "決まりは down、棚上げや貯えは aside",
+    ],
+    quiz: [
+      {
+        id: 'q-laydown-1',
+        question: "空所に入る適切な語はどれですか。「The law lays ( ) how waste must be handled.」（廃棄物の扱い方を法律が定めている）",
+        options: ["aside", "down", "off", "up"],
+        correctAnswer: 1,
+        explanation: "公式に定めるのは lay down です。",
+      },
+      {
+        id: 'q-laydown-2',
+        question: "空所に入る適切な語はどれですか。「She has laid ( ) some money for a trip to Europe.」（ヨーロッパ旅行のためにお金を取り分けてある）",
+        options: ["aside", "down", "off", "into"],
+        correctAnswer: 0,
+        explanation: "将来のために蓄えるのは lay aside です。",
+      },
+      {
+        id: 'q-laydown-3',
+        question: "「The soldiers laid down their arms.」の意味はどれですか。",
+        options: ["兵士たちは戦うのをやめた", "兵士たちは腕を伸ばした", "兵士たちは武器を蓄えた", "兵士たちは配置についた"],
+        correctAnswer: 0,
+        explanation: "arms は武器で、置くのは戦いをやめることです。",
+      },
+      {
+        id: 'q-laydown-4',
+        question: "空所に入る適切な語はどれですか。「He laid his work ( ) to play with his daughter.」（娘と遊ぶためにいったん仕事を中断した）",
+        options: ["down", "out", "in", "aside"],
+        correctAnswer: 3,
+        explanation: "いったんやめて脇に置くのは lay aside です。",
+      },
+      {
+        id: 'q-laydown-5',
+        question: "lay down の目的語として最も自然なものはどれですか。",
+        options: ["a headache", "a sandwich", "a phone call", "guidelines"],
+        correctAnswer: 3,
+        explanation: "lay down は指針や規則を定めるときに使います。",
+      },
+    ],
+  },
+  {
+    id: 'lay-on-lay-into',
+    title: "lay on と lay into",
+    chapter: 5,
+    hubId: 'lay',
+    description: "lay on は「（食事や催しを）用意して提供する」、lay into は「激しく責める・襲いかかる」。もてなしと攻撃という正反対の場面で使います。",
+    content: `## もてなすのか、食ってかかるのか
+
+| 熟語 | 主な意味 | 目的語 |
+| --- | --- | --- |
+| lay **on** | 用意して提供する | 食事、交通手段、催し |
+| lay **into** | 怒って責め立てる、襲いかかる | 人 |
+
+### lay on の例
+
+- The hotel laid on a special dinner for the guests.（ホテルは客のために特別な夕食を用意した）
+- The organizers are laying on extra buses.（主催者は臨時のバスを出している）
+
+人々のために何かを手配してあげる、という場面です。なお lay it on は、相手を大げさにほめる（lay it on thick）という別の決まった言い方でも使われます。
+
+### lay into の例
+
+- The coach laid into the players at half-time.（監督はハーフタイムに選手たちを激しく叱りつけた）
+- Online, people laid into him for the remark.（ネット上で彼はその発言を激しくたたかれた）
+
+into の後ろに、責められる相手を置きます。言葉でも、実際の暴力でも使います。
+
+### どちらを使うか
+
+後ろに来るのが**料理やサービス**なら lay on、**責められる人**なら lay into です。
+
+### 間違えやすい形
+
+⚠️ \`My boss laid on me in front of everyone for being late.\`（遅刻をみんなの前で責められた、の意味では誤り）。**laid into me** です。
+
+⚠️ \`They laid into a wonderful buffet after the ceremony.\`（式の後にビュッフェを用意した、の意味では誤り）。用意したのなら **laid on** です。
+
+🎯 覚え方：**on は客の前に載せて出す、into は相手に突っ込んでいく**。`,
+    keyPoints: [
+      "lay on＝食事・乗り物・催しを用意して提供する",
+      "lay into＝怒って激しく責める、襲いかかる",
+      "lay into は into の後ろに人を置く",
+      "もてなしは on、攻撃は into",
+    ],
+    quiz: [
+      {
+        id: 'q-layon-1',
+        question: "空所に入る適切な語はどれですか。「The town laid ( ) free concerts during the festival.」（祭りの間、町は無料の演奏会を用意した）",
+        options: ["into", "off", "on", "up"],
+        correctAnswer: 2,
+        explanation: "催しを用意して提供するのは lay on です。",
+      },
+      {
+        id: 'q-layon-2',
+        question: "空所に入る適切な語はどれですか。「She laid ( ) her brother for breaking her camera.」（カメラを壊した弟を激しく責めた）",
+        options: ["on", "into", "out", "in"],
+        correctAnswer: 1,
+        explanation: "怒って責め立てるのは lay into です。",
+      },
+      {
+        id: 'q-layon-3',
+        question: "「The company laid on transport for the staff.」の意味はどれですか。",
+        options: ["会社は交通費の支給をやめた", "会社は職員のために交通手段を用意した", "会社は運送係を解雇した", "会社は交通の規則を定めた"],
+        correctAnswer: 1,
+        explanation: "lay on は手配して提供することです。",
+      },
+      {
+        id: 'q-layon-4',
+        question: "空所に入る適切な語はどれですか。「The newspaper really laid ( ) the minister.」（新聞は大臣を激しくたたいた）",
+        options: ["into", "on", "down", "aside"],
+        correctAnswer: 0,
+        explanation: "激しい非難は lay into です。",
+      },
+      {
+        id: 'q-layon-5',
+        question: "lay into の後ろに置く語として最も自然なものはどれですか。",
+        options: ["the referee", "a buffet", "extra trains", "free drinks"],
+        correctAnswer: 0,
+        explanation: "lay into は人を攻撃の相手にします。",
+      },
+    ],
+  },
+  {
+    id: 'lay-up-lay-in',
+    title: "lay up と lay in",
+    chapter: 5,
+    hubId: 'lay',
+    description: "lay up は「病気やけがで寝込ませる」、lay in は「先に備えて蓄える」。動けない状態か、買い置きかの違いです。",
+    content: `## 寝込むのか、買い置きするのか
+
+| 熟語 | 主な意味 | よく使う形 |
+| --- | --- | --- |
+| lay **up** | 病気やけがで寝ていなければならなくする | be laid up with 病気 |
+| lay **in** | 将来必要になる物を蓄える | lay in food／supplies |
+
+### lay up の例
+
+- I was laid up with the flu all week.（インフルエンザで1週間寝込んでいた）
+- A back injury laid him up for a month.（腰のけがで彼は1か月寝て過ごした）
+
+自分の話をするときは受け身の be laid up がよく使われます。with の後ろに病名を置きます。
+
+### lay in の例
+
+- We laid in plenty of water before the storm.（嵐の前に水をたっぷり買い込んだ）
+- They are laying in wood for the winter.（彼らは冬に備えてまきを蓄えている）
+
+### どちらを使うか
+
+**体の事情で動けない**なら lay up、**この先の不足に備えて手元に置く**なら lay in です。辞書には lay up にも「蓄える」という意味が載っていますが、ここでは、よく区別が問題になる「寝込ませる」と「備蓄する」に絞って整理しています。バスケットボールではどちらの形も得点の打ち方を指すことがあります。
+
+### 間違えやすい形
+
+⚠️ \`He was laid in with a bad cold.\`（誤）。風邪で寝込んだのは **laid up** です。
+
+⚠️ \`The flu laid me in for a week.\`（誤）。インフルエンザで寝込んだのなら **laid me up** です。
+
+🎯 覚え方：**up は床に伏して動けない、in は家の中へ運び込む**。`,
+    keyPoints: [
+      "lay up＝病気やけがで寝込ませる（be laid up with 〜）",
+      "lay in＝将来に備えて食料などを蓄える",
+      "寝込む話は up、買い置きは in",
+      "lay の過去形・過去分詞は laid",
+    ],
+    quiz: [
+      {
+        id: 'q-layup-1',
+        question: "空所に入る適切な語はどれですか。「She's been laid ( ) with a cold since Monday.」（月曜から風邪で寝込んでいる）",
+        options: ["in", "on", "into", "up"],
+        correctAnswer: 3,
+        explanation: "病気で寝ているのは be laid up です。",
+      },
+      {
+        id: 'q-layup-2',
+        question: "空所に入る適切な語はどれですか。「We'd better lay ( ) some food before the snow comes.」（雪が来る前に食料を蓄えておいたほうがいい）",
+        options: ["off", "into", "in", "aside from"],
+        correctAnswer: 2,
+        explanation: "先に備えて蓄えるのは lay in です。",
+      },
+      {
+        id: 'q-layup-3',
+        question: "「A broken leg laid him up for six weeks.」の意味はどれですか。",
+        options: ["脚の骨折で彼は6週間分の食料を蓄えた", "脚の骨折を理由に彼は6週間後に解雇された", "脚の骨折で彼は6週間寝て過ごした", "彼は6週間かけて脚の説明をした"],
+        correctAnswer: 2,
+        explanation: "lay up はけがで動けなくすることです。",
+      },
+      {
+        id: 'q-layup-4',
+        question: "「灯油を買い込んだ」に当たるのはどれですか。",
+        options: ["We laid into a supply of kerosene.", "We laid in a supply of kerosene.", "We laid off a supply of kerosene.", "We laid out a supply of kerosene to sleep."],
+        correctAnswer: 1,
+        explanation: "蓄えを用意するのは lay in です。",
+      },
+      {
+        id: 'q-layup-5',
+        question: "be laid up with の後ろに置く語として最も自然なものはどれですか。",
+        options: ["a new car", "the flu", "a good idea", "a ticket"],
+        correctAnswer: 1,
+        explanation: "with の後ろには病気やけがを置きます。",
+      },
+    ],
+  },
+  {
+    id: 'hand-in-hand-out',
+    title: "hand in と hand out",
+    chapter: 5,
+    hubId: 'hand',
+    description: "hand in は「提出する」、hand out は「配る」。一人から担当者へ集まるのか、一か所から大勢へ広がるのかという向きの違いです。",
+    content: `## 集めるほうへ出すのか、大勢へ配るのか
+
+| 熟語 | 意味 | 物の流れ |
+| --- | --- | --- |
+| hand **in** | 提出する、届け出る | 出す人 → 受け取る担当者 |
+| hand **out** | 配る | 配る人 → 一人一人 |
+
+### hand in の例
+
+- Please hand in your report by Friday.（金曜までにレポートを提出してください）
+- I found a wallet and handed it in at the police box.（財布を拾って交番に届けた）
+- He handed in his resignation yesterday.（彼はきのう辞表を出した）
+
+### hand out の例
+
+- The teacher handed out the question sheets.（先生は問題用紙を配った）
+- Volunteers were handing out water at the station.（ボランティアが駅で水を配っていた）
+
+罰や賞などを与える場合にも使います（The judge handed out a heavy fine. 裁判官は重い罰金を言い渡した）。
+
+### どちらを使うか
+
+自分が持っている物を**権限のある相手に出す**なら hand in、**大勢に一つずつ渡す**なら hand out です。どちらも目的語を間に置けます。代名詞は間に入れて hand it in, hand them out とします。
+
+### 間違えやすい形
+
+⚠️ \`Don't forget to hand out your homework tomorrow.\`（生徒が宿題を提出する話では誤り）。**hand in** your homework です。hand out だと宿題を配ることになります。
+
+⚠️ \`I finished the form and handed in it.\`（誤）。**handed it in** の語順にします。
+
+🎯 覚え方：**in は受付の中へ、out は外の人たちへ**。`,
+    keyPoints: [
+      "hand in＝担当者に提出する、届け出る",
+      "hand out＝一人一人に配る",
+      "代名詞は間に置く（hand it in / hand them out）",
+      "集まる向きは in、広がる向きは out",
+    ],
+    quiz: [
+      {
+        id: 'q-handin-1',
+        question: "空所に入る適切な語はどれですか。「Students must hand ( ) their essays by noon.」（学生は正午までに作文を提出しなければならない）",
+        options: ["in", "out", "down", "back"],
+        correctAnswer: 0,
+        explanation: "提出するのは hand in です。",
+      },
+      {
+        id: 'q-handin-2',
+        question: "空所に入る適切な語はどれですか。「Could you hand ( ) these leaflets at the door?」（入口でこのちらしを配ってもらえますか）",
+        options: ["in", "down", "back", "out"],
+        correctAnswer: 3,
+        explanation: "一人一人に配るのは hand out です。",
+      },
+      {
+        id: 'q-handin-3',
+        question: "「それを提出しました」の正しい形はどれですか。",
+        options: ["I handed in it.", "I in handed it.", "I handed to in it.", "I handed it in."],
+        correctAnswer: 3,
+        explanation: "代名詞は hand と in の間に置きます。",
+      },
+      {
+        id: 'q-handin-4',
+        question: "「She handed in her notice.」の意味として最も近いものはどれですか。",
+        options: ["彼女は掲示を配った", "彼女は通知を受け取った", "彼女は退職の意思を届け出た", "彼女はお知らせを返した"],
+        correctAnswer: 2,
+        explanation: "hand in は辞表などを提出するときに使います。",
+      },
+      {
+        id: 'q-handin-5',
+        question: "hand out の場面として最も合うものはどれですか。",
+        options: ["生徒が先生に宿題を出す", "拾った鍵を交番に届ける", "受付係が参加者全員に名札を配る", "社員が上司に辞表を出す"],
+        correctAnswer: 2,
+        explanation: "大勢に一つずつ渡すのが hand out です。",
+      },
+    ],
+  },
+  {
+    id: 'hand-over-hand-down',
+    title: "hand over と hand down",
+    chapter: 5,
+    hubId: 'hand',
+    description: "hand over は「人に引き渡す・権限を譲る」、hand down は「下の世代へ伝える」「判決を言い渡す」。今ここで渡すのか、上から下へ伝わるのかの違いです。",
+    content: `## 引き渡すのか、受け継がせるのか
+
+| 熟語 | 主な意味 | 渡る相手 |
+| --- | --- | --- |
+| hand **over** | 渡す、引き渡す、責任を譲る | 別の人・後任・当局 |
+| hand **down** | 代々伝える／（判決を）言い渡す | 子や孫／当事者 |
+
+### hand over の例
+
+- The guard asked us to hand over our phones.（警備員は携帯電話を渡すよう求めた）
+- She will hand over the project to her successor next week.（彼女は来週、その企画を後任に引き継ぐ）
+- The suspect was handed over to the police.（容疑者は警察に引き渡された）
+
+### hand down の例
+
+- This recipe was handed down from my grandmother.（この料理の作り方は祖母から伝わったものだ）
+- The court handed down its decision on Monday.（裁判所は月曜に判断を言い渡した）
+
+### どちらを使うか
+
+**持ち主や担当者が今の時点で入れ替わる**なら over、**年長の世代から若い世代へ伝わる**なら down です。裁判所が判決を示す言い方は hand down のほうです。
+
+### 間違えやすい形
+
+⚠️ \`These songs have been handed over from generation to generation.\`（不適切）。世代を超えて伝わるのは **handed down** です。
+
+⚠️ \`The robber told him to hand down his wallet.\`（財布をよこせ、の意味では誤り）。**hand over** his wallet です。hand down だと高い所から下ろして渡すか、子孫に伝える話に読めてしまいます。
+
+🎯 覚え方：**over は向こう側の人へ、down は上の世代から下の世代へ**。`,
+    keyPoints: [
+      "hand over＝渡す、管理や責任を引き渡す",
+      "hand down＝子や孫へ代々伝える",
+      "hand down には判決を言い渡す意味もある",
+      "交代は over、継承は down",
+    ],
+    quiz: [
+      {
+        id: 'q-handover-1',
+        question: "空所に入る適切な語はどれですか。「The ring has been handed ( ) through our family for a century.」（指輪は100年にわたり家族に受け継がれてきた）",
+        options: ["over", "down", "in", "out"],
+        correctAnswer: 1,
+        explanation: "代々伝わるのは hand down です。",
+      },
+      {
+        id: 'q-handover-2',
+        question: "空所に入る適切な語はどれですか。「The outgoing mayor handed ( ) power to the new one.」（退任する市長が新市長に権限を引き渡した）",
+        options: ["over", "down", "in", "back"],
+        correctAnswer: 0,
+        explanation: "権限の引き渡しは hand over です。",
+      },
+      {
+        id: 'q-handover-3',
+        question: "「パスポートを渡してください」に当たる言い方はどれですか。",
+        options: ["Please hand over your passport.", "Please hand up with your passport.", "Please hand through your passport.", "Please hand off with your passport."],
+        correctAnswer: 0,
+        explanation: "求めに応じて渡すのは hand over です。",
+      },
+      {
+        id: 'q-handover-4',
+        question: "空所に入る適切な語はどれですか。「The judge is expected to hand ( ) a sentence today.」（裁判官はきょう判決を言い渡す見込みだ）",
+        options: ["over", "in", "back", "down"],
+        correctAnswer: 3,
+        explanation: "判決の言い渡しは hand down です。",
+      },
+      {
+        id: 'q-handover-5',
+        question: "hand over の場面として最も合うものはどれですか。",
+        options: ["祖父の昔話が孫に伝わる", "先生が全員にプリントを配る", "借りた本を持ち主に返す", "担当者が後任に仕事を引き継ぐ"],
+        correctAnswer: 3,
+        explanation: "責任を次の担当者へ渡すのが hand over です。",
+      },
+    ],
+  },
+  {
+    id: 'hand-back-hand-on',
+    title: "hand back と hand on",
+    chapter: 5,
+    hubId: 'hand',
+    description: "hand back は「渡してくれた人に返す」、hand on は「次の人に回す・引き継ぐ」。受け取った物が戻るのか、先へ進むのかの違いです。",
+    content: `## 戻すのか、先へ回すのか
+
+| 熟語 | 意味 | 物の行き先 |
+| --- | --- | --- |
+| hand **back** | 手渡しで返す | 元の人 |
+| hand **on** | 次の人に渡す、伝える | その先の人 |
+
+### hand back の例
+
+- The teacher handed back our tests on Monday.（先生は月曜に答案を返した）
+- He read the letter and handed it back to me.（彼は手紙を読んで私に返した）
+
+hand me back my key のように、返す相手と物を続けて置く形もあります。
+
+### hand on の例
+
+- Read this memo and hand it on to your colleagues.（このメモを読んだら同僚に回してください）
+- She wants to hand the business on to her daughter.（彼女は事業を娘に引き継ぎたいと考えている）
+
+hand on は hand down と同じように、若い世代へ物や伝統を伝える場合にも使います。
+
+### どちらを使うか
+
+受け取った物が**出発点へ戻る**なら back、**次の人のところへ進む**なら on です。回覧のように順々に渡すのは hand on にあたります。
+
+### 間違えやすい形
+
+⚠️ \`Please sign the form and hand it on to me; I gave it to you by mistake.\`（間違えて渡した物を返してもらう場面では不適切）。元の持ち主に戻すので **hand it back** to me です。
+
+⚠️ \`When you have read the notice, hand it back to the next house.\`（誤）。次の家へ回すのなら **hand it on** to the next house です。
+
+🎯 覚え方：**back は来た道を戻る、on は前へ続く**。`,
+    keyPoints: [
+      "hand back＝渡してくれた人に返す",
+      "hand on＝次の人へ回す、引き継ぐ",
+      "hand on は下の世代へ伝える場合にも使う",
+      "戻るなら back、先へ進むなら on",
+    ],
+    quiz: [
+      {
+        id: 'q-handback-1',
+        question: "空所に入る適切な語はどれですか。「The officer checked my license and handed it ( ) to me.」（警官は免許証を確かめて私に返した）",
+        options: ["on", "down", "back", "out"],
+        correctAnswer: 2,
+        explanation: "渡した人に戻すのは hand back です。",
+      },
+      {
+        id: 'q-handback-2',
+        question: "空所に入る適切な語はどれですか。「When you've finished the magazine, please hand it ( ) to the next person.」（読み終えたら次の人に回してください）",
+        options: ["back", "on", "in", "over from"],
+        correctAnswer: 1,
+        explanation: "次の人へ回すのは hand on です。",
+      },
+      {
+        id: 'q-handback-3',
+        question: "「The teacher handed the essays back.」の意味はどれですか。",
+        options: ["先生は作文を集めた", "先生は作文を生徒に返した", "先生は作文を次の先生に回した", "先生は作文の提出を延ばした"],
+        correctAnswer: 1,
+        explanation: "hand back は返却です。",
+      },
+      {
+        id: 'q-handback-4',
+        question: "空所に入る適切な語はどれですか。「These skills are handed ( ) from parents to children.」（この技は親から子へ伝えられる）",
+        options: ["on", "back", "in", "out"],
+        correctAnswer: 0,
+        explanation: "次の世代へ伝えるのは hand on（hand down）です。",
+      },
+      {
+        id: 'q-handback-5',
+        question: "hand back の場面として最も合うものはどれですか。",
+        options: ["借りた辞書を持ち主に返す", "回覧板を隣の家に回す", "配布資料を全員に配る", "宿題を先生に提出する"],
+        correctAnswer: 0,
+        explanation: "元の人へ戻すのが hand back です。",
+      },
+    ],
+  },
+  {
+    id: 'let-down-let-off',
+    title: "let down と let off",
+    chapter: 5,
+    hubId: 'let',
+    description: "let down は「期待を裏切る」、let off は「罰を与えずに済ませる」。がっかりさせるのか、見逃すのかという逆向きの扱いです。",
+    content: `## 裏切るのか、見逃すのか
+
+| 熟語 | 主な意味 | 相手の気持ち |
+| --- | --- | --- |
+| let **down** | 頼りにしている人の期待を裏切る | 失望する |
+| let **off** | 罰しない、軽い罰で済ませる | 助かる |
+
+### let down の例
+
+- I promised to help, so I can't let her down.（手伝うと約束したから、彼女をがっかりさせるわけにはいかない）
+- The team felt they had let their fans down.（チームはファンの期待を裏切ったと感じた）
+
+服の丈を伸ばす（let down a skirt）という意味もあります。
+
+### let off の例
+
+- The police officer let him off with a warning.（警官は注意だけで彼を見逃した）
+- I'll let you off this time, but don't do it again.（今回は大目に見るが、二度としないように）
+
+with の後ろには、代わりに与えられる軽い処分を置きます。このほか、花火などを打ち上げる（let off fireworks）、乗り物から降ろす（let me off at the next stop）という使い方もあります。
+
+### どちらを使うか
+
+相手が**がっかりする**なら down、**罰を免れてほっとする**なら off です。人を目的語にするときは間に置く形が基本です（let me down, let him off）。
+
+### 間違えやすい形
+
+⚠️ \`The judge let the boy down with a small fine.\`（軽い罰金で済ませた、の意味では誤り）。**let the boy off** です。
+
+⚠️ \`You said you would come. Don't let me off.\`（がっかりさせないで、の意味では誤り）。**Don't let me down.** とします。
+
+🎯 覚え方：**down は気持ちを落とさせる、off は罰から外してやる**。`,
+    keyPoints: [
+      "let down＝期待を裏切る、がっかりさせる",
+      "let off＝罰しない、軽い罰で済ませる（let 人 off with 〜）",
+      "let off には花火を打ち上げる、乗客を降ろすの意味もある",
+      "過去形も過去分詞も let",
+    ],
+    quiz: [
+      {
+        id: 'q-letdown-1',
+        question: "空所に入る適切な語はどれですか。「I'm counting on you. Please don't let me ( ).」（頼りにしているから、がっかりさせないで）",
+        options: ["off", "up", "in", "down"],
+        correctAnswer: 3,
+        explanation: "期待を裏切るのは let 人 down です。",
+      },
+      {
+        id: 'q-letdown-2',
+        question: "空所に入る適切な語はどれですか。「She was caught speeding, but they let her ( ) with a warning.」（速度違反で捕まったが注意で済んだ）",
+        options: ["down", "out", "off", "on"],
+        correctAnswer: 2,
+        explanation: "軽い処分で見逃すのは let off です。",
+      },
+      {
+        id: 'q-letdown-3',
+        question: "「He let his parents down.」の意味はどれですか。",
+        options: ["彼は両親を車から降ろした", "彼は両親を大目に見た", "彼は両親の期待を裏切った", "彼は両親を部屋に通した"],
+        correctAnswer: 2,
+        explanation: "let down は失望させることです。",
+      },
+      {
+        id: 'q-letdown-4',
+        question: "空所に入る適切な語はどれですか。「Some boys were letting ( ) fireworks in the park.」（少年たちが公園で花火を打ち上げていた）",
+        options: ["down", "off", "in", "up"],
+        correctAnswer: 1,
+        explanation: "花火などを打ち上げるのは let off です。",
+      },
+      {
+        id: 'q-letdown-5',
+        question: "let 人 off with の後ろに置く語として最も自然なものはどれですか。",
+        options: ["a birthday", "a warning", "a ladder", "a timetable"],
+        correctAnswer: 1,
+        explanation: "with の後ろには軽い処分を置きます。",
+      },
+    ],
+  },
 ];
