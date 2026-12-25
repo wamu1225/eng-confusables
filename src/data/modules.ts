@@ -701,7 +701,7 @@ rest assured that ~（〜だから安心してください）という決まり�
       {
         id: 'q-ens-1',
         question: '空所に入る適切な語はどれですか。「Please ( ) that all windows are closed.（全部の窓が閉まっているのを確実に）」',
-        options: ['assure', 'insure', 'ensure', 'assured'],
+        options: ['assure', 'assuring', 'ensure', 'assured'],
         correctAnswer: 2,
         explanation: '対象が「事柄」を確実にするので ensure。',
       },
@@ -1204,7 +1204,7 @@ borrow と lend は、物を**一時的に**やり取りするときの語です
       {
         id: 'q-borrow-3',
         question: '空所に入る適切な語はどれですか。「Can I ( ) your bathroom?（トイレを借りていい？）」',
-        options: ['borrow', 'lend', 'use', 'rent'],
+        options: ['lent', 'lend', 'use', 'rent'],
         correctAnswer: 2,
         explanation: 'その場を離れずに使う設備は use。borrow は持ち運んで後で返すものに使います。',
       },
@@ -1272,7 +1272,7 @@ beside the point（的外れで）という言い方もよく使われ、こち�
       {
         id: 'q-bes-2',
         question: '空所に入る適切な語はどれですか。「( ) the cost, the plan has other problems.（コストに加えて、その計画には他の問題もある）」',
-        options: ['Beside', 'Beneath', 'Besides', 'Beyond'],
+        options: ['Beside', 'Beneath', 'Besides', 'Below'],
         correctAnswer: 2,
         explanation: '「〜に加えて」という追加は besides（s あり）。',
       },
@@ -1330,9 +1330,9 @@ suitable は動詞 suit（似合う・都合がよい）と語根を共有して
 
 ### よくある誤用
 
-⚠️ \`Wearing jeans to the funeral was not suitable, since it showed disrespect.\`（誤・不自然）。社会的な場面に「ふさわしくない」は **appropriate**（inappropriate）。suitable は主に目的・用途への適合を表す語なので、礼儀にかなうかを問う文脈には弱すぎます。
+💡 \`Wearing jeans to the funeral was not suitable.\` も通じる英語です。礼儀に反するという含みをはっきり出したいときは **not appropriate**（inappropriate）がよく合います。
 
-⚠️ \`These gloves are appropriate for working with chemicals in the lab.\`（誤・不自然）。作業の「目的に合っている」は **suitable**。appropriate は場面・礼儀への適切さを表す語なので、道具の実用的な適合を述べる文脈には合いません。`,
+💡 \`These gloves are suitable for working with chemicals in the lab.\` のように、道具が目的に合うことを言うときは **suitable** がよく使われます。appropriate も使えますが、場面・状況にふさわしいという響きが出ます。`,
     keyPoints: [
       'suitable＝目的・用途・条件に合う（fit for purpose）',
       'appropriate＝その場・状況・社会的礼儀にふさわしい',
@@ -1342,14 +1342,14 @@ suitable は動詞 suit（似合う・都合がよい）と語根を共有して
       {
         id: 'q-suit-1',
         question: '空所に入る適切な語はどれですか。「This software is ( ) for beginners.（このソフトは初心者に向いている）」',
-        options: ['appropriate', 'available', 'suitable', 'capable'],
+        options: ['suitably', 'available', 'suitable', 'capable'],
         correctAnswer: 2,
         explanation: '目的・用途（初心者の使用）に合うという適合性なので suitable が自然です。',
       },
       {
         id: 'q-suit-2',
         question: '空所に入る適切な語はどれですか。「His joke was not ( ) for such a serious meeting.（彼の冗談はそんな真剣な会議にふさわしくなかった）」',
-        options: ['suitable', 'appropriate', 'sensible', 'available'],
+        options: ['appropriately', 'appropriate', 'sensible', 'available'],
         correctAnswer: 1,
         explanation: 'その場・状況の礼儀にふさわしいかを問うので appropriate が自然です。',
       },
@@ -1363,14 +1363,14 @@ suitable は動詞 suit（似合う・都合がよい）と語根を共有して
       {
         id: 'q-suit-4',
         question: '空所に入る適切な語はどれですか。「We are looking for a ( ) location for the new store.（新店舗に適した場所を探している）」',
-        options: ['appropriate', 'sensitive', 'suitable', 'considerate'],
+        options: ['suitability', 'sensitive', 'suitable', 'considerate'],
         correctAnswer: 2,
         explanation: '目的（出店）に条件が合うかという適合性なので suitable が自然です（appropriate も文脈次第で可ですが、用途適合は suitable が基本）。',
       },
       {
         id: 'q-suit-5',
         question: '「その場・礼儀にふさわしいか」を問うときに自然な語はどれですか。',
-        options: ['suitable', 'appropriate', 'available', 'capable'],
+        options: ['sensible', 'appropriate', 'available', 'capable'],
         correctAnswer: 1,
         explanation: '社会的・文脈的なふさわしさを問うときは appropriate が自然です。',
       },
@@ -1559,9 +1559,9 @@ give someone the benefit of the doubt（疑わしきは罰せずで信じる）�
 
 ### よくある誤用
 
-⚠️ \`Speaking two languages is a big benefit over other candidates in the interview.\`（誤・不自然）。他の候補者と比べた「優位・強み」は **advantage**。benefit は「それ自体が与える恩恵」を表す語なので、他者との比較を含む文脈には合いません。
+⚠️ \`Speaking two languages is a big benefit over other candidates.\`（不自然）。ほかの人より有利だと言うときは **an advantage over 〜** の形を使います。
 
-⚠️ \`Exercise has many health advantages, like better sleep and more energy.\`（誤・不自然）。運動そのものがもたらす「恩恵」は **benefit**。advantage は「他と比べて有利な点」を表す語なので、比較を伴わない一般的な良い効果には合いません。`,
+💡 運動そのものがもたらす良い効果は **health benefits** と言うのがふつうです。health advantages は、ほかの方法と比べた利点を言うときによく合います。`,
     keyPoints: [
       'benefit＝恩恵・利益（それ自体が与える良いこと）',
       'advantage＝優位・強み（他と比べて有利）',
@@ -1571,7 +1571,7 @@ give someone the benefit of the doubt（疑わしきは罰せずで信じる）�
       {
         id: 'q-ben-1',
         question: '空所に入る適切な語はどれですか。「One ( ) of this job is free training.（この仕事の恩恵の一つは無料研修だ）」',
-        options: ['benefit', 'advantage', 'profit', 'revenue'],
+        options: ['benefit', 'beneficial', 'profit', 'revenue'],
         correctAnswer: 0,
         explanation: 'それ自体が与える良いこと（恩恵）なので benefit が自然です。',
       },
@@ -2793,7 +2793,7 @@ related は work-related（仕事に関連した）・stress-related（ストレ
       {
         id: 'q-rel-1',
         question: '空所に入る適切な語はどれですか。「Is this question ( ) to the topic?（この質問は話題に関連して適切ですか）」',
-        options: ['related', 'relevant', 'relating', 'relation'],
+        options: ['relevance', 'relevant', 'relating', 'relation'],
         correctAnswer: 1,
         explanation: '「（その話題に）関連があり適切」は relevant（relevant to 〜）。',
       },
@@ -2814,7 +2814,7 @@ related は work-related（仕事に関連した）・stress-related（ストレ
       {
         id: 'q-rel-4',
         question: '空所に入る適切な語はどれですか。「The lawyer asked for all ( ) documents.（弁護士は関連して重要な書類すべてを求めた）」',
-        options: ['related', 'relevant', 'relating', 'relation'],
+        options: ['relatively', 'relevant', 'relating', 'relation'],
         correctAnswer: 1,
         explanation: 'その件に効いてくる・重要という含みなら relevant が自然です。',
       },
@@ -6204,7 +6204,7 @@ trip は business trip・day trip のように「目的があって戻ってく�
       {
         id: 'q-travel-5',
         question: '空所に入る適切な語はどれですか。「The ( ) across the desert was long and hard.（砂漠を越える旅程は長く過酷だった）」',
-        options: ['journey', 'trip', 'travel', 'travels'],
+        options: ['journey', 'journeyed', 'traveled', 'travels'],
         correctAnswer: 0,
         explanation: '長い道のりは journey がふさわしいです。',
       },
@@ -6333,7 +6333,7 @@ SF作品で頻出する「並行世界」は、アメリカ英語では alternat
       {
         id: 'q-alternate-1',
         question: '空所に入る適切な語はどれですか。「If the flight is full, we need an ( ).（便が満席なら代替案が必要だ）」',
-        options: ['alternate', 'alter', 'altered', 'alternative'],
+        options: ['alternately', 'alter', 'altered', 'alternative'],
         correctAnswer: 3,
         explanation: '名詞「別の選択肢・代替案」は alternative です。',
       },
@@ -6346,7 +6346,7 @@ SF作品で頻出する「並行世界」は、アメリカ英語では alternat
       },
       {
         id: 'q-alternate-3',
-        question: '「代わりの・別の選択肢の」を表すのはどちらですか。',
+        question: 'イギリス英語でもアメリカ英語でも「代わりの・別の選択肢の」の意味で使えるのはどちらですか。',
         options: ['alternate', 'alternative', 'どちらも', 'どちらも違う'],
         correctAnswer: 1,
         explanation: '「代替の」は alternative。「交互の」は alternate です。',
@@ -6361,7 +6361,7 @@ SF作品で頻出する「並行世界」は、アメリカ英語では alternat
       {
         id: 'q-alternate-5',
         question: '空所に入る適切な語はどれですか。「Solar power is a clean ( ) to coal.（太陽光は石炭に代わるクリーンな選択肢だ）」',
-        options: ['alternate', 'alter', 'altering', 'alternative'],
+        options: ['alternately', 'alter', 'altering', 'alternative'],
         correctAnswer: 3,
         explanation: '「〜に代わる選択肢」は alternative to ~ です。',
       },
@@ -7766,7 +7766,7 @@ damage control は不祥事などのあとで被害の広がりを抑える「�
       {
         id: 'q-damage-4',
         question: '空所に入る適切な語はどれですか。「Smoking can ( ) your lungs.（喫煙は肺を損なう）」',
-        options: ['injure', 'injury', 'damage', 'injures'],
+        options: ['damaging', 'injury', 'damage', 'injures'],
         correctAnswer: 2,
         explanation: '臓器・組織への「損傷」は damage を使うのが自然です。',
       },
@@ -8550,7 +8550,7 @@ reach は元来「手を伸ばして届く」という物理的な動作を表�
       {
         id: 'q-reach-2',
         question: '空所に入る適切な語はどれですか。「We finally ( ) the top of the hill.（ついに丘の頂上に着いた）」',
-        options: ['arrived', 'arrived at', 'arrival', 'reached'],
+        options: ['arrived', 'reached at', 'arrival', 'reached'],
         correctAnswer: 3,
         explanation: '前置詞なしで場所をとるのは他動詞 reach です。',
       },
@@ -9889,7 +9889,7 @@ wage は古フランス語 gage（担保・誓約）と同じ語源を持ち、�
       {
         id: 'q-salary-3',
         question: '空所に入る適切な語はどれですか。「He was offered a good ( ) at the firm.（彼はその会社で良い給料を提示された）」',
-        options: ['salary', 'wage', 'wages', 'waged'],
+        options: ['salary', 'salaried', 'wages', 'waged'],
         correctAnswer: 0,
         explanation: '会社員の固定給は salary が自然です。',
       },
@@ -9968,7 +9968,7 @@ habit はラテン語 habitus（状態・身なり）、動詞 habere（持つ�
       {
         id: 'q-custom-3',
         question: '空所に入る適切な語はどれですか。「Removing shoes indoors is a local ( ).（屋内で靴を脱ぐのは土地の習慣だ）」',
-        options: ['habit', 'habits', 'habitat', 'custom'],
+        options: ['habitual', 'habits', 'habitat', 'custom'],
         correctAnswer: 3,
         explanation: '地域の「習慣・しきたり」は custom です。',
       },
@@ -10039,7 +10039,7 @@ habit はラテン語 habitus（状態・身なり）、動詞 habere（持つ�
       {
         id: 'q-shade-3',
         question: '空所に入る適切な語はどれですか。「The cat is resting in the ( ).（猫は日陰で休んでいる）」',
-        options: ['shadow', 'shadows', 'shade', 'shadowy'],
+        options: ['shady', 'shaded', 'shade', 'shadowy'],
         correctAnswer: 2,
         explanation: '涼しい「日陰」は shade です。',
       },
@@ -10204,7 +10204,7 @@ healthy は health に -y（〜の性質を持つ）、healthful は health に 
       {
         id: 'q-healthy-4',
         question: '空所に入る適切な語はどれですか。「They grow ( ) crops without chemicals.（彼らは化学薬品なしで健康な作物を育てる）」',
-        options: ['healthful', 'health', 'healthfully', 'healthy'],
+        options: ['healthily', 'health', 'healthfully', 'healthy'],
         correctAnswer: 3,
         explanation: '「（作物が）健康な・元気な」は healthy です。',
       },
@@ -10631,7 +10631,7 @@ refusal（拒否）は一回の断りを指す比較的軽い名詞ですが、r
 
 ### よくある誤用
 
-⚠️ \`The university refused her application after reviewing her test scores.\`（誤・不自然）。審査して「不合格にする・却下する」は **reject**。refuse は申し出・依頼をきっぱり断ることを表す語なので、審査プロセスを経た不合格を述べる文脈には弱すぎます。
+💡 審査して却下することは **reject** がよく表します（Her application was rejected.）。refuse も許可や申請を認めない意味で使われることがあり（The council refused him planning permission.）、申し出や依頼を断るときによく使う語です。
 
 ⚠️ \`He rejected to answer any questions from the reporters.\`（誤）。「〜するのを拒む」という語法は **refuse to do**。reject には to do を続ける語法が無いので、動詞の原形を続ける文脈には使えません。`,
     keyPoints: [
@@ -10643,7 +10643,7 @@ refusal（拒否）は一回の断りを指す比較的軽い名詞ですが、r
       {
         id: 'q-refuse-1',
         question: '空所に入る適切な語はどれですか。「The publisher ( ) his manuscript.（出版社は彼の原稿を却下した）」',
-        options: ['rejected', 'refused', 'refuses', 'refuse'],
+        options: ['rejected', 'refusal', 'refuses', 'refuse'],
         correctAnswer: 0,
         explanation: '審査して「却下する」は reject です。',
       },
@@ -10664,7 +10664,7 @@ refusal（拒否）は一回の断りを指す比較的軽い名詞ですが、r
       {
         id: 'q-refuse-4',
         question: '空所に入る適切な語はどれですか。「Her application was ( ).（彼女の応募は不合格になった）」',
-        options: ['rejected', 'refused', 'refuse', 'refuses'],
+        options: ['rejected', 'refusing', 'refuse', 'refuses'],
         correctAnswer: 0,
         explanation: '応募が「不合格・却下」は reject（受け身 rejected）です。',
       },
@@ -10710,7 +10710,7 @@ realize はアメリカ英語の綴りで、イギリス英語では realise と
 
 ### よくある誤用
 
-⚠️ \`I didn't notice how important the meeting was until it was too late.\`（誤・不自然）。重要さを頭で「理解する・悟る」は **realize**。notice は五感で表面的に気づくことを表す語なので、重要性の理解には弱すぎます。
+💡 重要さを頭で「理解する・悟る」ことは **realize** がよく表します（I didn\'t realize how important the meeting was.）。notice は目や耳で気づくことが中心の語です。
 
 ⚠️ \`She realized a new poster on the wall as she walked past.\`（誤）。目で見て「気づく」は **notice**。realize は頭の中で事実・重要さを理解することを表す語なので、掲示物を見かけただけの場面には強すぎます。`,
     keyPoints: [
@@ -10722,14 +10722,14 @@ realize はアメリカ英語の綴りで、イギリス英語では realise と
       {
         id: 'q-notice-1',
         question: '空所に入る適切な語はどれですか。「Suddenly I ( ) how important she was to me.（突然、彼女が自分にどれほど大切か悟った）」',
-        options: ['noticed', 'realized', 'notice', 'notices'],
+        options: ['realizing', 'realized', 'noticing', 'notices'],
         correctAnswer: 1,
         explanation: '重要さを頭で「悟る・理解する」は realize です。',
       },
       {
         id: 'q-notice-2',
         question: '空所に入る適切な語はどれですか。「Did you ( ) that he changed his hair?（彼が髪型を変えたのに気づいた？）」',
-        options: ['realize', 'realized', 'notice', 'realizes'],
+        options: ['realizing', 'realized', 'notice', 'realizes'],
         correctAnswer: 2,
         explanation: '見て「気づく」は notice が自然です。',
       },
@@ -11506,7 +11506,7 @@ practicable は as soon as practicable（実行可能になり次第）、so far
       {
         id: 'q-practical-1',
         question: '空所に入る適切な語はどれですか。「Is this schedule ( ) with our budget?（この予定は予算内で実行可能？）」',
-        options: ['practical', 'practicable', 'practically', 'practice'],
+        options: ['practicing', 'practicable', 'practically', 'practice'],
         correctAnswer: 1,
         explanation: '「実行可能な」は practicable です。',
       },
@@ -13886,7 +13886,7 @@ be famous for も be infamous for も同じ形をとるため、判断の手が�
       {
         id: 'q-famous-1',
         question: '空所に入る適切な語はどれですか。「The area is ( ) for its high crime rate.（その地域は犯罪率の高さで悪名高い）」',
-        options: ['infamous', 'famous', 'fame', 'famously'],
+        options: ['infamous', 'infamy', 'fame', 'famously'],
         correctAnswer: 0,
         explanation: '悪い評判で「悪名高い」は infamous です。',
       },
@@ -14506,7 +14506,7 @@ high は程度・地位・音の高さなど、tall には広がらない抽象�
 
 ### よくある誤用
 
-⚠️ \`The mountain is very tall, covered with snow at the top.\`（誤・不自然）。山のような対象の「高さ」は **high**。tall は人・木・ビルなど縦に細長いものの背の高さを表す語なので、山には合いません。
+💡 山の高さには **high** を使うのが基本です（a high mountain）。the world\'s tallest mountain のように tall が使われることもあります。人の背の高さには tall を使います。
 
 ⚠️ \`He is one of the highest students in his class.\`（誤）。人の「背が高い」は **tall**。high は位置・程度の高さを表す語なので、人の身長には使いません。`,
     keyPoints: [
@@ -14518,16 +14518,16 @@ high は程度・地位・音の高さなど、tall には広がらない抽象�
       {
         id: 'q-tall-1',
         question: '空所に入る適切な語はどれですか。「Mt. Fuji is a very ( ) mountain.（富士山はとても高い山だ）」',
-        options: ['tall', 'taller', 'high', 'highly'],
+        options: ['height', 'taller', 'high', 'highly'],
         correctAnswer: 2,
         explanation: '山の高さは high（a high mountain）です。',
       },
       {
         id: 'q-tall-2',
-        question: '空所に入る適切な語はどれですか。「Giraffes have very ( ) necks.（キリンはとても長い首を持つ）」',
+        question: '空所に入る適切な語はどれですか。「Giraffes are very ( ) animals.（キリンはとても背の高い動物だ）」',
         options: ['high', 'tall', 'highly', 'height'],
         correctAnswer: 1,
-        explanation: '縦に長い「背の高い（首）」は tall が自然です。',
+        explanation: 'キリンのように縦に長いものの「背の高さ」は tall です。',
       },
       {
         id: 'q-tall-3',
@@ -15218,7 +15218,7 @@ rise は名詞としても頻繁に使われ、a rise in prices（物価の上�
       {
         id: 'q-arise-1',
         question: '空所に入る適切な語はどれですか。「A dispute ( ) over the boundary.（境界をめぐって争いが生じた）」',
-        options: ['rose', 'raised', 'rises', 'arose'],
+        options: ['risen', 'raised', 'rising', 'arose'],
         correctAnswer: 3,
         explanation: '問題・争いが「生じた」は arise の過去 arose です。',
       },
@@ -15239,7 +15239,7 @@ rise は名詞としても頻繁に使われ、a rise in prices（物価の上�
       {
         id: 'q-arise-4',
         question: '空所に入る適切な語はどれですか。「Steam ( ) from the hot spring.（温泉から湯気がのぼった）」',
-        options: ['rose', 'arose', 'raised', 'arises'],
+        options: ['rose', 'risen', 'raised', 'rising'],
         correctAnswer: 0,
         explanation: '物理的に「のぼった」は rise の過去 rose です。',
       },
@@ -15483,7 +15483,7 @@ sociable も social も、society（社会）と同じく、ラテン語 socius�
       {
         id: 'q-sociable-5',
         question: '空所に入る適切な語はどれですか。「The club holds a ( ) gathering every month.（クラブは毎月親睦会を開く）」',
-        options: ['sociable', 'social', 'society', 'sociably'],
+        options: ['socially', 'social', 'society', 'sociably'],
         correctAnswer: 1,
         explanation: '「親睦の（集まり）」は social（social gathering）です。',
       },
@@ -16008,7 +16008,7 @@ immigrant（入ってくる移住者）・emigrant（出ていく移住者）に
       {
         id: 'q-emigrate-2',
         question: '空所に入る適切な語はどれですか。「Many people ( ) from Europe during the war.（戦時中、多くが欧州を出て移住した）」',
-        options: ['immigrated', 'immigrate', 'emigrated', 'immigrates'],
+        options: ['emigrant', 'emigration', 'emigrated', 'emigrates'],
         correctAnswer: 2,
         explanation: '出発国（from Europe）を出るので emigrate です。',
       },
@@ -16022,7 +16022,7 @@ immigrant（入ってくる移住者）・emigrant（出ていく移住者）に
       {
         id: 'q-emigrate-4',
         question: '空所に入る適切な語はどれですか。「The country welcomed ( ) from many nations.（その国は多くの国からの移民を歓迎した）」',
-        options: ['emigrants', 'emigrate', 'immigrants', 'emigrated'],
+        options: ['immigrations', 'emigrate', 'immigrants', 'emigrated'],
         correctAnswer: 2,
         explanation: '入ってくる移民は immigrant です。',
       },
@@ -16250,7 +16250,7 @@ continually（断続的に・たびたび）と continuously（連続して・�
       {
         id: 'q-continual-3',
         question: '空所に入る適切な語はどれですか。「We suffered ( ) power cuts all week.（一週間、たびたびの停電に悩まされた）」',
-        options: ['continuous', 'continual', 'continue', 'continuum'],
+        options: ['continuously', 'continual', 'continue', 'continuum'],
         correctAnswer: 1,
         explanation: '何度も繰り返す停電は continual です。',
       },
@@ -17526,7 +17526,7 @@ customer は「習慣・関税」を意味するラテン語 custuma に由来�
       {
         id: 'q-client-1',
         question: '空所に入る適切な語はどれですか。「The café has many regular ( ).（そのカフェには常連客が多い）」',
-        options: ['clients', 'patients', 'guests', 'customers'],
+        options: ['clients', 'patients', 'passengers', 'customers'],
         correctAnswer: 3,
         explanation: '店で買う客は customer です。',
       },
@@ -18552,7 +18552,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
       {
         id: 'q-assume-1',
         question: '空所に入る適切な語はどれですか。「Everyone is ( ) innocent until proven guilty.（有罪と証明されるまで無罪と推定される）」',
-        options: ['assumed', 'assuming', 'presuming', 'presumed'],
+        options: ['presume', 'assuming', 'presuming', 'presumed'],
         correctAnswer: 3,
         explanation: '法の原則は presumed innocent です。',
       },
@@ -18636,7 +18636,7 @@ weary は world-weary（世間に疲れ果てた・厭世的な）、battle-wear
       {
         id: 'q-especially-2',
         question: '空所に入る適切な語はどれですか。「These shoes are ( ) designed for running.（この靴は走るために特別に設計されている）」',
-        options: ['especially', 'specially', 'especial', 'specialty'],
+        options: ['specialist', 'specially', 'especial', 'specialty'],
         correctAnswer: 1,
         explanation: '目的のための設計なので specially designed です。',
       },
@@ -19655,7 +19655,7 @@ take 単体は「取る」ですが、after は「後を追いかける」、ove
       },
       {
         id: 'q-takeafter-2',
-        question: '空所に入る適切な語はどれですか。「A rival firm attempted to take ( ) the struggling airline last year.」',
+        question: '空所に入る適切な語はどれですか。「A rival firm attempted to take ( ) the struggling airline last year.」（ライバル会社が昨年、経営難の航空会社の買収を試みた）',
         options: ['after', 'over', 'in', 'on'],
         correctAnswer: 1,
         explanation: '会社を乗っ取る・買収するという意味なので take over。',
@@ -20332,14 +20332,14 @@ call on（フォーマルには call upon）は「（人に）正式に〜する
       {
         id: 'q-callfor-2',
         question: '空所に入る適切な語はどれですか。「Human rights groups have called ( ) the government to release the prisoners.」',
-        options: ['for', 'on', 'off', 'up'],
+        options: ['at', 'on', 'off', 'up'],
         correctAnswer: 1,
         explanation: '人・団体に要求するは call on（+ to不定詞）。',
       },
       {
         id: 'q-callfor-3',
-        question: '空所に入る適切な語はどれですか。「I called ( ) my grandmother on my way home from work.」',
-        options: ['for', 'on', 'up', 'off'],
+        question: '空所に入る適切な語はどれですか。「I called ( ) my grandmother on my way home from work.」（仕事帰りに祖母の家に立ち寄った）',
+        options: ['at', 'on', 'of', 'off'],
         correctAnswer: 1,
         explanation: '人を短時間訪問するは call on。',
       },
@@ -20417,7 +20417,7 @@ call up の最も日常的な意味は「電話をかける」で、"I'll call y
       {
         id: 'q-calloff-3',
         question: '空所に入る適切な語はどれですか。「Thousands of army reservists were called ( ) during the crisis.」',
-        options: ['off', 'up', 'for', 'on'],
+        options: ['off', 'up', 'of', 'at'],
         correctAnswer: 1,
         explanation: '予備役を招集するは call up。',
       },
@@ -20489,7 +20489,7 @@ in は「外から内側へ」、out は「内から外へ」向かう方向を�
       {
         id: 'q-callin-1',
         question: '空所に入る適切な語はどれですか。「I felt terrible, so I called ( ) sick this morning.」',
-        options: ['out', 'in', 'off', 'up'],
+        options: ['at', 'in', 'of', 'up'],
         correctAnswer: 1,
         explanation: '欠勤を電話で連絡するという意味なので call in sick。',
       },
@@ -20503,7 +20503,7 @@ in は「外から内側へ」、out は「内から外へ」向かう方向を�
       {
         id: 'q-callin-3',
         question: '「専門家を現場に呼んだ」を表す文として自然なものはどれですか。',
-        options: ['They called out an expert.', 'They called in an expert.', 'They called off an expert.', 'They called up an expert.'],
+        options: ['They called at an expert.', 'They called in an expert.', 'They called off an expert.', 'They called up an expert.'],
         correctAnswer: 1,
         explanation: '助けを呼び寄せるという意味では call in が使われます。',
       },
@@ -20829,7 +20829,7 @@ down は「上から下へ抑え込む」イメージ、out は「内から外�
     quiz: [
       {
         id: 'q-putdown-1',
-        question: '空所に入る適切な語はどれですか。「Please stop putting me ( ) in front of my colleagues.」',
+        question: '空所に入る適切な語はどれですか。「Please stop putting me ( ) in front of my colleagues.」（同僚の前で私をけなすのはやめて）',
         options: ['out', 'down', 'off', 'on'],
         correctAnswer: 1,
         explanation: '人をけなすという意味なので put down。',
@@ -20844,7 +20844,7 @@ down は「上から下へ抑え込む」イメージ、out は「内から外�
       {
         id: 'q-putdown-3',
         question: '「気分を害する・困惑する」を表す定型表現はどれですか。',
-        options: ['be put down', 'be put out', 'be put off', 'be put up'],
+        options: ['be put down', 'be put out', 'be put by', 'be put up'],
         correctAnswer: 1,
         explanation: '受動態の be put out が「迷惑をかけられ気分を害する」という定型表現です。',
       },
@@ -21003,14 +21003,14 @@ over は「障壁の上を越えていく」イメージなので、get over は
       {
         id: 'q-getover-1',
         question: '空所に入る適切な語はどれですか。「It took him a long time to get ( ) the loss of his job.」',
-        options: ['through', 'over', 'around', 'along'],
+        options: ['at', 'over', 'around', 'along'],
         correctAnswer: 1,
         explanation: 'ショックからの回復は get over。',
       },
       {
         id: 'q-getover-2',
         question: '空所に入る適切な語はどれですか。「We finally got ( ) the busiest week of the year.」',
-        options: ['over', 'through', 'along', 'around'],
+        options: ['at', 'through', 'along', 'around'],
         correctAnswer: 1,
         explanation: '忙しい期間をやり遂げたのは get through。',
       },
@@ -21089,7 +21089,7 @@ around は「対象の周りを回り込む」イメージなので、get around
     quiz: [
       {
         id: 'q-getaround-1',
-        question: '空所に入る適切な語はどれですか。「Clever lawyers sometimes find ways to get ( ) the regulations.」',
+        question: '空所に入る適切な語はどれですか。「Clever lawyers sometimes find ways to get ( ) the regulations.」（頭の切れる弁護士は、規制をかいくぐる方法を見つけることがある）',
         options: ['along with', 'around', 'through', 'over'],
         correctAnswer: 1,
         explanation: '規則を回避するは get around。',
@@ -21104,7 +21104,7 @@ around は「対象の周りを回り込む」イメージなので、get around
       {
         id: 'q-getaround-3',
         question: '空所に入る適切な語はどれですか。「Word ( ) that the CEO was planning to resign.」',
-        options: ['got over', 'got through', 'got along', 'got around'],
+        options: ['got over', 'got at', 'got along', 'got around'],
         correctAnswer: 3,
         explanation: '情報・噂が広まるは get around。',
       },
@@ -21807,7 +21807,7 @@ down は「下方に押し下げる」イメージなので、turn down は相�
           'She never turned down for the meeting.',
           'She never turned up for the meeting.',
           'She never turned into the meeting.',
-          'She never turned out for the meeting.',
+          'She never turned off for the meeting.',
         ],
         correctAnswer: 1,
         explanation: '人が現れる・到着するは turn up。',
@@ -22041,21 +22041,21 @@ off は「距離を保って接触を断つ」イメージなので、hold off �
       {
         id: 'q-holdoff-1',
         question: '空所に入る適切な語はどれですか。「We decided to ( ) on signing the contract until next week.（契約への署名は来週まで見合わせることにした）」',
-        options: ['hold out', 'hold off', 'hold over', 'hold onto'],
+        options: ['hold together', 'hold off', 'hold over', 'hold onto'],
         correctAnswer: 1,
         explanation: '決定を先延ばしにするのは hold off (on)。',
       },
       {
         id: 'q-holdoff-2',
         question: '空所に入る適切な語はどれですか。「The defenders managed to ( ) against the siege for months.」',
-        options: ['hold off', 'hold out', 'hold back', 'hold up'],
+        options: ['hold off', 'hold out', 'hold back', 'hold over'],
         correctAnswer: 1,
         explanation: '持ちこたえたのは hold out。',
       },
       {
         id: 'q-holdoff-3',
         question: '空所に入る適切な語はどれですか。「Fortunately, the storm ( ) until after the outdoor wedding.」',
-        options: ['held out', 'held back', 'held off', 'held up'],
+        options: ['held out', 'held against', 'held off', 'held up'],
         correctAnswer: 2,
         explanation: '嵐がまだ始まらなかったのは hold off。',
       },
@@ -22149,7 +22149,7 @@ up は「その場に立ち止まらせる」イメージなので、hold up は
       {
         id: 'q-holdup-4',
         question: '空所に入る適切な語はどれですか。「Police had to ( ) the crowd to let the ambulance through.」',
-        options: ['hold up', 'hold back', 'hold out', 'hold off'],
+        options: ['hold over', 'hold back', 'hold out', 'hold on'],
         correctAnswer: 1,
         explanation: '人混みを押しとどめるのは hold back。',
       },
@@ -22214,7 +22214,7 @@ on は「今の状態に接触し続ける」イメージ、over は「本来の
       {
         id: 'q-holdon-1',
         question: '空所に入る適切な語はどれですか。「Could you hold ( ) a moment while I get the file?」',
-        options: ['over', 'on', 'off', 'up'],
+        options: ['over', 'on', 'against', 'together'],
         correctAnswer: 1,
         explanation: '電話や会話で待ってもらうという意味なので hold on。',
       },
@@ -22911,7 +22911,7 @@ up は「バラバラなものを引き上げてひとまとまりにする」�
       {
         id: 'q-makeupoff-1',
         question: '空所に入る適切な語はどれですか。「They had a huge argument but made ( ) the next morning.」',
-        options: ['off', 'up', 'out', 'for'],
+        options: ['over', 'up', 'out', 'for'],
         correctAnswer: 1,
         explanation: '仲直りするという意味なので make up。',
       },
@@ -23348,14 +23348,14 @@ around は「対象の周りをぐるりと回して全員に行き渡らせる�
       {
         id: 'q-passaroundover-1',
         question: '空所に入る適切な語はどれですか。「Could you pass the photos ( ) so everyone can see them?」',
-        options: ['over', 'around', 'up', 'for'],
+        options: ['by', 'around', 'off', 'for'],
         correctAnswer: 1,
         explanation: '順に回して共有するという意味なので pass around。',
       },
       {
         id: 'q-passaroundover-2',
         question: '空所に入る適切な語はどれですか。「She was passed ( ) for the promotion three times.」',
-        options: ['around', 'over', 'up', 'on'],
+        options: ['around', 'over', 'off', 'out'],
         correctAnswer: 1,
         explanation: '昇進で見過ごされるという意味なので pass over。',
       },
@@ -23449,14 +23449,14 @@ for は「何かの代わりに、その象徴として立つ」イメージな�
       {
         id: 'q-standfor-3',
         question: '空所に入る適切な語はどれですか。「I won’t ( ) such rude behavior in my classroom.」',
-        options: ['stand by', 'stand for', 'stand out', 'stand up for'],
+        options: ['stand down', 'stand for', 'stand out', 'stand up for'],
         correctAnswer: 1,
         explanation: '否定文で「容認しない」は stand for。',
       },
       {
         id: 'q-standfor-4',
         question: '空所に入る適切な語はどれですか。「Despite the scandal, her closest friends continued to ( ) her.」',
-        options: ['stand for', 'stand out', 'stand by', 'stand up'],
+        options: ['stand for', 'stand out', 'stand by', 'stand in'],
         correctAnswer: 2,
         explanation: '困難な状況で支え続けるのは stand by。',
       },
@@ -23524,7 +23524,7 @@ out は「背景から前方へ突出して立つ」イメージなので、stan
       {
         id: 'q-standout-2',
         question: '空所に入る適切な語はどれですか。「It’s important to teach children to ( ) themselves when bullied.」',
-        options: ['stand out', 'stand up for', 'stand by', 'stand for'],
+        options: ['stand out', 'stand up for', 'stand in', 'stand for'],
         correctAnswer: 1,
         explanation: '自分を擁護するのは stand up for。',
       },
@@ -23610,7 +23610,7 @@ down は「地位から低い位置へ下がる」イメージ、in for は「�
       {
         id: 'q-standdown-2',
         question: '空所に入る適切な語はどれですか。「Paula agreed to stand ( ) her manager while he was on sick leave.」',
-        options: ['down', 'in for', 'for', 'out'],
+        options: ['down', 'in for', 'on', 'out'],
         correctAnswer: 1,
         explanation: '代理を務めるという意味なので stand in for。',
       },
@@ -24035,7 +24035,7 @@ into は「内部へ視線を入れて奥まで探る」イメージなので、
     quiz: [
       {
         id: 'q-lookinto-1',
-        question: '空所に入る適切な語はどれですか。「The committee agreed to ( ) the allegations of misconduct.」',
+        question: '空所に入る適切な語はどれですか。「The committee agreed to ( ) the allegations of misconduct.」（委員会は不正の申し立てを調査することで合意した）',
         options: ['look over', 'look into', 'look up to', 'look down on'],
         correctAnswer: 1,
         explanation: '本格的に調査するのは look into。',
@@ -24122,14 +24122,14 @@ up to は「高い位置にあるものを見上げる」イメージなので�
     quiz: [
       {
         id: 'q-lookupto-1',
-        question: '空所に入る適切な語はどれですか。「As a child, I always ( ) my older sister.」',
+        question: '空所に入る適切な語はどれですか。「As a child, I always ( ) my older sister.」（子どものころ、ずっと姉を尊敬していた）',
         options: ['looked down on', 'looked up to', 'looked into', 'looked over'],
         correctAnswer: 1,
         explanation: '尊敬していたのは look up to。',
       },
       {
         id: 'q-lookupto-2',
-        question: '空所に入る適切な語はどれですか。「It’s unfair to ( ) people just because they have a different job.」',
+        question: '空所に入る適切な語はどれですか。「It’s unfair to ( ) people just because they have a different job.」（仕事が違うというだけで人を見下すのはよくない）',
         options: ['look up to', 'look down on', 'look into', 'look over'],
         correctAnswer: 1,
         explanation: '見下すのは look down on。',
@@ -24653,7 +24653,7 @@ in は「内側へ」という方向だけを示すので、「押し入る」�
       {
         id: 'q-breakinto-2',
         question: '空所に入る適切な語はどれですか。「He wanted to break ( ) the music industry.」',
-        options: ['in', 'into', 'away', 'up'],
+        options: ['in', 'into', 'away', 'off'],
         correctAnswer: 1,
         explanation: '業界に参入するという意味で目的語を伴うので break into。',
       },
@@ -24733,14 +24733,14 @@ across は「向こう側から視界を横切って入ってくる」イメー�
       {
         id: 'q-comeacross-1',
         question: '空所に入る適切な語はどれですか。「While sorting through old boxes, I ( ) my grandmother’s diary.」',
-        options: ['came up with', 'came across', 'came about', 'came by'],
+        options: ['came up with', 'came across', 'came about', 'came out'],
         correctAnswer: 1,
         explanation: '偶然見つけたのは come across。',
       },
       {
         id: 'q-comeacross-2',
         question: '空所に入る適切な語はどれですか。「The engineers finally ( ) a clever solution to the bug.」',
-        options: ['came across', 'came by', 'came up with', 'came about'],
+        options: ['came down with', 'came into', 'came up with', 'came about'],
         correctAnswer: 2,
         explanation: '解決策を考え出したのは come up with。',
       },
@@ -24827,7 +24827,7 @@ about は「周囲に生じ広がる」イメージなので、come about は出
       {
         id: 'q-comeabout-2',
         question: '空所に入る適切な語はどれですか。「Reliable used cars at that price are hard to ( ) these days.」',
-        options: ['come about', 'come across', 'come by', 'come up with'],
+        options: ['come about', 'come down with', 'come by', 'come into'],
         correctAnswer: 2,
         explanation: '入手しにくいものを手に入れるのは come by。',
       },
@@ -24999,7 +24999,7 @@ into は「外にあったものが内側へ入り込む」イメージ、off �
       {
         id: 'q-comeintooff-2',
         question: '空所に入る適切な語はどれですか。「The surprise party came ( ) better than we expected.」',
-        options: ['into', 'off', 'across', 'down with'],
+        options: ['into', 'off', 'about', 'down with'],
         correctAnswer: 1,
         explanation: '計画通りにうまくいくという意味なので come off。',
       },
@@ -25100,7 +25100,7 @@ over は「対象の表面を上からなぞるように見渡す」イメージ
       {
         id: 'q-goover-4',
         question: 'go over の言い換えとして最も適切なものはどれですか。',
-        options: ['review', 'experience', 'be approved', 'examine in minute detail'],
+        options: ['review', 'experience', 'be approved', 'cancel'],
         correctAnswer: 0,
         explanation: 'go over は「見直す・確認する」（review）という意味です。',
       },
@@ -25252,7 +25252,7 @@ off は「静止状態が切り替わって作動する」イメージ、under �
       {
         id: 'q-goundr-1',
         question: '空所に入る適切な語はどれですか。「The fire alarm suddenly went ( ) in the middle of the night.」',
-        options: ['under', 'off', 'through', 'down'],
+        options: ['under', 'off', 'through', 'over'],
         correctAnswer: 1,
         explanation: 'アラームが鳴るという意味なので go off。',
       },
@@ -25519,14 +25519,14 @@ on は「同じ状態のまま前へ持ち続ける」イメージなので、ke
       {
         id: 'q-keepon-2',
         question: '空所に入る適切な語はどれですか。「During the meeting, please ( ) the agenda items only.」',
-        options: ['keep on', 'keep to', 'keep off', 'keep up with'],
+        options: ['keep in', 'keep to', 'keep off', 'keep up with'],
         correctAnswer: 1,
         explanation: '話題から外れないよう求めるのは keep to。',
       },
       {
         id: 'q-keepon-3',
         question: '空所に入る適切な語はどれですか。「Hikers are advised to ( ) the marked trail at all times.」',
-        options: ['keep on', 'keep off', 'keep to', 'keep up with'],
+        options: ['keep in', 'keep off', 'keep to', 'keep up with'],
         correctAnswer: 2,
         explanation: '決められた道から外れないよう求めるのも keep to。',
       },
@@ -25965,7 +25965,7 @@ in は「内側へ入り込む・縮こまる」イメージで、日照時間�
       {
         id: 'q-drawin-4',
         question: '「販売員は彼女を話に引き込もうとした」を最も自然に表す文はどれですか。',
-        options: ['The salesman tried to draw her near.', 'The salesman tried to draw her in.', 'The salesman tried to draw her out.', 'The salesman tried to draw her back.'],
+        options: ['The salesman tried to draw her near.', 'The salesman tried to draw her in.', 'The salesman tried to draw her level.', 'The salesman tried to draw her back.'],
         correctAnswer: 1,
         explanation: '人を巻き込むという意味では draw in が使われます。',
       },
@@ -26470,7 +26470,7 @@ out は「計算・思考の過程を経て答えを外へ導き出す」イメ�
       {
         id: 'q-workout-2',
         question: '空所に入る適切な語はどれですか。「She’s been ( ) her Spanish pronunciation for months now.」',
-        options: ['working out', 'working through', 'working on', 'working up'],
+        options: ['working out', 'working off', 'working on', 'working up'],
         correctAnswer: 2,
         explanation: '継続的に取り組んでいるのは work on。',
       },
@@ -26636,7 +26636,7 @@ off は「本体から切り離して外へ出す」イメージ、in は「別�
       {
         id: 'q-workoff-1',
         question: '空所に入る適切な語はどれですか。「He works ( ) his stress by playing basketball on weekends.」',
-        options: ['in', 'off', 'out', 'up'],
+        options: ['in', 'off', 'at', 'up'],
         correctAnswer: 1,
         explanation: '運動でストレスを発散するという意味なので work off。',
       },
@@ -26816,7 +26816,7 @@ up は「背後から押し上げて補強する」イメージなので、back 
       {
         id: 'q-backup-2',
         question: '空所に入る適切な語はどれですか。「Facing strong opposition, the mayor eventually ( ) from the proposal.」',
-        options: ['backed up', 'backed down', 'backed out', 'backed away'],
+        options: ['backed up', 'backed down', 'backed in', 'backed onto'],
         correctAnswer: 1,
         explanation: '提案を撤回したのは back down。',
       },
@@ -26903,7 +26903,7 @@ out は「合意という枠組みの外側へ後ろ向きに抜け出る」イ�
       {
         id: 'q-backout-2',
         question: '空所に入る適切な語はどれですか。「Slowly, she ( ) the growling dog.」',
-        options: ['backed out of', 'backed away from', 'backed up', 'backed down from'],
+        options: ['backed out of', 'backed away from', 'backed up', 'backed away with'],
         correctAnswer: 1,
         explanation: '物理的に後ずさりしたのは back away from。',
       },
@@ -26982,7 +26982,7 @@ off は「圧力や接触を切り離して離れる」イメージ、onto は�
       {
         id: 'q-backoffonto-1',
         question: '空所に入る適切な語はどれですか。「The reporters finally backed ( ) after his lawyer intervened.」',
-        options: ['onto', 'off', 'out', 'away'],
+        options: ['onto', 'off', 'in', 'over'],
         correctAnswer: 1,
         explanation: '追及や圧力をやめるという意味なので back off。',
       },
@@ -27156,7 +27156,7 @@ up は「隙間や傷口を詰めて閉じる」イメージなので、close up
       {
         id: 'q-closeup-1',
         question: '空所に入る適切な語はどれですか。「The little cafe usually ( ) around 5 p.m. on weekdays.」',
-        options: ['closes off', 'closes up', 'closes down', 'closes in on'],
+        options: ['closes off', 'closes up', 'closes out', 'closes in on'],
         correctAnswer: 1,
         explanation: '一時的に閉店するのは close up。',
       },
@@ -27249,7 +27249,7 @@ out は「内側にあるものを最後まで出し切って終わらせる」�
       {
         id: 'q-closeout-2',
         question: '空所に入る適切な語はどれですか。「We are going to close ( ) our new house next Friday.」',
-        options: ['out', 'on', 'off', 'up'],
+        options: ['out', 'on', 'of', 'at'],
         correctAnswer: 1,
         explanation: '住宅購入契約を成立させるという意味なので close on。',
       },
@@ -27934,14 +27934,14 @@ in は「中へ入ってくる」動き、down は「下へ倒れる」動きを
       {
         id: 'q-blowindown-1',
         question: '空所に入る適切な語はどれですか。「He just blew ( ) from out of town without any warning.」',
-        options: ['down', 'in', 'out', 'through'],
+        options: ['down', 'in', 'out', 'off'],
         correctAnswer: 1,
         explanation: '予告なくふらっと現れるという意味なので blow in。',
       },
       {
         id: 'q-blowindown-2',
         question: '空所に入る適切な語はどれですか。「The old fence was blown ( ) in last night\'s storm.」',
-        options: ['in', 'down', 'up', 'off'],
+        options: ['through', 'down', 'up', 'off'],
         correctAnswer: 1,
         explanation: '強風で倒れるという意味なので blow down。',
       },
@@ -28122,7 +28122,7 @@ in は「列や会話の内側に刃を入れるように割り込む」イメ�
       {
         id: 'q-cutin-3',
         question: '空所に入る適切な語はどれですか。「The old engine ( ) twice during our drive up the mountain.」',
-        options: ['cut in', 'cut off', 'cut down on', 'cut out'],
+        options: ['cut back', 'cut across', 'cut down on', 'cut out'],
         correctAnswer: 3,
         explanation: 'エンジンが止まったのも cut out。',
       },
@@ -28201,7 +28201,7 @@ back は「元の状態・低い水準へ戻す」イメージ、through は「�
       {
         id: 'q-cutback-2',
         question: '空所に入る適切な語はどれですか。「Her clear explanation cut ( ) all the confusing jargon.」',
-        options: ['back', 'through', 'off', 'down'],
+        options: ['up', 'through', 'off', 'in'],
         correctAnswer: 1,
         explanation: '複雑な内容の本質を突くという意味なので cut through。',
       },
@@ -28548,7 +28548,7 @@ through は「表面を突き抜けて奥まで見通す」イメージなので
       {
         id: 'q-seethrough-2',
         question: '空所に入る適切な語はどれですか。「Don’t worry about the catering — I’ll ( ) it.」',
-        options: ['see through', 'see off', 'see to', 'see about'],
+        options: ['see through', 'see off', 'see to', 'see out'],
         correctAnswer: 2,
         explanation: '手配を引き受けるのは see to。',
       },
@@ -28714,7 +28714,7 @@ out は「終わりの地点まで一緒に出て行く」イメージ、in は�
       {
         id: 'q-seeout-1',
         question: '空所に入る適切な語はどれですか。「Thanks for coming. Let me see you ( ).」',
-        options: ['in', 'out', 'about', 'to'],
+        options: ['at', 'out', 'about', 'to'],
         correctAnswer: 1,
         explanation: '客を戸口まで見送るという意味なので see out。',
       },
@@ -29067,7 +29067,7 @@ ahead は「時間軸上の先」へ視線を向けるイメージで、まだ�
       {
         id: 'q-thinkahead-2',
         question: '空所に入る適切な語はどれですか。「Sorry, don\'t mind me — I was just thinking ( ).」',
-        options: ['ahead', 'aloud', 'of', 'out'],
+        options: ['up', 'aloud', 'of', 'out'],
         correctAnswer: 1,
         explanation: '独り言のように考えを口にしたという意味なので think aloud。',
       },
@@ -29247,7 +29247,7 @@ out は「良好だった枠組みの外へ関係が落ちて出る」イメー�
       },
       {
         id: 'q-fallout-3',
-        question: '空所に入る適切な語はどれですか。「He ( ) her the very first time they spoke.」',
+        question: '空所に入る適切な語はどれですか。「He ( ) her the very first time they spoke.」（初めて話したその時に、彼は彼女を好きになった）',
         options: ['fell out with', 'fell back on', 'fell for', 'fell through'],
         correctAnswer: 2,
         explanation: '恋に落ちたのも fall for。',
@@ -29926,14 +29926,14 @@ back は「元いた場所より後ろの位置へ」向かう方向、away は�
       {
         id: 'q-dropback-1',
         question: '空所に入る適切な語はどれですか。「He was leading the race but dropped ( ) in the final lap.」',
-        options: ['away', 'back', 'off', 'out'],
+        options: ['up', 'back', 'in', 'by'],
         correctAnswer: 1,
         explanation: '順位が後方に下がるという意味なので drop back。',
       },
       {
         id: 'q-dropback-2',
         question: '空所に入る適切な語はどれですか。「Public support for the reform gradually dropped ( ).」',
-        options: ['back', 'away', 'in', 'by'],
+        options: ['on', 'away', 'in', 'by'],
         correctAnswer: 1,
         explanation: '支持が徐々に失われるという意味なので drop away。',
       },
@@ -30186,7 +30186,7 @@ back は「出発点という過去の位置へ戻る」イメージ、down は�
       {
         id: 'q-headbackdown-1',
         question: '空所に入る適切な語はどれですか。「It is getting late, so we should head ( ) to the hotel.」',
-        options: ['down', 'back', 'off', 'for'],
+        options: ['of', 'back', 'at', 'for'],
         correctAnswer: 1,
         explanation: '元の場所へ戻るという意味なので head back。',
       },
@@ -30366,7 +30366,7 @@ out は「駐車スペースや合意の枠組みの外へ引き出る」イメ�
       },
       {
         id: 'q-pullout-2',
-        question: '空所に入る適切な語はどれですか。「She had to ( ) to answer an urgent phone call.」',
+        question: '空所に入る適切な語はどれですか。「She had to ( ) to answer an urgent phone call.」（急ぎの電話に出るため、車を道の端に寄せなければならなかった）',
         options: ['pull out', 'pull off', 'pull over', 'pull through'],
         correctAnswer: 2,
         explanation: '車を道端に寄せて止めたのは pull over。',
@@ -30374,7 +30374,7 @@ out は「駐車スペースや合意の枠組みの外へ引き出る」イメ�
       {
         id: 'q-pullout-3',
         question: '空所に入る適切な語はどれですか。「A car suddenly ( ) in front of us without signaling.」',
-        options: ['pulled over', 'pulled out', 'pulled through', 'pulled off'],
+        options: ['pulled apart', 'pulled out', 'pulled through', 'pulled off'],
         correctAnswer: 1,
         explanation: '車線に出てきたのも pull out。',
       },
@@ -30446,7 +30446,7 @@ up は「動きを引き上げて止める」イメージ、together は「バ�
       {
         id: 'q-pullup-1',
         question: '空所に入る適切な語はどれですか。「A taxi pulled ( ) right in front of the hotel.」',
-        options: ['together', 'up', 'out', 'over'],
+        options: ['together', 'up', 'apart', 'through'],
         correctAnswer: 1,
         explanation: '車が停止するという意味なので pull up。',
       },
@@ -30885,7 +30885,7 @@ up は「情報が見つかって目の前に浮かび上がる」イメージ�
       {
         id: 'q-lookup-2',
         question: '空所に入る適切な語はどれですか。「Please look ( ) these documents and tell me if anything is missing.」',
-        options: ['up', 'through', 'for', 'after'],
+        options: ['up', 'through', 'forward', 'ahead'],
         correctAnswer: 1,
         explanation: '書類を一通り見て確認するので look through。',
       },
@@ -30966,7 +30966,7 @@ up は「自分の手元・生活の中に引き上げて取り込む」、out �
       {
         id: 'q-takeup-2',
         question: '空所に入る適切な語はどれですか。「He took ( ) a loan to buy a house.」',
-        options: ['up', 'out', 'in', 'off'],
+        options: ['at', 'out', 'in', 'off'],
         correctAnswer: 1,
         explanation: 'ローンを組む（契約する）は take out a loan。',
       },
@@ -31047,7 +31047,7 @@ on は「身体や表面に接して載る」、away は「手元から離れて
       {
         id: 'q-puton-2',
         question: '空所に入る適切な語はどれですか。「Please put your clothes ( ) in the closet.」',
-        options: ['on', 'away', 'up', 'out'],
+        options: ['on', 'away', 'by', 'out'],
         correctAnswer: 1,
         explanation: '服をクローゼットにしまうので put away。',
       },
@@ -31282,15 +31282,15 @@ on は「表面に接する」、off は「表面から離れる」イメージ�
     quiz: [
       {
         id: 'q-geton-1',
-        question: '空所に入る適切な語はどれですか。「We got ( ) the train at Shinjuku.」',
-        options: ['off', 'on', 'out', 'up'],
+        question: '空所に入る適切な語はどれですか。「We got ( ) the train at Shinjuku.」（私たちは新宿で電車に乗った）',
+        options: ['over', 'on', 'out', 'up'],
         correctAnswer: 1,
         explanation: '電車に乗るので get on。',
       },
       {
         id: 'q-geton-2',
         question: '空所に入る適切な語はどれですか。「Please get ( ) at the next stop.」',
-        options: ['on', 'off', 'in', 'up'],
+        options: ['of', 'off', 'at', 'over'],
         correctAnswer: 1,
         explanation: '次の停留所で降りるので get off。',
       },
@@ -31525,7 +31525,7 @@ up は「下から上へ」、back は「後ろへ・元へ」という向きだ
     quiz: [
       {
         id: 'q-getup-1',
-        question: `「I usually ( ) at six in the morning.」の空所に入る適切な語はどれですか。`,
+        question: `「I usually ( ) at six in the morning.」（私はふだん朝6時に起きる）の空所に入る適切な語はどれですか。`,
         options: ['get up', 'get back', 'get off', 'get over'],
         correctAnswer: 0,
         explanation: '毎朝起きる動作なので get up です。',
@@ -31849,7 +31849,7 @@ out は「外へ」、down は「下へ」と向きを示しますが、明か�
     quiz: [
       {
         id: 'q-goout-1',
-        question: `「Let's ( ) for dinner tonight.」の空所に入る適切な語はどれですか。`,
+        question: `「Let's ( ) for dinner tonight.」（今夜は夕食を食べに出かけよう）の空所に入る適切な語はどれですか。`,
         options: ['go down', 'go out', 'go off', 'go under'],
         correctAnswer: 1,
         explanation: '外へ食事に出かけるので go out です。',
@@ -32011,7 +32011,7 @@ back は「元の場所へ」、over は「ある地点を越えて」という�
     quiz: [
       {
         id: 'q-comeback-1',
-        question: `「Why don't you ( ) for dinner this weekend?」の空所に入る適切な語はどれですか。`,
+        question: `「Why don't you ( ) for dinner this weekend?」（今週末、うちに夕食を食べに来ませんか）の空所に入る適切な語はどれですか。`,
         options: ['come back', 'come over', 'come out', 'come across'],
         correctAnswer: 1,
         explanation: '夕食に訪ねてくるので come over です。',
@@ -32176,7 +32176,7 @@ get across は「渡る」という直訳でも通じることがありますが
       {
         id: 'q-getacross-1',
         question: `「She found it hard to ( ) her ideas across to the team.」の空所に入る適切な語はどれですか。`,
-        options: ['get', 'take', 'put', 'hold'],
+        options: ['get', 'take', 'keep', 'hold'],
         correctAnswer: 0,
         explanation: '「考えをチームに伝える」は get 〜 across です。',
       },
@@ -32345,7 +32345,7 @@ with は「〜を携えて」なので、run with は「その案を持ったま
       {
         id: 'q-runfor-2',
         question: `「Let's ( ) with Tom's suggestion.」の空所に入る適切な語はどれですか。`,
-        options: ['run', 'break', 'fall', 'step'],
+        options: ['run', 'carry', 'fall', 'step'],
         correctAnswer: 0,
         explanation: '案を採用して進めるので run with です。',
       },
@@ -32587,14 +32587,14 @@ on は「接している」を表し、look on は「その場にいながら関
       },
       {
         id: 'q-lookaround-2',
-        question: `「The crowd ( ) on while the street performer worked.」の空所に入る適切な語はどれですか。`,
+        question: `「The crowd ( ) on while the street performer worked.」（大道芸人が芸をするのを、人だかりは眺めていた）の空所に入る適切な語はどれですか。`,
         options: ['looked', 'went', 'ran', 'held'],
         correctAnswer: 0,
         explanation: '傍観していたので looked on です。',
       },
       {
         id: 'q-lookaround-3',
-        question: `「She looks ( ) him as a brother.」の空所に入る適切な語はどれですか。`,
+        question: `「She looks ( ) him as a brother.」（彼女は彼を兄のような存在と見ている）の空所に入る適切な語はどれですか。`,
         options: ['on', 'around', 'after', 'up'],
         correctAnswer: 0,
         explanation: '「AをBとみなす」は look on A as B です。',
@@ -32911,7 +32911,7 @@ through は「中を貫いて」なので、pass through は「ある場所の�
       },
       {
         id: 'q-passby-2',
-        question: `「The train passes ( ) a long tunnel.」の空所に入る語はどれですか。`,
+        question: `「The train passes ( ) a long tunnel.」（列車は長いトンネルを通り抜ける）の空所に入る語はどれですか。`,
         options: ['through', 'by', 'on', 'away'],
         correctAnswer: 0,
         explanation: 'トンネルの中を貫くので pass through です。',
@@ -33154,7 +33154,7 @@ in は**中へ集める**、apart は**外へ離す**と、向きが正反対で
       },
       {
         id: 'q-pullin-2',
-        question: `「The teacher ( ) the two boys apart.」の空所に入る語はどれですか。`,
+        question: `「The teacher ( ) the two boys apart.」（先生はけんかしている2人の男の子を引き離した）の空所に入る語はどれですか。`,
         options: ['pulled', 'took', 'put', 'gave'],
         correctAnswer: 0,
         explanation: '引き離したので pulled apart です。',
@@ -33310,14 +33310,14 @@ in は「内側に」なので、keep in は「中にとどめておく」です
       {
         id: 'q-keepat-1',
         question: `「It's difficult, but ( ) at it!」の空所に入る語はどれですか。`,
-        options: ['keep', 'pull', 'turn', 'call'],
+        options: ['keep', 'take', 'turn', 'call'],
         correctAnswer: 0,
         explanation: '粘り強く続けるので keep at it です。',
       },
       {
         id: 'q-keepat-2',
         question: `「The teacher ( ) the students in after school.」の空所に入る語はどれですか。`,
-        options: ['kept', 'held', 'took', 'put'],
+        options: ['kept', 'gave', 'took', 'put'],
         correctAnswer: 0,
         explanation: '居残りにさせたので kept in です。',
       },
@@ -33569,7 +33569,7 @@ around は「ぐるりと回って」です。bring around は、人の向きを
     quiz: [
       {
         id: 'q-bringoff-1',
-        question: `「It was a risky plan, but they managed to bring it ( ).」の空所に入る適切な語はどれですか。`,
+        question: `「It was a risky plan, but they managed to bring it ( ).」（危うい計画だったが、彼らは何とか成功させた）の空所に入る適切な語はどれですか。`,
         options: ['around', 'off', 'up', 'down'],
         correctAnswer: 1,
         explanation: '難しい計画をやり遂げたので bring it off です。',
@@ -33847,7 +33847,7 @@ forth は「前へ、外へ」の意味で、hold forth は目的語をとらず
       {
         id: 'q-holddown-2',
         question: `「He held ( ) about his favorite films all night.」の空所に入る適切な語はどれですか。`,
-        options: ['down', 'forth', 'back', 'up'],
+        options: ['down', 'forth', 'in', 'up'],
         correctAnswer: 1,
         explanation: '好きな映画について長々と語ったので hold forth です。',
       },
@@ -34372,7 +34372,7 @@ carry は「持って運ぶ」が核の動詞です。over は「境目を越え
       {
         id: 'q-carryover-2',
         question: `「The smell of rain carried me ( ) to my childhood.」の空所に入る適切な語はどれですか。`,
-        options: ['over', 'back', 'off', 'on'],
+        options: ['over', 'back', 'up', 'on'],
         correctAnswer: 1,
         explanation: 'においが子どもの頃へ引き戻したので carry back です。',
       },
@@ -34627,14 +34627,14 @@ run along は、大人が子どもに「もう行っていいよ」「あっち�
       {
         id: 'q-runacross-1',
         question: `「I ran ( ) this article while searching for something else.」の空所に入る適切な語はどれですか。`,
-        options: ['along', 'across', 'after', 'down'],
+        options: ['along', 'across', 'after', 'up'],
         correctAnswer: 1,
         explanation: '別のものを探していてたまたま見つけたので run across です。',
       },
       {
         id: 'q-runacross-2',
         question: `「Run ( ) now, kids. The grown-ups need to talk.」の空所に入る適切な語はどれですか。`,
-        options: ['across', 'along', 'into', 'over'],
+        options: ['across', 'along', 'into', 'after'],
         correctAnswer: 1,
         explanation: '子どもを「あっちへ行っていなさい」と促すのは run along です。',
       },
@@ -34715,14 +34715,14 @@ on は攻撃の的を示します。turn on＋人は、それまで普通にし�
       {
         id: 'q-turnagainst-1',
         question: `「Over the years, the fans gradually turned ( ) the club's owner.」の空所に入る適切な語はどれですか。`,
-        options: ['on', 'against', 'into', 'up'],
+        options: ['at', 'against', 'into', 'up'],
         correctAnswer: 1,
         explanation: '何年もかけて反感を持つようになったので turn against です。',
       },
       {
         id: 'q-turnagainst-2',
         question: `「The cornered animal suddenly turned ( ) the hunter.」の空所に入る適切な語はどれですか。`,
-        options: ['against', 'on', 'off', 'out'],
+        options: ['over', 'on', 'off', 'out'],
         correctAnswer: 1,
         explanation: '追い詰められた動物が急に襲いかかったので turn on です。',
       },
@@ -34812,7 +34812,7 @@ drop by や drop in と同じ仲間で、round（around）は「近所を回っ�
       {
         id: 'q-dropbehind-2',
         question: `「Why don't you drop ( ) this evening? I've made too much curry.」の空所に入る適切な語はどれですか。`,
-        options: ['behind', 'round', 'back', 'out'],
+        options: ['behind', 'round', 'off', 'out'],
         correctAnswer: 1,
         explanation: '家に気軽に寄るよう誘うので drop round です。',
       },
@@ -36596,7 +36596,7 @@ wear off は目的語をとりません。
       {
         id: 'q-wearout-1',
         question: "空所に入る適切な語はどれですか。「The effect of the medicine will wear ( ) in a few hours.」（薬の効き目は数時間で切れる）",
-        options: ["out", "off", "on", "through"],
+        options: ['up', "off", "on", "through"],
         correctAnswer: 1,
         explanation: "効き目が消えるのは wear off です。",
       },
