@@ -35034,11 +35034,11 @@ pick out には、曲の音を一つずつたどって弾く、という使い�
 
 ### どちらを使うか
 
-**ねらって一つずつ倒す・奪う**なら pick off、**どれが良いかを手に取って調べる**なら pick over です。pick off は目的語を間に置く形（picked them off）もあります。
+**ねらって一つずつ倒す・奪う**なら pick off、**どれが良いかを手に取って調べる**なら pick over です。pick off の目的語が代名詞なら間に置きます（picked them off）。
 
 ### 間違えやすい形
 
-⚠️ \`I picked off the beans and threw away the bad ones.\`（誤）。豆を選り分けて悪い物を捨てたなら **picked over** the beans です。
+⚠️ \`Pick off the lentils and remove any little stones.\`（レンズ豆を選り分けて小石を除いて、の意味では誤り）。**Pick over** the lentils とします。pick off だと、何かから豆を摘み取る話に読めます。
 
 ⚠️ \`The hunter picked over the ducks one by one with his rifle.\`（誤）。一羽ずつ撃ったなら **picked off** です。
 
@@ -35060,7 +35060,7 @@ pick out には、曲の音を一つずつたどって弾く、という使い�
       {
         id: 'q-pickoff-2',
         question: "空所に入る適切な語はどれですか。「He picked ( ) the apples, removing the bruised ones.」（傷んだリンゴを除きながら選り分けた）",
-        options: ["off", "over", "on", "at"],
+        options: ["in", "over", "on", "at"],
         correctAnswer: 1,
         explanation: "選り分けるためによく調べるのは pick over です。",
       },
@@ -35120,9 +35120,9 @@ pick through は through の後ろに調べる対象を置きます。
 
 ### 間違えやすい形
 
-⚠️ \`The critics picked through his acting and said it was terrible.\`（誤）。演技を手厳しくけなしたのなら **picked his acting apart** です。
+⚠️ \`The critics picked through his acting and said it was terrible.\`（手厳しくけなした、の意味では不自然）。演技を批判したと言うなら **picked his acting apart** です。pick through は中を一つ一つ調べることで、批判の意味は含みません。
 
-⚠️ \`She picked apart the box of old letters to find one photo.\`（誤）。箱の中を探して1枚の写真を取り出すなら **picked through** the box です。
+⚠️ \`She picked apart the box of old letters to find one photo.\`（箱の中を探した、の意味では誤り）。箱の中を探して1枚の写真を取り出すなら **picked through** the box です。
 
 🎯 覚え方：**apart は相手をばらばらにする批判、through は中をくぐって探す**。`,
     keyPoints: [
@@ -35142,7 +35142,7 @@ pick through は through の後ろに調べる対象を置きます。
       {
         id: 'q-pickapart-2',
         question: "空所に入る適切な語はどれですか。「We picked ( ) the pile of donations looking for warm coats.」（寄付品の山をあさって暖かいコートを探した）",
-        options: ["apart", "on", "through", "up"],
+        options: ["back", "on", "through", "down"],
         correctAnswer: 2,
         explanation: "中を一つ一つ見て探すのは pick through です。",
       },
@@ -35156,7 +35156,7 @@ pick through は through の後ろに調べる対象を置きます。
       {
         id: 'q-pickapart-4',
         question: "空所に入る適切な語はどれですか。「The birds were picking ( ) the garbage for food.」（鳥がえさを求めてごみをあさっていた）",
-        options: ["apart", "through", "off", "on"],
+        options: ["down", "through", "back", "with"],
         correctAnswer: 1,
         explanation: "ごみの中をあさるのは pick through です。",
       },
@@ -35644,7 +35644,7 @@ lay down your arms は「戦うのをやめる」ということです。規則�
       {
         id: 'q-laydown-4',
         question: "空所に入る適切な語はどれですか。「He laid his work ( ) to play with his daughter.」（娘と遊ぶためにいったん仕事を中断した）",
-        options: ["down", "out", "in", "aside"],
+        options: ["on", "out", "in", "aside"],
         correctAnswer: 3,
         explanation: "いったんやめて脇に置くのは lay aside です。",
       },
@@ -35675,7 +35675,7 @@ lay down your arms は「戦うのをやめる」ということです。規則�
 - The hotel laid on a special dinner for the guests.（ホテルは客のために特別な夕食を用意した）
 - The organizers are laying on extra buses.（主催者は臨時のバスを出している）
 
-人々のために何かを手配してあげる、という場面です。なお lay it on は、相手を大げさにほめる（lay it on thick）という別の決まった言い方でも使われます。
+人々のために何かを手配してあげる、という場面です。この意味の lay on は、主にイギリス英語のくだけた言い方です。なお lay it on（lay it on thick）には「大げさに言う」という別の意味があります。
 
 ### lay into の例
 
@@ -35690,7 +35690,7 @@ into の後ろに、責められる相手を置きます。言葉でも、実際
 
 ### 間違えやすい形
 
-⚠️ \`My boss laid on me in front of everyone for being late.\`（遅刻をみんなの前で責められた、の意味では誤り）。**laid into me** です。
+⚠️ \`My boss laid on me in front of everyone for being late.\`（遅刻をみんなの前で責められた、と言うには不自然）。ふつうは **laid into me** と言います。
 
 ⚠️ \`They laid into a wonderful buffet after the ceremony.\`（式の後にビュッフェを用意した、の意味では誤り）。用意したのなら **laid on** です。
 
@@ -35757,7 +35757,7 @@ into の後ろに、責められる相手を置きます。言葉でも、実際
 - I was laid up with the flu all week.（インフルエンザで1週間寝込んでいた）
 - A back injury laid him up for a month.（腰のけがで彼は1か月寝て過ごした）
 
-自分の話をするときは受け身の be laid up がよく使われます。with の後ろに病名を置きます。
+自分の話をするときは受け身の be laid up がよく使われます。with の後ろには病気やけがを置きます。
 
 ### lay in の例
 
@@ -35806,7 +35806,7 @@ into の後ろに、責められる相手を置きます。言葉でも、実際
       {
         id: 'q-layup-4',
         question: "「灯油を買い込んだ」に当たるのはどれですか。",
-        options: ["We laid into a supply of kerosene.", "We laid in a supply of kerosene.", "We laid off a supply of kerosene.", "We laid out a supply of kerosene to sleep."],
+        options: ["We laid into a supply of kerosene.", "We laid in a supply of kerosene.", "We laid off a supply of kerosene.", "We laid out a supply of kerosene."],
         correctAnswer: 1,
         explanation: "蓄えを用意するのは lay in です。",
       },
@@ -36364,7 +36364,7 @@ let up はここでは目的語をとりません。何に対して手をゆる�
       {
         id: 'q-throwaway-2',
         question: "空所に入る適切な語はどれですか。「You've worked so hard. Don't throw it all ( ) now.」（せっかくの努力を無駄にしないで）",
-        options: ["in", "away", "up", "together"],
+        options: ["on", "away", "off", "together"],
         correctAnswer: 1,
         explanation: "積み上げたものを無駄にするのは throw away です。",
       },
@@ -36450,7 +36450,7 @@ let up はここでは目的語をとりません。何に対して手をゆる�
       {
         id: 'q-throwup-3',
         question: "空所に入る適切な語はどれですか。「The new data threw ( ) several questions.」（新しいデータからいくつか疑問が出てきた）",
-        options: ["off", "out of", "up", "together"],
+        options: ["away", "out of", "up", "together"],
         correctAnswer: 2,
         explanation: "問題や考えを生じさせるのは throw up です。",
       },
@@ -36635,18 +36635,19 @@ wear off は目的語をとりません。
     title: "wear down と wear away",
     chapter: 5,
     hubId: 'wear',
-    description: "wear down は「圧力などで相手を弱らせる」、wear away は「すり減ってだんだんなくなる」。人の抵抗力を削るのか、物の表面が消えるのかの違いです。",
+    description: "wear down は「圧力などで相手を弱らせる」「すり減る」、wear away は「すり減ってだんだんなくなる」。人の抵抗力を削るのか、物が薄れて消えるのかに注目します。",
     content: `## 弱らせるのか、削れてなくなるのか
 
 | 熟語 | 主な意味 | 目的語・主語 |
 | --- | --- | --- |
-| wear **down** | じわじわと疲れさせ、抵抗できなくする | 人、相手側 |
+| wear **down** | じわじわと弱らせる／こすれてすり減る（減らす） | 人、相手側／タイヤの溝、かかと |
 | wear **away** | こすれて薄くなり、消える（消す） | 塗料、文字、岩、表面 |
 
 ### wear down の例
 
 - Months of overtime were wearing her down.（何か月もの残業で彼女は参ってきていた）
 - The children kept asking until they wore their father down.（子どもたちはねだり続けて、とうとう父親を根負けさせた）
+- The tread on this tyre has worn down.（このタイヤの溝はすり減っている）
 
 ### wear away の例
 
@@ -36657,7 +36658,7 @@ wear away は目的語をとる形と、とらない形の両方があります�
 
 ### どちらを使うか
 
-削られるのが**気力や抵抗する力**なら down、削られて**物そのものが薄くなって消える**なら away です。wear down の目的語は、代名詞なら間に置きます（wear him down）。
+削られるのが**気力や抵抗する力**なら down です。物がすり減る話には wear down も使えます。wear away は、**薄くなって、ついには消える**ところまで表すのによく使います。wear down の目的語は、代名詞なら間に置きます（wear him down）。
 
 ### 間違えやすい形
 
@@ -36665,11 +36666,11 @@ wear away は目的語をとる形と、とらない形の両方があります�
 
 ⚠️ \`The letters on the sign have worn on.\`（文字がすり減って消えた、の意味では誤り）。**worn away** とします。
 
-🎯 覚え方：**down は相手の力が下がる、away は物が少しずつ消える**。`,
+🎯 覚え方：**down は力や厚みが下がる、away は少しずつ消えていく**。`,
     keyPoints: [
-      "wear down＝じわじわと弱らせる、根負けさせる",
+      "wear down＝じわじわと弱らせる、根負けさせる／すり減る（減らす）",
       "wear away＝すり減って薄くなり、なくなる",
-      "人の気力は down、物の表面は away",
+      "人の気力を削るのは down、すり減って消えるのは away",
       "wear down の代名詞は間に置く（wear him down）",
     ],
     quiz: [
