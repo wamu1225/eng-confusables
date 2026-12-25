@@ -13257,7 +13257,248 @@ with の後ろには、代わりに与えられる軽い処分を置きます。
 
 ⚠️ \`You said you would come. Don't let me off.\`（がっかりさせないで、の意味では誤り）。**Don't let me down.** とします。
 
-🎯 覚え方：**down は気持ちを落とさせる、off は罰から外してやる**。`,keyPoints:[`let down＝期待を裏切る、がっかりさせる`,`let off＝罰しない、軽い罰で済ませる（let 人 off with 〜）`,`let off には花火を打ち上げる、乗客を降ろすの意味もある`,`過去形も過去分詞も let`],quiz:[{id:`q-letdown-1`,question:`空所に入る適切な語はどれですか。「I'm counting on you. Please don't let me ( ).」（頼りにしているから、がっかりさせないで）`,options:[`off`,`up`,`in`,`down`],correctAnswer:3,explanation:`期待を裏切るのは let 人 down です。`},{id:`q-letdown-2`,question:`空所に入る適切な語はどれですか。「She was caught speeding, but they let her ( ) with a warning.」（速度違反で捕まったが注意で済んだ）`,options:[`down`,`out`,`off`,`on`],correctAnswer:2,explanation:`軽い処分で見逃すのは let off です。`},{id:`q-letdown-3`,question:`「He let his parents down.」の意味はどれですか。`,options:[`彼は両親を車から降ろした`,`彼は両親を大目に見た`,`彼は両親の期待を裏切った`,`彼は両親を部屋に通した`],correctAnswer:2,explanation:`let down は失望させることです。`},{id:`q-letdown-4`,question:`空所に入る適切な語はどれですか。「Some boys were letting ( ) fireworks in the park.」（少年たちが公園で花火を打ち上げていた）`,options:[`down`,`off`,`in`,`up`],correctAnswer:1,explanation:`花火などを打ち上げるのは let off です。`},{id:`q-letdown-5`,question:`let 人 off with の後ろに置く語として最も自然なものはどれですか。`,options:[`a birthday`,`a warning`,`a ladder`,`a timetable`],correctAnswer:1,explanation:`with の後ろには軽い処分を置きます。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
+🎯 覚え方：**down は気持ちを落とさせる、off は罰から外してやる**。`,keyPoints:[`let down＝期待を裏切る、がっかりさせる`,`let off＝罰しない、軽い罰で済ませる（let 人 off with 〜）`,`let off には花火を打ち上げる、乗客を降ろすの意味もある`,`過去形も過去分詞も let`],quiz:[{id:`q-letdown-1`,question:`空所に入る適切な語はどれですか。「I'm counting on you. Please don't let me ( ).」（頼りにしているから、がっかりさせないで）`,options:[`off`,`up`,`in`,`down`],correctAnswer:3,explanation:`期待を裏切るのは let 人 down です。`},{id:`q-letdown-2`,question:`空所に入る適切な語はどれですか。「She was caught speeding, but they let her ( ) with a warning.」（速度違反で捕まったが注意で済んだ）`,options:[`down`,`out`,`off`,`on`],correctAnswer:2,explanation:`軽い処分で見逃すのは let off です。`},{id:`q-letdown-3`,question:`「He let his parents down.」の意味はどれですか。`,options:[`彼は両親を車から降ろした`,`彼は両親を大目に見た`,`彼は両親の期待を裏切った`,`彼は両親を部屋に通した`],correctAnswer:2,explanation:`let down は失望させることです。`},{id:`q-letdown-4`,question:`空所に入る適切な語はどれですか。「Some boys were letting ( ) fireworks in the park.」（少年たちが公園で花火を打ち上げていた）`,options:[`down`,`off`,`in`,`up`],correctAnswer:1,explanation:`花火などを打ち上げるのは let off です。`},{id:`q-letdown-5`,question:`let 人 off with の後ろに置く語として最も自然なものはどれですか。`,options:[`a birthday`,`a warning`,`a ladder`,`a timetable`],correctAnswer:1,explanation:`with の後ろには軽い処分を置きます。`}]},{id:`let-in-let-out`,title:`let in と let out`,chapter:5,hubId:`let`,description:`let in は「中に入れる」、let out は「外に出す」。声を上げる、服の幅を広げる、水がしみ込むなど、人の出入り以外の使い方もまとめます。`,content:`## 入れるのか、出すのか
+
+| 熟語 | 基本の意味 | ほかの使い方 |
+| --- | --- | --- |
+| let **in** | 人や物を中に入れる | 水などがしみ込むのを許す |
+| let **out** | 人や物を外に出す | 声を上げる、空気を抜く、服の幅を広げる |
+
+### let in の例
+
+- Can you let the cat in?（猫を中に入れてくれる？）
+- He knocked, but nobody let him in.（彼はノックしたが、誰も入れてくれなかった）
+- My old boots are starting to let water in.（古いブーツは水がしみるようになってきた）
+
+### let out の例
+
+- Please let me out of here.（ここから出してください）
+- She let out a sigh of relief.（彼女はほっとしてため息をついた）
+- The tailor let out the waist of the trousers.（仕立て屋はズボンのウエストを広げた）
+
+アメリカ英語では、学校や催しが終わって人が出てくることも let out で表します（School lets out at three. 学校は3時に終わる）。
+
+### どちらを使うか
+
+動きの向きが**内側へ**なら in、**外側へ**なら out です。声や息は体の外へ出るので let out、服を広げるのも縫い目を外へ出すので let out です。人や動物を目的語にするときは間に置きます（let him in, let me out）。
+
+### 間違えやすい形
+
+⚠️ \`It's raining. Please open the door and let in me.\`（誤）。代名詞は間に入れて **let me in** とします。
+
+⚠️ \`He let in a loud scream.\`（誤）。叫び声を上げるのは **let out** a scream です。
+
+🎯 覚え方：**in は内へ通す、out は外へ逃がす**。`,keyPoints:[`let in＝中に入れる、水などがしみ込む`,`let out＝外に出す、声を上げる、服の幅を広げる`,`アメリカ英語の let out は「（学校などが）終わる」`,`代名詞は間に置く（let me in / let me out）`],quiz:[{id:`q-letin-1`,question:`空所に入る適切な語はどれですか。「The dog is barking at the door. Let him ( ), it's cold outside.」（外は寒いから中に入れてあげて）`,options:[`in`,`out`,`off`,`down`],correctAnswer:0,explanation:`中に入れるのは let in です。`},{id:`q-letin-2`,question:`空所に入る適切な語はどれですか。「She let ( ) a cry when she saw the mouse.」（ネズミを見て叫び声を上げた）`,options:[`in`,`on`,`up`,`out`],correctAnswer:3,explanation:`声を上げるのは let out です。`},{id:`q-letin-3`,question:`「These shoes let water in.」の意味はどれですか。`,options:[`この靴は水をはじく`,`この靴は水洗いできる`,`この靴は水で縮む`,`この靴は水がしみ込む`],correctAnswer:3,explanation:`let water in は水の侵入を許すことです。`},{id:`q-letin-4`,question:`空所に入る適切な語はどれですか。「This jacket is tight. Could you let it ( ) a little?」（きついので少し幅を広げてもらえますか）`,options:[`in`,`off`,`out`,`on`],correctAnswer:2,explanation:`服の幅を広げるのは let out です。`},{id:`q-letin-5`,question:`「私を中に入れて」の正しい形はどれですか。`,options:[`Let in me.`,`Let to me in.`,`Let me in.`,`In let me.`],correctAnswer:2,explanation:`代名詞は let と in の間に置きます。`}]},{id:`let-on-let-up`,title:`let on と let up`,chapter:5,hubId:`let`,description:`let on は「知っていることを漏らす」、let up は「雨などが弱まる・やむ」。秘密の話か、勢いの話かの違いです。`,content:`## 秘密を漏らすのか、勢いがゆるむのか
+
+| 熟語 | 意味 | よく使う形 |
+| --- | --- | --- |
+| let **on** | 秘密や知っていることを漏らす | don't let on that ..., know more than one lets on |
+| let **up** | 弱まる、やむ、手をゆるめる | the rain lets up, let up on |
+
+### let on の例
+
+- Don't let on that we're planning a party.（パーティーの計画をしていることは内緒にして）
+- He knows more than he lets on.（彼は口で言っている以上のことを知っている）
+
+目的語の人や物は直後に置かず、内容は that 節などで続けます。
+
+### let up の例
+
+- We'll leave as soon as the rain lets up.（雨が小やみになったらすぐ出発しよう）
+- The noise didn't let up all night.（騒音は一晩中やまなかった）
+- The police won't let up on drunk drivers.（警察は飲酒運転の取り締まりの手をゆるめない）
+
+let up はここでは目的語をとりません。何に対して手をゆるめるかは on で示します。
+
+### どちらを使うか
+
+主語が**人**で、話題が**知っていることを言うかどうか**なら let on。主語が**雨や騒音、攻勢**で、**弱まるかどうか**なら let up です。
+
+### 間違えやすい形
+
+⚠️ \`The snow finally let on in the afternoon.\`（誤）。雪がやんだのは **let up** です。
+
+⚠️ \`She didn't let up that she already knew the answer.\`（誤）。知っていることをそぶりに出さなかったのは **let on** です。
+
+🎯 覚え方：**on は口からこぼす、up は勢いがおさまる**。`,keyPoints:[`let on＝知っていることを漏らす`,`let up＝雨などが弱まる・やむ、手をゆるめる`,`let up on 〜＝〜への厳しさをゆるめる`,`秘密は on、勢いは up`],quiz:[{id:`q-leton-1`,question:`空所に入る適切な語はどれですか。「If the rain doesn't let ( ), we'll cancel the game.」（雨が弱まらなければ中止する）`,options:[`on`,`up`,`in`,`off`],correctAnswer:1,explanation:`雨が弱まるのは let up です。`},{id:`q-leton-2`,question:`空所に入る適切な語はどれですか。「Please don't let ( ) that I told you.」（私が話したことは漏らさないで）`,options:[`on`,`up`,`down`,`out`],correctAnswer:0,explanation:`that 節の内容を漏らすのは let on です。`},{id:`q-leton-3`,question:`「She knows more than she lets on.」の意味はどれですか。`,options:[`彼女は口にする以上のことを知っている`,`彼女は知っている以上のことを話す`,`彼女は何も知らないのに話し続ける`,`彼女は秘密を全部打ち明ける`],correctAnswer:0,explanation:`lets on は「表に出す、漏らす」です。`},{id:`q-leton-4`,question:`空所に入る適切な語はどれですか。「The boss never lets ( ) on us, even on Fridays.」（上司は金曜でも手をゆるめてくれない）`,options:[`on`,`in`,`out`,`up`],correctAnswer:3,explanation:`厳しさをゆるめるのは let up on です。`},{id:`q-leton-5`,question:`let up の主語として最も自然なものはどれですか。`,options:[`a secret`,`a skirt`,`a balloon`,`the storm`],correctAnswer:3,explanation:`弱まる、やむという意味では天気などが主語になります。`}]},{id:`throw-away-throw-out`,title:`throw away と throw out`,chapter:5,hubId:`throw`,description:`「捨てる」はどちらでも言えますが、機会を棒に振るのは throw away、提案や訴えを退ける・人を追い出すのは throw out です。`,content:`## 重なる意味と、分かれる意味
+
+| 意味 | throw **away** | throw **out** |
+| --- | --- | --- |
+| 不要な物を捨てる | ○ | ○ |
+| 機会や才能を無駄にする | ○ | ふつう使わない |
+| 案や訴えを退ける | ふつう使わない | ○ |
+| 人を追い出す | ふつう使わない | ○ |
+
+物を捨てるという意味では、どちらもほぼ同じように使えます。違いが出るのはそれ以外の場面です。
+
+### throw away の例
+
+- Don't throw away that box. We can use it.（その箱は捨てないで。使えるから）
+- He threw away a chance to study abroad.（彼は留学の機会を棒に振った）
+
+### throw out の例
+
+- The court threw out the case for lack of evidence.（裁判所は証拠不足で訴えを退けた）
+- He was thrown out of the club for fighting.（彼はけんかをしてクラブを追い出された）
+- We threw out the old sofa.（古いソファーを捨てた）
+
+### どちらを使うか
+
+失うのが**自分の機会や将来**なら away です。**権限のある側がはねつける**、**場所や組織から出て行かせる**なら out を使います。どちらも目的語を間に置けます（throw it away, throw it out）。
+
+### 間違えやすい形
+
+⚠️ \`The committee threw away my proposal at the meeting.\`（不適切）。会議で案を否決・却下したと言うなら **threw out** です。threw away だと紙を捨てたように聞こえます。
+
+⚠️ \`Don't throw out your talent by skipping practice.\`（不適切）。才能を無駄にするのは **throw away** your talent です。
+
+🎯 覚え方：**away は手元から遠くへやって失う、out は外へ出してはねつける**。`,keyPoints:[`不要な物を捨てる意味は away も out も使える`,`機会や才能を無駄にするのは throw away`,`案や訴えを退ける、人を追い出すのは throw out`,`代名詞は間に置く（throw it away / throw it out）`],quiz:[{id:`q-throwaway-1`,question:`空所に入る適切な語はどれですか。「The judge threw the case ( ).」（裁判官は訴えを退けた）`,options:[`away`,`in`,`out`,`up`],correctAnswer:2,explanation:`訴えを退けるのは throw out です。`},{id:`q-throwaway-2`,question:`空所に入る適切な語はどれですか。「You've worked so hard. Don't throw it all ( ) now.」（せっかくの努力を無駄にしないで）`,options:[`in`,`away`,`up`,`together`],correctAnswer:1,explanation:`積み上げたものを無駄にするのは throw away です。`},{id:`q-throwaway-3`,question:`空所に入る適切な語はどれですか。「The noisy customer was thrown ( ) of the restaurant.」（騒いだ客は店から追い出された）`,options:[`away`,`out`,`off`,`in`],correctAnswer:1,explanation:`場所から追い出すのは throw out です。`},{id:`q-throwaway-4`,question:`「古い雑誌を捨てる」の意味で、両方とも使える組み合わせはどれですか。`,options:[`throw away と throw out`,`throw up と throw in`,`throw off と throw together`,`throw in と throw off`],correctAnswer:0,explanation:`不要な物を捨てる意味は away と out が共有します。`},{id:`q-throwaway-5`,question:`throw away の目的語として「無駄にする」の意味になるものはどれですか。`,options:[`a golden opportunity`,`a lawsuit`,`a rude guest`,`a free gift with a purchase`],correctAnswer:0,explanation:`機会を棒に振るのは throw away です。`}]},{id:`throw-up-throw-off`,title:`throw up と throw off`,chapter:5,hubId:`throw`,description:`throw up は「吐く」「（問題や考えを）生じさせる」、throw off は「脱ぎ捨てる」「風邪を治す」「追っ手をまく」。出てくるのか、振り払うのかの違いです。`,content:`## 出てくるのか、振り払うのか
+
+| 熟語 | 主な意味 |
+| --- | --- |
+| throw **up** | 吐く／問題や考えを生じさせる／（英・くだけた言い方で）仕事を投げ出す |
+| throw **off** | 急いで脱ぐ／軽い病気を治す／追っ手などをまく／調子や計算を狂わせる |
+
+### throw up の例
+
+- The baby threw up on my shirt.（赤ちゃんが私のシャツに吐いた）
+- The survey threw up some surprising results.（調査から意外な結果がいくつか出てきた）
+
+### throw off の例
+
+- He threw off his coat and ran to help.（彼はコートを脱ぎ捨てて助けに走った）
+- I can't throw off this cold.（この風邪がなかなか抜けない）
+- The thief changed trains to throw off the police.（泥棒は電車を乗り換えて警察をまいた）
+
+### どちらを使うか
+
+胃の中身や新しい問題が**外に現れる**なら up、身にまとわりついている物や相手を**振り払う**なら off です。吐く意味の throw up は日常の言い方です。
+
+### 間違えやすい形
+
+⚠️ \`It took me two weeks to throw up the cold.\`（誤）。風邪が治るまでに2週間かかったなら **throw off** the cold です。
+
+⚠️ \`I felt sick and threw off my lunch.\`（誤）。昼食を吐いたのは **threw up** my lunch です。
+
+🎯 覚え方：**up は上へ出てくる、off は身から離す**。`,keyPoints:[`throw up＝吐く、問題や考えを生じさせる`,`throw off＝脱ぎ捨てる、風邪を治す、追っ手をまく`,`英国のくだけた throw up には「仕事を投げ出す」もある`,`出るのは up、振り払うのは off`],quiz:[{id:`q-throwup-1`,question:`空所に入る適切な語はどれですか。「The boy got carsick and threw ( ).」（車に酔って吐いた）`,options:[`off`,`in`,`together`,`up`],correctAnswer:3,explanation:`吐くのは throw up です。`},{id:`q-throwup-2`,question:`空所に入る適切な語はどれですか。「I've had this cough for weeks and can't throw it ( ).」（何週間もせきが抜けない）`,options:[`up`,`in`,`off`,`away from`],correctAnswer:2,explanation:`軽い病気を治すのは throw off です。`},{id:`q-throwup-3`,question:`空所に入る適切な語はどれですか。「The new data threw ( ) several questions.」（新しいデータからいくつか疑問が出てきた）`,options:[`off`,`out of`,`up`,`together`],correctAnswer:2,explanation:`問題や考えを生じさせるのは throw up です。`},{id:`q-throwup-4`,question:`空所に入る適切な語はどれですか。「He took a back road to throw ( ) the reporters.」（裏道を通って記者をまいた）`,options:[`up`,`off`,`in`,`down`],correctAnswer:1,explanation:`追っ手をまくのは throw off です。`},{id:`q-throwup-5`,question:`「She threw off her sweater.」の意味はどれですか。`,options:[`彼女はセーターを急いで編んだ`,`彼女はセーターを急いで脱いだ`,`彼女はセーターを捨てずに残した`,`彼女はセーターにおまけを付けた`],correctAnswer:1,explanation:`throw off は服をさっと脱ぐことです。`}]},{id:`throw-in-throw-together`,title:`throw in と throw together`,chapter:5,hubId:`throw`,description:`throw in は「おまけに付ける」、throw together は「ありあわせで急いで作る」。追加するのか、寄せ集めて作るのかの違いです。`,content:`## 足してくれるのか、寄せ集めて作るのか
+
+| 熟語 | 主な意味 | 場面 |
+| --- | --- | --- |
+| throw **in** | 買った物に無料で付け足す | 店、商談 |
+| throw **together** | 手早く、ざっと作る | 料理、急ぎの仕事 |
+
+### throw in の例
+
+- If you buy the camera today, we'll throw in a memory card.（きょうカメラを買えば、記録カードをおまけします）
+- The hotel threw breakfast in for free.（ホテルは朝食を無料で付けてくれた）
+
+### throw together の例
+
+- I threw together a salad from what was in the fridge.（冷蔵庫にあった物でサラダをさっと作った）
+- The slides look as if they were thrown together at the last minute.（そのスライドは直前に慌てて作ったように見える）
+
+throw together には、人を目的語にして「偶然いっしょにする」という使い方もあります（We were thrown together on a long flight. 長いフライトで偶然いっしょになった）。
+
+### どちらを使うか
+
+**値段はそのままで物やサービスが増える**なら throw in、**丁寧さより速さで一つの物に仕上げる**なら throw together です。どちらも目的語を間にも後ろにも置けます。
+
+### 間違えやすい形
+
+⚠️ \`The salesman threw together free floor mats with the car.\`（誤）。車にマットを無料で付けたのは **threw in** です。
+
+⚠️ \`We had no time, so we threw in a quick dinner from leftovers.\`（残り物で夕食を作った、の意味では誤り）。**threw together** a quick dinner です。
+
+🎯 覚え方：**in は注文の中に放り込む、together は一か所に寄せて形にする**。`,keyPoints:[`throw in＝おまけとして無料で付ける`,`throw together＝ありあわせで手早く作る`,`throw together は人を「偶然いっしょにする」にも使う`,`追加は in、急ごしらえは together`],quiz:[{id:`q-throwin-1`,question:`空所に入る適切な語はどれですか。「They offered to throw ( ) a free case with the phone.」（電話にケースをおまけすると言った）`,options:[`in`,`together`,`off`,`up`],correctAnswer:0,explanation:`無料で付け足すのは throw in です。`},{id:`q-throwin-2`,question:`空所に入る適切な語はどれですか。「She threw ( ) a costume from old curtains in an hour.」（古いカーテンで1時間のうちに衣装をこしらえた）`,options:[`in`,`off`,`away`,`together`],correctAnswer:3,explanation:`ありあわせで急いで作るのは throw together です。`},{id:`q-throwin-3`,question:`「The dealer threw in the delivery.」の意味はどれですか。`,options:[`販売店は配送を断った`,`販売店は配送料を上乗せした`,`販売店は急いで配送の計画を作った`,`販売店は配送を無料で付けてくれた`],correctAnswer:3,explanation:`throw in はおまけです。`},{id:`q-throwin-4`,question:`「慌てて作った報告書」に当たるのはどれですか。`,options:[`a report thrown in for free`,`a report thrown off a desk`,`a report thrown together in a hurry`,`a report thrown up after lunch`],correctAnswer:2,explanation:`急ごしらえは throw together です。`},{id:`q-throwin-5`,question:`空所に入る適切な語はどれですか。「Fate threw the two strangers ( ) during the storm.」（嵐の中で見知らぬ二人が偶然いっしょになった）`,options:[`in`,`out`,`together`,`away`],correctAnswer:2,explanation:`人を偶然いっしょにするのは throw together です。`}]},{id:`wear-out-wear-off`,title:`wear out と wear off`,chapter:5,hubId:`wear`,description:`wear out は「使えなくなるまで使う・へとへとにする」、wear off は「薬の効き目や感覚がしだいに消える」。物が傷むのか、効果が切れるのかの違いです。`,content:`## すり切れるのか、効き目が切れるのか
+
+| 熟語 | 主な意味 | 主語・目的語 |
+| --- | --- | --- |
+| wear **out** | 傷んで使えなくなる（する）／ひどく疲れさせる | 靴、機械部品／人 |
+| wear **off** | しだいに消える、切れる | 痛み止め、しびれ、興奮、目新しさ |
+
+### wear out の例
+
+- These shoes wore out in only three months.（この靴はたった3か月で駄目になった）
+- The kids have worn me out.（子どもの相手でへとへとだ）
+
+### wear off の例
+
+- The painkiller began to wear off around midnight.（真夜中ごろ、痛み止めが切れ始めた）
+- The excitement of the new job soon wore off.（新しい仕事の高揚感はすぐに薄れた）
+
+wear off は目的語をとりません。
+
+### どちらを使うか
+
+残った物が**ぼろぼろ、または人がくたくた**になるのが wear out。**感覚や効き目そのものが薄れて消える**のが wear off です。
+
+### 間違えやすい形
+
+⚠️ \`The anesthetic hasn't worn out yet, so my lip still feels numb.\`（誤）。麻酔が切れていないのは hasn't worn **off** です。
+
+⚠️ \`Walking all day wore me off.\`（誤）。へとへとにするのは **wore me out** です。
+
+🎯 覚え方：**out は使い尽くす、off は効果が離れて消える**。`,keyPoints:[`wear out＝使えなくなるまで傷む（傷める）、へとへとにする`,`wear off＝効き目や感覚がしだいに消える`,`wear off は目的語をとらない`,`過去形は wore、過去分詞は worn`],quiz:[{id:`q-wearout-1`,question:`空所に入る適切な語はどれですか。「The effect of the medicine will wear ( ) in a few hours.」（薬の効き目は数時間で切れる）`,options:[`out`,`off`,`on`,`through`],correctAnswer:1,explanation:`効き目が消えるのは wear off です。`},{id:`q-wearout-2`,question:`空所に入る適切な語はどれですか。「Shopping with my aunt really wears me ( ).」（おばとの買い物は本当に疲れる）`,options:[`out`,`off`,`on`,`away`],correctAnswer:0,explanation:`人をひどく疲れさせるのは wear out です。`},{id:`q-wearout-3`,question:`空所に入る適切な語はどれですか。「The tires are worn ( ) and need replacing.」（タイヤがすり切れて交換が必要だ）`,options:[`out`,`off`,`on`,`in`],correctAnswer:0,explanation:`使えなくなるまで傷んだ状態は worn out です。`},{id:`q-wearout-4`,question:`「The novelty soon wore off.」の意味はどれですか。`,options:[`目新しい品はすぐに壊れた`,`目新しさはますます強まった`,`目新しい品はすぐに売り切れた`,`目新しさはすぐに薄れた`],correctAnswer:3,explanation:`wear off は感覚がしだいに消えることです。`},{id:`q-wearout-5`,question:`wear off の主語として最も自然なものはどれですか。`,options:[`a pair of socks`,`a washing machine`,`a tired child`,`the numbness`],correctAnswer:3,explanation:`しびれなどの感覚が主語になります。`}]},{id:`wear-down-wear-away`,title:`wear down と wear away`,chapter:5,hubId:`wear`,description:`wear down は「圧力などで相手を弱らせる」、wear away は「すり減ってだんだんなくなる」。人の抵抗力を削るのか、物の表面が消えるのかの違いです。`,content:`## 弱らせるのか、削れてなくなるのか
+
+| 熟語 | 主な意味 | 目的語・主語 |
+| --- | --- | --- |
+| wear **down** | じわじわと疲れさせ、抵抗できなくする | 人、相手側 |
+| wear **away** | こすれて薄くなり、消える（消す） | 塗料、文字、岩、表面 |
+
+### wear down の例
+
+- Months of overtime were wearing her down.（何か月もの残業で彼女は参ってきていた）
+- The children kept asking until they wore their father down.（子どもたちはねだり続けて、とうとう父親を根負けさせた）
+
+### wear away の例
+
+- The words on the old sign have worn away.（古い看板の文字はすり減って消えた）
+- Water slowly wears away the rock.（水はゆっくりと岩を削っていく）
+
+wear away は目的語をとる形と、とらない形の両方があります。
+
+### どちらを使うか
+
+削られるのが**気力や抵抗する力**なら down、削られて**物そのものが薄くなって消える**なら away です。wear down の目的語は、代名詞なら間に置きます（wear him down）。
+
+### 間違えやすい形
+
+⚠️ \`The constant complaints finally wore him away.\`（誤）。苦情が続いて彼が参ったのなら **wore him down** です。
+
+⚠️ \`The letters on the sign have worn on.\`（文字がすり減って消えた、の意味では誤り）。**worn away** とします。
+
+🎯 覚え方：**down は相手の力が下がる、away は物が少しずつ消える**。`,keyPoints:[`wear down＝じわじわと弱らせる、根負けさせる`,`wear away＝すり減って薄くなり、なくなる`,`人の気力は down、物の表面は away`,`wear down の代名詞は間に置く（wear him down）`],quiz:[{id:`q-weardown-1`,question:`空所に入る適切な語はどれですか。「The waves have worn ( ) the base of the cliff.」（波が崖の下の部分を削り取った）`,options:[`off with`,`on`,`away`,`out of`],correctAnswer:2,explanation:`削れてなくなるのは wear away です。`},{id:`q-weardown-2`,question:`空所に入る適切な語はどれですか。「The long negotiations were wearing both sides ( ).」（長い交渉で双方が参ってきた）`,options:[`away`,`down`,`on`,`through`],correctAnswer:1,explanation:`抵抗する力を弱らせるのは wear down です。`},{id:`q-weardown-3`,question:`「The pattern on the cup has worn away.」の意味はどれですか。`,options:[`カップの模様に飽きてきた`,`カップの模様がすり減って消えた`,`カップの模様が濃くなった`,`カップが粉々に割れた`],correctAnswer:1,explanation:`wear away はこすれて消えることです。`},{id:`q-weardown-4`,question:`空所に入る適切な語はどれですか。「Don't let him wear you ( ). Just say no again.」（根負けしないで、もう一度断りなさい）`,options:[`down`,`away`,`on`,`off`],correctAnswer:0,explanation:`しつこさで弱らせるのは wear down です。`},{id:`q-weardown-5`,question:`wear away の主語として最も自然なものはどれですか。`,options:[`the letters on the stone`,`a tired salesman`,`a stubborn father`,`a long afternoon`],correctAnswer:0,explanation:`物の表面がすり減って消える場面で使います。`}]},{id:`wear-on-wear-through`,title:`wear on と wear through`,chapter:5,hubId:`wear`,description:`wear on は「時間がゆっくり過ぎていく」、wear through は「穴があくまで使う」。時間の話か、布や靴底の話かの違いです。`,content:`## 時間が過ぎるのか、穴があくのか
+
+| 熟語 | 主な意味 | 主語・目的語 |
+| --- | --- | --- |
+| wear **on** | 時間がゆっくり、長く感じられながら過ぎる | the day, the night, the meeting |
+| wear **through** | 使い続けて穴をあける | socks, shoes, a carpet |
+
+### wear on の例
+
+- As the evening wore on, the guests grew quiet.（夜が更けるにつれ、客は静かになった）
+- The meeting wore on until everyone was yawning.（会議はだらだら続き、皆があくびをしていた）
+
+時間や行事を主語にします。as the day wore on（日がたつにつれて）の形でよく使います。なお wear on 人の nerves のように後ろに目的語を置くと「神経にさわる」という別の意味になります。
+
+### wear through の例
+
+- He has worn through the soles of his shoes.（彼は靴底に穴があくまで履いた）
+- I always wear through my socks at the heel.（いつも靴下のかかとに穴があく）
+
+wear through の意味は Merriam-Webster で確認できます。
+
+### どちらを使うか
+
+**時間の経過**なら wear on、**すり切れて向こうが見えるほどの穴**なら wear through です。
+
+### 間違えやすい形
+
+⚠️ \`As the night wore through, it got colder.\`（夜が更けるにつれて、の意味では誤り）。**As the night wore on** とします。
+
+⚠️ \`My son wears on the knees of his trousers in a month.\`（誤）。ズボンのひざに穴をあけるのは **wears through** です。
+
+🎯 覚え方：**on は時間が先へ先へ、through は向こう側まで突き抜ける**。`,keyPoints:[`wear on＝時間がゆっくり過ぎる（as the day wore on）`,`wear through＝穴があくまで使う`,`wear on one's nerves は「神経にさわる」`,`時間は on、穴は through`],quiz:[{id:`q-wearon-1`,question:`空所に入る適切な語はどれですか。「As the afternoon wore ( ), the heat became unbearable.」（午後が進むにつれて暑さが耐えがたくなった）`,options:[`through`,`off`,`out`,`on`],correctAnswer:3,explanation:`時間がゆっくり過ぎるのは wear on です。`},{id:`q-wearon-2`,question:`空所に入る適切な語はどれですか。「I have worn ( ) two pairs of sneakers this year.」（今年は運動靴を2足、穴があくまで履いた）`,options:[`on`,`off`,`through`,`away from`],correctAnswer:2,explanation:`穴があくまで使うのは wear through です。`},{id:`q-wearon-3`,question:`「The winter wore on.」の意味はどれですか。`,options:[`冬はあっという間に終わった`,`冬の服を着込んだ`,`冬は長く感じられながら過ぎていった`,`冬の寒さが急にやんだ`],correctAnswer:2,explanation:`wear on は時間がゆっくり進むことです。`},{id:`q-wearon-4`,question:`「That noise is wearing on my nerves.」の意味はどれですか。`,options:[`あの音はだんだん聞こえなくなる`,`あの音が神経にさわる`,`あの音で時間を忘れる`,`あの音は気持ちを落ち着かせる`],correctAnswer:1,explanation:`目的語に nerves を置くと「いらいらさせる」です。`},{id:`q-wearon-5`,question:`wear through の目的語として最も自然なものはどれですか。`,options:[`a long speech`,`the elbows of a sweater`,`the whole night`,`a painkiller`],correctAnswer:1,explanation:`穴があく対象を置きます。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
 
 take は「（手を伸ばして）つかむ・取る」が核となる意味です。そこから「何かを自分の領域・内側に取り込む」という比喩が幅広く枝分かれし、続く前置詞・副詞が「何を」「どこから」「どんな向きで」取り込むかを決めます。
 
@@ -13824,5 +14065,27 @@ let は「（〜するのを）許す、させておく」という動詞です�
 | let in | 中に入れる |
 | let out | 外に出す、（声を）上げる、（服を）広げる |
 | let on | （秘密を）漏らす |
-| let up | （雨などが）弱まる、やむ |`,previewPairs:[`let down と let off`,`let in と let out`,`let on と let up`]}];function d(e){let t=[],n=0,r,i=/\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`/g;for(;(r=i.exec(e))!==null;)r.index>n&&t.push({t:`text`,v:e.slice(n,r.index)}),r[1]!==void 0&&r[2]!==void 0?t.push({t:`link`,label:r[1],url:r[2]}):r[3]===void 0?r[4]!==void 0&&t.push({t:`code`,v:r[4]}):t.push({t:`bold`,children:d(r[3])}),n=r.index+r[0].length;return n<e.length&&t.push({t:`text`,v:e.slice(n)}),t}var f=i();function p({questions:e}){let[t,n]=(0,a.useState)(0),[r,i]=(0,a.useState)(null),[o,s]=(0,a.useState)(!1),[c,l]=(0,a.useState)(0),[u,d]=(0,a.useState)(!1),p=e[t],m=t===e.length-1,h=e=>{o||(i(e),s(!0),e===p.correctAnswer&&l(e=>e+1))},g=()=>{if(m){d(!0);return}n(e=>e+1),i(null),s(!1)},_=()=>{n(0),i(null),s(!1),l(0),d(!1)};if(u){let t=Math.round(c/e.length*100),n=t>=80?`よくできました。この区別はばっちりです。`:t>=50?`あと少し。間違えた問題の解説を読み返しましょう。`:`もう一度、上の比較表と例文を見てから挑戦しましょう。`;return(0,f.jsxs)(`div`,{className:`quiz quiz-result`,children:[(0,f.jsxs)(`p`,{className:`quiz-score`,children:[e.length,`問中 `,(0,f.jsx)(`strong`,{children:c}),`問正解（`,t,`%）`]}),(0,f.jsx)(`p`,{className:`quiz-msg`,children:n}),(0,f.jsx)(`button`,{className:`btn`,onClick:_,children:`もう一度`})]})}return(0,f.jsxs)(`div`,{className:`quiz`,children:[(0,f.jsx)(`div`,{className:`quiz-head`,children:(0,f.jsxs)(`span`,{className:`quiz-count`,children:[`第 `,t+1,` / `,e.length,` 問`]})}),(0,f.jsx)(`p`,{className:`quiz-q`,children:p.question}),(0,f.jsx)(`ul`,{className:`quiz-options`,children:p.options.map((e,t)=>{let n=`quiz-option`;return o&&(t===p.correctAnswer?n+=` is-correct`:t===r&&(n+=` is-wrong`)),(0,f.jsx)(`li`,{children:(0,f.jsxs)(`button`,{className:n,onClick:()=>h(t),disabled:o,children:[(0,f.jsx)(`span`,{className:`quiz-mark`,"aria-hidden":`true`,children:o&&t===p.correctAnswer?`○`:o&&t===r?`×`:``}),(0,f.jsx)(`span`,{children:e})]})},t)})}),o&&(0,f.jsxs)(`div`,{className:`quiz-explain`,children:[(0,f.jsx)(`p`,{className:r===p.correctAnswer?`quiz-verdict ok`:`quiz-verdict ng`,children:r===p.correctAnswer?`正解`:`不正解`}),(0,f.jsx)(`p`,{children:p.explanation}),(0,f.jsx)(`button`,{className:`btn`,onClick:g,children:m?`結果を見る`:`次の問題へ`})]})]})}var m=`/eng-confusables`,h=e=>`${e}-phrasal-verbs`;function g(e){let t=e;if(t.startsWith(m)&&(t=t.slice(16)),t=t.replace(/^\/+|\/+$/g,``),t===``)return{view:`home`};if(t===`about`)return{view:`about`};if(t===`privacy`)return{view:`privacy`};let n=u.find(e=>h(e.verb)===t);if(n)return{view:`hub`,id:n.id};let r=s.find(e=>e.id===t);return r?{view:`pair`,id:r.id}:{view:`home`}}function _(e){switch(e.view){case`home`:return`${m}/`;case`pair`:return`${m}/${e.id}/`;case`hub`:{let t=u.find(t=>t.id===e.id);return`${m}/${t?h(t.verb):e.id}/`}default:return`${m}/${e.view}/`}}function v(e,t){return e.map((e,n)=>{let r=`${t}-${n}`;switch(e.t){case`text`:return(0,f.jsx)(`span`,{children:e.v},r);case`bold`:return(0,f.jsx)(`strong`,{children:v(e.children,r)},r);case`code`:return(0,f.jsx)(`code`,{children:e.v},r);case`link`:return/^https?:\/\//.test(e.url)?(0,f.jsx)(`a`,{href:e.url,target:`_blank`,rel:`noopener noreferrer`,children:e.label},r):(0,f.jsx)(`a`,{href:e.url,children:e.label},r)}})}var y=(e,t)=>v(d(e),t),b={"💡":{label:`コツ`,cls:`callout-tip`},"🎯":{label:`覚え方のポイント`,cls:`callout-exam`},"⚠️":{label:`注意`,cls:`callout-warn`},"📖":{label:`発展`,cls:`callout-read`}};function x(e){let t=e.split(`
+| let up | （雨などが）弱まる、やむ |`,previewPairs:[`let down と let off`,`let in と let out`,`let on と let up`]},{id:`throw`,verb:`throw`,title:`throw は前置詞・副詞でどう意味が変わる？`,description:`throw のあとに away・out・up・off・in・together が付くと何が変わるか。捨てる、却下する、吐く、振り切る、おまけ、急ごしらえをまとめたハブページ。`,content:`## throw は「投げる」勢いが残る
+
+throw は「投げる」です。過去形は threw、過去分詞は thrown です。後ろに付く語によって、捨てる、退ける、吐く、振り切る、おまけに付ける、急いで作る、といった意味になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| throw away | 捨てる、（機会を）棒に振る |
+| throw out | 捨てる、却下する、追い出す |
+| throw up | 吐く、（問題や考えを）生じさせる |
+| throw off | 脱ぎ捨てる、（風邪を）治す、追っ手をまく |
+| throw in | おまけに付ける |
+| throw together | ありあわせで急いで作る |`,previewPairs:[`throw away と throw out`,`throw up と throw off`,`throw in と throw together`]},{id:`wear`,verb:`wear`,title:`wear は前置詞・副詞でどう意味が変わる？`,description:`wear のあとに out・off・down・away・on・through が付くと何が変わるか。すり切れる、効き目が切れる、消耗させる、時間が過ぎるをまとめたハブページ。`,content:`## wear は「身に着ける」だけでなく「すり減る」
+
+wear は「着る、身に着ける」で知られていますが、「使ってすり減る、すり減らす」という意味もあります。過去形は wore、過去分詞は worn です。熟語では、この「すり減る」側の意味が中心になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| wear out | 使えなくなるまで使う、へとへとにする |
+| wear off | 効き目や感覚がしだいに消える |
+| wear down | 粘り強い圧力などで弱らせる |
+| wear away | すり減ってなくなる |
+| wear on | （時間が）ゆっくり過ぎる |
+| wear through | 穴があくまで使う |`,previewPairs:[`wear out と wear off`,`wear down と wear away`,`wear on と wear through`]}];function d(e){let t=[],n=0,r,i=/\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`/g;for(;(r=i.exec(e))!==null;)r.index>n&&t.push({t:`text`,v:e.slice(n,r.index)}),r[1]!==void 0&&r[2]!==void 0?t.push({t:`link`,label:r[1],url:r[2]}):r[3]===void 0?r[4]!==void 0&&t.push({t:`code`,v:r[4]}):t.push({t:`bold`,children:d(r[3])}),n=r.index+r[0].length;return n<e.length&&t.push({t:`text`,v:e.slice(n)}),t}var f=i();function p({questions:e}){let[t,n]=(0,a.useState)(0),[r,i]=(0,a.useState)(null),[o,s]=(0,a.useState)(!1),[c,l]=(0,a.useState)(0),[u,d]=(0,a.useState)(!1),p=e[t],m=t===e.length-1,h=e=>{o||(i(e),s(!0),e===p.correctAnswer&&l(e=>e+1))},g=()=>{if(m){d(!0);return}n(e=>e+1),i(null),s(!1)},_=()=>{n(0),i(null),s(!1),l(0),d(!1)};if(u){let t=Math.round(c/e.length*100),n=t>=80?`よくできました。この区別はばっちりです。`:t>=50?`あと少し。間違えた問題の解説を読み返しましょう。`:`もう一度、上の比較表と例文を見てから挑戦しましょう。`;return(0,f.jsxs)(`div`,{className:`quiz quiz-result`,children:[(0,f.jsxs)(`p`,{className:`quiz-score`,children:[e.length,`問中 `,(0,f.jsx)(`strong`,{children:c}),`問正解（`,t,`%）`]}),(0,f.jsx)(`p`,{className:`quiz-msg`,children:n}),(0,f.jsx)(`button`,{className:`btn`,onClick:_,children:`もう一度`})]})}return(0,f.jsxs)(`div`,{className:`quiz`,children:[(0,f.jsx)(`div`,{className:`quiz-head`,children:(0,f.jsxs)(`span`,{className:`quiz-count`,children:[`第 `,t+1,` / `,e.length,` 問`]})}),(0,f.jsx)(`p`,{className:`quiz-q`,children:p.question}),(0,f.jsx)(`ul`,{className:`quiz-options`,children:p.options.map((e,t)=>{let n=`quiz-option`;return o&&(t===p.correctAnswer?n+=` is-correct`:t===r&&(n+=` is-wrong`)),(0,f.jsx)(`li`,{children:(0,f.jsxs)(`button`,{className:n,onClick:()=>h(t),disabled:o,children:[(0,f.jsx)(`span`,{className:`quiz-mark`,"aria-hidden":`true`,children:o&&t===p.correctAnswer?`○`:o&&t===r?`×`:``}),(0,f.jsx)(`span`,{children:e})]})},t)})}),o&&(0,f.jsxs)(`div`,{className:`quiz-explain`,children:[(0,f.jsx)(`p`,{className:r===p.correctAnswer?`quiz-verdict ok`:`quiz-verdict ng`,children:r===p.correctAnswer?`正解`:`不正解`}),(0,f.jsx)(`p`,{children:p.explanation}),(0,f.jsx)(`button`,{className:`btn`,onClick:g,children:m?`結果を見る`:`次の問題へ`})]})]})}var m=`/eng-confusables`,h=e=>`${e}-phrasal-verbs`;function g(e){let t=e;if(t.startsWith(m)&&(t=t.slice(16)),t=t.replace(/^\/+|\/+$/g,``),t===``)return{view:`home`};if(t===`about`)return{view:`about`};if(t===`privacy`)return{view:`privacy`};let n=u.find(e=>h(e.verb)===t);if(n)return{view:`hub`,id:n.id};let r=s.find(e=>e.id===t);return r?{view:`pair`,id:r.id}:{view:`home`}}function _(e){switch(e.view){case`home`:return`${m}/`;case`pair`:return`${m}/${e.id}/`;case`hub`:{let t=u.find(t=>t.id===e.id);return`${m}/${t?h(t.verb):e.id}/`}default:return`${m}/${e.view}/`}}function v(e,t){return e.map((e,n)=>{let r=`${t}-${n}`;switch(e.t){case`text`:return(0,f.jsx)(`span`,{children:e.v},r);case`bold`:return(0,f.jsx)(`strong`,{children:v(e.children,r)},r);case`code`:return(0,f.jsx)(`code`,{children:e.v},r);case`link`:return/^https?:\/\//.test(e.url)?(0,f.jsx)(`a`,{href:e.url,target:`_blank`,rel:`noopener noreferrer`,children:e.label},r):(0,f.jsx)(`a`,{href:e.url,children:e.label},r)}})}var y=(e,t)=>v(d(e),t),b={"💡":{label:`コツ`,cls:`callout-tip`},"🎯":{label:`覚え方のポイント`,cls:`callout-exam`},"⚠️":{label:`注意`,cls:`callout-warn`},"📖":{label:`発展`,cls:`callout-read`}};function x(e){let t=e.split(`
 `),n=[],r=0,i=0;for(;r<t.length;){let e=t[r].trim();if(e===``){r++;continue}if(/^---+$/.test(e)){n.push((0,f.jsx)(`hr`,{},i++)),r++;continue}if(e.startsWith(`### `)){n.push((0,f.jsx)(`h3`,{children:y(e.slice(4),`h${i}`)},i++)),r++;continue}if(e.startsWith(`## `)){n.push((0,f.jsx)(`h2`,{children:y(e.slice(3),`h${i}`)},i++)),r++;continue}let a=Object.keys(b).find(t=>e.startsWith(t));if(a){let{label:t,cls:o}=b[a];n.push((0,f.jsxs)(`div`,{className:`callout ${o}`,children:[(0,f.jsx)(`span`,{className:`callout-label`,children:t}),(0,f.jsx)(`p`,{children:y(e.slice(a.length).trim(),`c${i}`)})]},i++)),r++;continue}if(e.startsWith(`|`)){let e=[];for(;r<t.length&&t[r].trim().startsWith(`|`);)e.push(t[r].trim()),r++;let a=e.map(e=>e.replace(/^\||\|$/g,``).split(`|`).map(e=>e.trim())).filter(e=>!e.every(e=>/^:?-+:?$/.test(e)||e===``));if(a.length){let[e,...t]=a;n.push((0,f.jsx)(`div`,{className:`table-wrap`,children:(0,f.jsxs)(`table`,{children:[(0,f.jsx)(`thead`,{children:(0,f.jsx)(`tr`,{children:e.map((e,t)=>(0,f.jsx)(`th`,{children:y(e,`th${i}-${t}`)},t))})}),(0,f.jsx)(`tbody`,{children:t.map((e,t)=>(0,f.jsx)(`tr`,{children:e.map((e,n)=>(0,f.jsx)(`td`,{children:y(e,`td${i}-${t}-${n}`)},n))},t))})]})},i++))}continue}if(/^\d+\.\s/.test(e)){let e=[];for(;r<t.length&&/^\d+\.\s/.test(t[r].trim());)e.push(t[r].trim().replace(/^\d+\.\s/,``)),r++;n.push((0,f.jsx)(`ol`,{children:e.map((e,t)=>(0,f.jsx)(`li`,{children:y(e,`ol${i}-${t}`)},t))},i++));continue}if(/^[-*]\s/.test(e)){let e=[];for(;r<t.length&&/^[-*]\s/.test(t[r].trim());)e.push(t[r].trim().replace(/^[-*]\s/,``)),r++;n.push((0,f.jsx)(`ul`,{children:e.map((e,t)=>(0,f.jsx)(`li`,{children:y(e,`ul${i}-${t}`)},t))},i++));continue}n.push((0,f.jsx)(`p`,{children:y(e,`p${i}`)},i++)),r++}return n}var S=e=>`${e.id} ${e.title} ${e.description}`.toLowerCase();function C(){let[e,t]=(0,a.useState)(()=>g(window.location.pathname)),[n,r]=(0,a.useState)(!1),i=(0,a.useCallback)(e=>{window.history.pushState({},``,_(e)),t(e),r(!1),window.scrollTo(0,0)},[]);return(0,a.useEffect)(()=>{let e=()=>t(g(window.location.pathname));return window.addEventListener(`popstate`,e),()=>window.removeEventListener(`popstate`,e)},[]),(0,f.jsxs)(`div`,{className:`app`,children:[(0,f.jsx)(w,{route:e,navigate:i,menuOpen:n,setMenuOpen:r}),(0,f.jsxs)(`main`,{className:`main`,children:[e.view===`home`&&(0,f.jsx)(T,{navigate:i}),e.view===`pair`&&(0,f.jsx)(E,{id:e.id,navigate:i}),e.view===`hub`&&(0,f.jsx)(D,{id:e.id,navigate:i}),e.view===`about`&&(0,f.jsx)(O,{}),e.view===`privacy`&&(0,f.jsx)(k,{})]}),(0,f.jsx)(A,{navigate:i})]})}function w({route:e,navigate:t,menuOpen:n,setMenuOpen:r}){return(0,f.jsx)(`header`,{className:`site-header`,children:(0,f.jsxs)(`div`,{className:`header-inner`,children:[(0,f.jsx)(`a`,{className:`brand`,href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`まぎらわしい英単語・熟語ノート`}),(0,f.jsxs)(`button`,{className:`menu-toggle`,"aria-label":`メニュー`,"aria-expanded":n,onClick:()=>r(!n),children:[(0,f.jsx)(`span`,{}),(0,f.jsx)(`span`,{}),(0,f.jsx)(`span`,{})]}),(0,f.jsxs)(`nav`,{className:`site-nav ${n?`open`:``}`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},className:e.view===`home`?`active`:``,children:`さがす`}),(0,f.jsx)(`a`,{href:`${m}/about/`,onClick:e=>{e.preventDefault(),t({view:`about`})},className:e.view===`about`?`active`:``,children:`このサイトについて`})]})]})})}function T({navigate:t}){let[r,i]=(0,a.useState)(``),[o,d]=(0,a.useState)(0),p=(0,a.useMemo)(()=>{let e=r.trim().toLowerCase();return s.filter(t=>!(o!==0&&t.chapter!==o||e&&!S(t).includes(e)))},[r,o]);return(0,f.jsxs)(`div`,{className:`home`,children:[(0,f.jsxs)(`section`,{className:`hero`,children:[(0,f.jsx)(`h1`,{children:`まぎらわしい英単語・熟語を、引いて見分ける`}),(0,f.jsxs)(`p`,{className:`hero-lead`,children:[l.approach,`。`,s.length,`組の混同ペアを、比較表とミニ問題でまとめました。`]}),(0,f.jsxs)(`div`,{className:`search-box`,children:[(0,f.jsx)(e,{size:18,"aria-hidden":`true`}),(0,f.jsx)(`input`,{type:`search`,value:r,onChange:e=>i(e.target.value),placeholder:`単語で検索（例：affect, lie, breed）`,"aria-label":`単語を検索`,autoComplete:`off`}),r&&(0,f.jsx)(`button`,{className:`search-clear`,"aria-label":`クリア`,onClick:()=>i(``),children:(0,f.jsx)(n,{size:16})})]}),(0,f.jsxs)(`div`,{className:`cat-chips`,role:`tablist`,"aria-label":`カテゴリで絞り込み`,children:[(0,f.jsx)(`button`,{className:`chip ${o===0?`active`:``}`,onClick:()=>d(0),children:`すべて`}),[1,2,3,4,5].map(e=>(0,f.jsx)(`button`,{className:`chip ${o===e?`active`:``}`,onClick:()=>d(e),children:c[e]},e))]})]}),(o===0||o===5)&&!r&&(0,f.jsxs)(`section`,{className:`results`,"aria-label":`熟語・句動詞の動詞ハブ`,children:[(0,f.jsx)(`h2`,{style:{fontSize:`1.05rem`,margin:`0 0 10px`},children:`動詞から熟語をさがす`}),(0,f.jsx)(`ul`,{className:`pair-list`,style:{listStyle:`none`,padding:0},children:u.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${h(e.verb)}/`,onClick:n=>{n.preventDefault(),t({view:`hub`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.verb}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))})]}),(0,f.jsxs)(`section`,{className:`results`,children:[(0,f.jsxs)(`p`,{className:`results-count`,children:[p.length,` 組`,r?`（「${r}」で検索）`:``]}),p.length===0?(0,f.jsx)(`p`,{className:`no-results`,children:`該当する単語が見つかりませんでした。スペルを変えて試してください。`}):(0,f.jsx)(`ol`,{className:`pair-list`,children:p.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${e.id}/`,onClick:n=>{n.preventDefault(),t({view:`pair`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.title}),(0,f.jsx)(`span`,{className:`pair-cat`,children:c[e.chapter]}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))})]})]})}function E({id:e,navigate:t}){let n=s[s.findIndex(t=>t.id===e)];if(!n)return(0,f.jsx)(`p`,{children:`ページが見つかりませんでした。`});let r=s.filter(e=>e.chapter===n.chapter),i=r.findIndex(t=>t.id===e),a=i>0?r[i-1]:null,o=i<r.length-1?r[i+1]:null;return(0,f.jsxs)(`article`,{className:`pair`,children:[(0,f.jsxs)(`nav`,{className:`breadcrumb`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`さがす`}),(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`/`}),(0,f.jsx)(`span`,{children:c[n.chapter]})]}),(0,f.jsxs)(`header`,{className:`pair-header`,children:[(0,f.jsx)(`p`,{className:`pair-cat-label`,children:c[n.chapter]}),(0,f.jsx)(`h1`,{children:n.title}),(0,f.jsx)(`p`,{className:`pair-lead`,children:n.description})]}),(0,f.jsx)(`div`,{className:`pair-body`,children:x(n.content)}),n.keyPoints&&n.keyPoints.length>0&&(0,f.jsxs)(`section`,{className:`keypoints`,children:[(0,f.jsx)(`h2`,{children:`まとめ`}),(0,f.jsx)(`ul`,{children:n.keyPoints.map((e,t)=>(0,f.jsx)(`li`,{children:e},t))})]}),(0,f.jsxs)(`section`,{className:`quiz-section`,children:[(0,f.jsx)(`h2`,{children:`理解度チェック（任意）`}),(0,f.jsx)(p,{questions:n.quiz})]}),(0,f.jsxs)(`nav`,{className:`pair-nav`,children:[a?(0,f.jsxs)(`a`,{className:`btn`,href:_({view:`pair`,id:a.id}),onClick:e=>{e.preventDefault(),t({view:`pair`,id:a.id})},children:[`← `,a.title]}):(0,f.jsx)(`span`,{}),o?(0,f.jsxs)(`a`,{className:`btn btn-primary`,href:_({view:`pair`,id:o.id}),onClick:e=>{e.preventDefault(),t({view:`pair`,id:o.id})},children:[o.title,` →`]}):(0,f.jsx)(`a`,{className:`btn`,href:_({view:`home`}),onClick:e=>{e.preventDefault(),t({view:`home`})},children:`一覧へ戻る`})]})]})}function D({id:e,navigate:t}){let n=u.find(t=>t.id===e);if(!n)return(0,f.jsx)(`p`,{children:`ページが見つかりませんでした。`});let r=s.filter(e=>e.hubId===n.id);return(0,f.jsxs)(`article`,{className:`pair`,children:[(0,f.jsxs)(`nav`,{className:`breadcrumb`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`さがす`}),(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`/`}),(0,f.jsx)(`span`,{children:c[5]})]}),(0,f.jsxs)(`header`,{className:`pair-header`,children:[(0,f.jsx)(`p`,{className:`pair-cat-label`,children:`動詞ハブ`}),(0,f.jsx)(`h1`,{children:n.title}),(0,f.jsx)(`p`,{className:`pair-lead`,children:n.description})]}),(0,f.jsx)(`div`,{className:`pair-body`,children:x(n.content)}),(0,f.jsxs)(`section`,{className:`keypoints`,children:[(0,f.jsx)(`h2`,{children:r.length>0?`${n.verb} の熟語ペア一覧`:`${n.verb} で今後扱う予定の熟語ペア`}),r.length>0?(0,f.jsx)(`ul`,{className:`pair-list`,style:{listStyle:`none`,padding:0},children:r.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${e.id}/`,onClick:n=>{n.preventDefault(),t({view:`pair`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.title}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))}):(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(`ul`,{children:n.previewPairs.map((e,t)=>(0,f.jsx)(`li`,{children:e},t))}),(0,f.jsx)(`p`,{style:{color:`#868d99`,fontSize:`0.9rem`},children:`各ページは準備中です。公開までこのハブページで前置詞ごとの意味の違いを先に押さえておくと、個別ページの理解が早くなります。`})]})]}),(0,f.jsx)(`nav`,{className:`pair-nav`,children:(0,f.jsx)(`a`,{className:`btn`,href:_({view:`home`}),onClick:e=>{e.preventDefault(),t({view:`home`})},children:`一覧へ戻る`})})]})}function O(){return(0,f.jsxs)(`div`,{className:`about`,children:[(0,f.jsx)(`h1`,{children:`このサイトについて`}),(0,f.jsx)(`h2`,{children:`サイトの目的と対象`}),(0,f.jsxs)(`p`,{children:[`「まぎらわしい英単語・熟語ノート」は、スペル・意味・品詞・発音が似ていて混同しやすい英単語のペア、および前置詞や副詞の違いで意味が変わる紛らわしい熟語・句動詞のペアを、引いてすぐに違いと使い分けが分かるようにまとめた逆引きの比較リファレンスです。`,l.audience,`を主な対象としています。`]}),(0,f.jsx)(`h2`,{children:`コンテンツ構成`}),(0,f.jsx)(`p`,{children:`混同しやすい語を「スペルが似ている語」「意味が近い語」「品詞・派生でまぎらわしい語」「発音が似ている語」の4カテゴリに分け、1ペア（または自然な語群）を1ページにまとめています。各ページに比較表・例文・覚え方・任意の確認問題を用意しています。`}),(0,f.jsx)(`h2`,{children:`編集・制作方針`}),(0,f.jsxs)(`p`,{children:[`各語の意味・品詞・自他・発音は辞書（Cambridge・Merriam-Webster・Wiktionary など）で事実を確認したうえで、解説は`,(0,f.jsx)(`strong`,{children:`すべて運営者が自分のことばで書き起こし`}),`、例文も自作しています。辞書の定義文や例文をそのまま転載することはしていません。確認できない語法は載せていません。誤りに気づいた場合は随時修正します。`]}),(0,f.jsx)(`h2`,{children:`運営者について`}),(0,f.jsx)(`p`,{children:`個人が運営しています。広告収入はサーバー・ドメインなどの維持費に充てています。`}),(0,f.jsx)(`h2`,{children:`お問い合わせ`}),(0,f.jsxs)(`p`,{children:[`内容の誤りのご指摘やご意見は、`,(0,f.jsx)(`a`,{href:`https://forms.gle/ccMv7oKwz6ysDHBe6`,target:`_blank`,rel:`noopener noreferrer`,children:`お問い合わせフォーム`}),`よりお寄せください。`]}),(0,f.jsx)(`h2`,{children:`免責事項`}),(0,f.jsx)(`p`,{children:`本サイトは内容の正確性に努めていますが、その完全性・正確性・有用性を保証するものではありません。学習の最終的な確認は辞書や公式教材で行ってください。本サイトの利用によって生じたいかなる損害についても責任を負いかねます。`})]})}function k(){return(0,f.jsxs)(`div`,{className:`privacy`,children:[(0,f.jsx)(`h1`,{children:`プライバシーポリシー`}),(0,f.jsx)(`h2`,{children:`アクセス解析（Google Analytics）`}),(0,f.jsx)(`p`,{children:`本サイトは利用状況の把握のためGoogle Analytics（GA4）を利用しています。Cookieを用いて匿名のトラフィックデータを収集するもので、個人を特定する情報は含みません。`}),(0,f.jsx)(`h2`,{children:`広告配信（Google AdSense）`}),(0,f.jsx)(`p`,{children:`本サイトは第三者配信の広告サービスGoogle AdSenseを利用しています。第三者配信事業者はCookieを使用して、ユーザーの興味に応じた広告を表示することがあります。`}),(0,f.jsx)(`h2`,{children:`Cookieの送信と無効化`}),(0,f.jsxs)(`p`,{children:[`これらのCookieによりGoogleや広告事業者にデータが送信されます。ユーザーは`,(0,f.jsx)(`a`,{href:`https://adssettings.google.com/`,target:`_blank`,rel:`noopener noreferrer`,children:`Googleの広告設定`}),`でパーソナライズ広告を無効にでき、ブラウザの設定でCookieを無効にすることもできます。`]}),(0,f.jsx)(`h2`,{children:`免責事項`}),(0,f.jsx)(`p`,{children:`本サイトの情報の利用により生じた損害について、運営者は責任を負いません。`}),(0,f.jsx)(`h2`,{children:`お問い合わせ`}),(0,f.jsxs)(`p`,{children:[`本ポリシーに関するお問い合わせは`,(0,f.jsx)(`a`,{href:`https://forms.gle/ccMv7oKwz6ysDHBe6`,target:`_blank`,rel:`noopener noreferrer`,children:`お問い合わせフォーム`}),`よりお願いします。`]}),(0,f.jsx)(`p`,{className:`notice`,children:`最終更新日：2026年6月15日`})]})}function A({navigate:e}){return(0,f.jsx)(`footer`,{className:`site-footer`,children:(0,f.jsxs)(`div`,{className:`footer-inner`,children:[(0,f.jsxs)(`nav`,{className:`footer-nav`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:t=>{t.preventDefault(),e({view:`home`})},children:`さがす`}),(0,f.jsx)(`a`,{href:`${m}/about/`,onClick:t=>{t.preventDefault(),e({view:`about`})},children:`このサイトについて`}),(0,f.jsx)(`a`,{href:`${m}/privacy/`,onClick:t=>{t.preventDefault(),e({view:`privacy`})},children:`プライバシーポリシー`}),(0,f.jsx)(`a`,{href:`https://study-apps.com/editorial-policy/`,target:`_blank`,rel:`noopener noreferrer`,children:`編集方針`}),(0,f.jsx)(`a`,{href:`https://study-apps.com/`,target:`_blank`,rel:`noopener noreferrer`,children:`study-apps.com`})]}),(0,f.jsx)(`p`,{className:`footer-note`,children:`個人運営の学習支援サイトです。最終的な確認は辞書や公式教材で行ってください。`})]})})}(0,o.createRoot)(document.getElementById(`root`)).render((0,f.jsx)(a.StrictMode,{children:(0,f.jsx)(C,{})}));
