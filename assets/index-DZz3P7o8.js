@@ -12769,7 +12769,255 @@ drop by や drop in と同じ仲間で、round（around）は「近所を回っ�
 
 ⚠️ \`Why don't you drop behind for coffee this weekend?\`（誤）。お茶をしに寄るよう誘うのは **drop round for coffee** です。
 
-🎯 判断の手順：**集団や予定から遅れる→drop behind**、**人の家に気軽に寄る→drop round**。`,keyPoints:[`drop behind＝集団や予定から遅れる、後ろへ下がる（in/with 〜）。fall behind と同じ`,`drop round＝人の家にふらっと立ち寄る。drop by や drop in の仲間`,`ついていけない話なら behind、訪ねる話なら round`,`drop のあとの位置の語で「遅れる仲間」と「訪ねる仲間」に分かれる`],quiz:[{id:`q-dropbehind-1`,question:`「She was sick for a month and dropped ( ) in her schoolwork.」の空所に入る適切な語はどれですか。`,options:[`round`,`behind`,`in`,`off`],correctAnswer:1,explanation:`病気で勉強が遅れたので drop behind です。`},{id:`q-dropbehind-2`,question:`「Why don't you drop ( ) this evening? I've made too much curry.」の空所に入る適切な語はどれですか。`,options:[`behind`,`round`,`back`,`out`],correctAnswer:1,explanation:`家に気軽に寄るよう誘うので drop round です。`},{id:`q-dropbehind-3`,question:`「Halfway up the mountain, two hikers began to drop behind.」の drop behind に最も近い意味はどれですか。`,options:[`遅れる`,`立ち寄る`,`脱落して帰る`,`追い越す`],correctAnswer:0,explanation:`ペースについていけず後ろへ下がっていくのが drop behind です。`},{id:`q-dropbehind-4`,question:`drop behind とほぼ同じ意味の熟語はどれですか。`,options:[`fall behind`,`drop in`,`drop by`,`fall for`],correctAnswer:0,explanation:`遅れる、後れを取るは fall behind も同じ意味です。drop in と drop by は訪ねる仲間です。`},{id:`q-dropbehind-5`,question:`drop behind と drop round の違いとして正しい説明はどれですか。`,options:[`drop behind は遅れる、drop round は立ち寄る`,`drop behind は立ち寄る、drop round は遅れる`,`どちらも「やめる」の意味`,`どちらも「降ろす」の意味`],correctAnswer:0,explanation:`後ろへ下がるのが behind、ぐるっと回って顔を出すのが round です。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
+🎯 判断の手順：**集団や予定から遅れる→drop behind**、**人の家に気軽に寄る→drop round**。`,keyPoints:[`drop behind＝集団や予定から遅れる、後ろへ下がる（in/with 〜）。fall behind と同じ`,`drop round＝人の家にふらっと立ち寄る。drop by や drop in の仲間`,`ついていけない話なら behind、訪ねる話なら round`,`drop のあとの位置の語で「遅れる仲間」と「訪ねる仲間」に分かれる`],quiz:[{id:`q-dropbehind-1`,question:`「She was sick for a month and dropped ( ) in her schoolwork.」の空所に入る適切な語はどれですか。`,options:[`round`,`behind`,`in`,`off`],correctAnswer:1,explanation:`病気で勉強が遅れたので drop behind です。`},{id:`q-dropbehind-2`,question:`「Why don't you drop ( ) this evening? I've made too much curry.」の空所に入る適切な語はどれですか。`,options:[`behind`,`round`,`back`,`out`],correctAnswer:1,explanation:`家に気軽に寄るよう誘うので drop round です。`},{id:`q-dropbehind-3`,question:`「Halfway up the mountain, two hikers began to drop behind.」の drop behind に最も近い意味はどれですか。`,options:[`遅れる`,`立ち寄る`,`脱落して帰る`,`追い越す`],correctAnswer:0,explanation:`ペースについていけず後ろへ下がっていくのが drop behind です。`},{id:`q-dropbehind-4`,question:`drop behind とほぼ同じ意味の熟語はどれですか。`,options:[`fall behind`,`drop in`,`drop by`,`fall for`],correctAnswer:0,explanation:`遅れる、後れを取るは fall behind も同じ意味です。drop in と drop by は訪ねる仲間です。`},{id:`q-dropbehind-5`,question:`drop behind と drop round の違いとして正しい説明はどれですか。`,options:[`drop behind は遅れる、drop round は立ち寄る`,`drop behind は立ち寄る、drop round は遅れる`,`どちらも「やめる」の意味`,`どちらも「降ろす」の意味`],correctAnswer:0,explanation:`後ろへ下がるのが behind、ぐるっと回って顔を出すのが round です。`}]},{id:`pick-up-pick-out`,title:`pick up と pick out`,chapter:5,hubId:`pick`,description:`pick up は「持ち上げる・迎えに行く・自然に身につける」、pick out は「たくさんの中から選び出す・見分ける」。手に取る前の「選ぶ」作業があるかどうかが分かれ目です。`,content:`## 手に取るのか、中から選び出すのか
+
+| 熟語 | 主な意味 | 例 |
+| --- | --- | --- |
+| pick **up** | 持ち上げる、迎えに行く・受け取る、自然に覚える | pick up a child, pick up a language |
+| pick **out** | 選び出す、見分ける | pick out a present, pick someone out in a crowd |
+
+### pick up の例
+
+- Could you pick up that pen for me?（そのペンを拾ってもらえますか）
+- I'll pick you up at the station at six.（6時に駅へ迎えに行きます）
+- She picked up some Korean while working in Busan.（彼女は釜山で働くうちに韓国語を少し覚えた）
+
+このほか、目的語をとらずに「上向く」を表すこともあります（Sales picked up in spring. 春に売り上げが上向いた）。
+
+### pick out の例
+
+- He picked out a blue tie for the interview.（彼は面接用に青いネクタイを選んだ）
+- Can you pick out your sister in this photo?（この写真の中からお姉さんを見つけられますか）
+
+pick out には、曲の音を一つずつたどって弾く、という使い方もあります。
+
+### どちらを使うか
+
+候補がいくつもある中から**どれかを決める・見つける**なら pick out です。すでに相手や物が決まっていて、**手に取る、車で迎える、店で受け取る**なら pick up を使います。どちらも目的語を間に置けて、代名詞は必ず間に入ります（pick it up, pick it out）。
+
+### 間違えやすい形
+
+⚠️ \`I have to pick out my son from school at three.\`（誤）。学校へ子どもを迎えに行くのは **pick up** my son です。pick out だと大勢の中から見分ける話になってしまいます。
+
+⚠️ \`This book is heavy. Please pick up it carefully.\`（誤）。代名詞は間に入れて **pick it up** とします。
+
+🎯 覚え方：**迎えに行く・拾うは up、並んだ中から抜き出すのは out**。`,keyPoints:[`pick up＝持ち上げる、迎えに行く・受け取る、自然に身につける`,`pick out＝複数の中から選ぶ、見分ける`,`pick up は目的語なしで「上向く」の意味もある`,`代名詞は間に置く（pick it up / pick it out）`],quiz:[{id:`q-pickup-1`,question:`空所に入る適切な語はどれですか。「I'll pick you ( ) at the airport.」（空港へ迎えに行きます）`,options:[`up`,`out`,`on`,`at`],correctAnswer:0,explanation:`車などで迎えに行くのは pick up です。`},{id:`q-pickup-2`,question:`空所に入る適切な語はどれですか。「She picked ( ) the ripest tomato from the basket.」（かごの中からいちばん熟したトマトを選び出した）`,options:[`on`,`back`,`in`,`out`],correctAnswer:3,explanation:`複数の中から一つを選ぶのは pick out です。`},{id:`q-pickup-3`,question:`「He picked up a few French phrases during the trip.」の picked up の意味はどれですか。`,options:[`書き留めた`,`選んで捨てた`,`教え込んだ`,`自然に覚えた`],correctAnswer:3,explanation:`勉強として習うのではなく、触れるうちに身につけるのが pick up です。`},{id:`q-pickup-4`,question:`代名詞 it を使った形として正しいものはどれですか。`,options:[`Pick up it.`,`Up pick it.`,`Pick it up.`,`Pick up to it.`],correctAnswer:2,explanation:`代名詞の目的語は pick と up の間に置きます。`},{id:`q-pickup-5`,question:`空所に入る適切な語はどれですか。「Business has started to pick ( ) again.」（景気がまた上向き始めた）`,options:[`out`,`at`,`up`,`off`],correctAnswer:2,explanation:`目的語のない pick up は「上向く、回復する」です。`}]},{id:`pick-on-pick-at`,title:`pick on と pick at`,chapter:5,hubId:`pick`,description:`pick on は「特定の人を繰り返し不当にいじめる・からかう」、pick at は「食べ物を少しだけつつく」「細かい欠点をしつこく責める」。on と at の一文字で相手が変わります。`,content:`## 人を標的にするのか、少しずつつつくのか
+
+| 熟語 | 主な意味 | 目的語 |
+| --- | --- | --- |
+| pick **on** | 不当にいじめる、からかう、目の敵にする | 人 |
+| pick **at** | 食欲なくつつく／細かい欠点を責める | 食べ物など／欠点・相手 |
+
+### pick on の例
+
+- Stop picking on your little brother.（弟をいじめるのはやめなさい）
+- He felt the coach was picking on him.（コーチが自分ばかり目の敵にしていると彼は感じた）
+- New students sometimes get picked on.（新入生はいじめの標的になることがある）
+
+同じ相手を**選んで**責める、という不公平さが pick on の中心です。
+
+### pick at の例
+
+- She only picked at her lunch.（彼女は昼食を少しつついただけだった）
+- He kept picking at every tiny mistake I made.（彼は私の小さなミスをいちいち責め続けた）
+
+1つ目は、気が進まずにほんの少しだけ食べる様子です。2つ目の「あら探し」の意味は Merriam-Webster に載っている使い方です。
+
+### どちらを使うか
+
+「あの子はいつもいじめられている」のように**人が標的**なら pick on です。**皿の上の料理**が目的語なら pick at を使います。どちらも目的語は on や at の後ろに置きます（pick on him, pick at it）。
+
+### 間違えやすい形
+
+⚠️ \`The older boys picked him on.\`（誤）。目的語を間に入れず **picked on him** とします。
+
+⚠️ \`I wasn't hungry, so I just picked on my dinner.\`（誤）。食欲がなくて少しつついただけなら **picked at** my dinner です。
+
+🎯 覚え方：**on は人にのしかかる、at は一点をつつく**。`,keyPoints:[`pick on＝特定の人を不当にいじめる・からかう`,`pick at＝食べ物を少しだけつつく`,`pick at には細かい欠点をしつこく責める意味もある`,`目的語は on / at の後ろに置く`],quiz:[{id:`q-pickon-1`,question:`空所に入る適切な語はどれですか。「The bigger kids used to pick ( ) him because he was quiet.」（おとなしいのでよくいじめられた）`,options:[`up`,`on`,`out`,`over`],correctAnswer:1,explanation:`特定の人を繰り返しいじめるのは pick on です。`},{id:`q-pickon-2`,question:`空所に入る適切な語はどれですか。「Feeling sick, she just picked ( ) her food.」（気分が悪くて料理を少しつついただけだった）`,options:[`at`,`out`,`up`,`off`],correctAnswer:0,explanation:`食欲なく少しだけ食べるのは pick at です。`},{id:`q-pickon-3`,question:`「いじめないで」を表す正しい文はどれですか。`,options:[`Stop picking on me.`,`Stop picking me on.`,`Stop picking me at.`,`Stop picking up on me.`],correctAnswer:0,explanation:`pick on は on の後ろに人を置きます。`},{id:`q-pickon-4`,question:`「He picked at his rice.」の意味として最も近いものはどれですか。`,options:[`ご飯を一気に食べた`,`ご飯を選んで買った`,`ご飯をよそった`,`ご飯を少しずつつついた`],correctAnswer:3,explanation:`pick at は気の進まない様子で少しだけ食べることです。`},{id:`q-pickon-5`,question:`pick on の目的語として最も自然なものはどれですか。`,options:[`a sandwich`,`a new language`,`a ringing phone`,`a weaker classmate`],correctAnswer:3,explanation:`pick on は人を標的にする熟語です。`}]},{id:`pick-off-pick-over`,title:`pick off と pick over`,chapter:5,hubId:`pick`,description:`pick off は「一つずつねらって撃つ・取る」、pick over は「選り分けるために一通りよく調べる」。狙い落とすのか、吟味するのかの違いです。`,content:`## 一つずつ仕留めるのか、全体を吟味するのか
+
+| 熟語 | 主な意味 | 結果 |
+| --- | --- | --- |
+| pick **off** | ねらいを定めて一つずつ撃つ | 対象が一つずつ減る |
+| pick **over** | 良い物を選ぶ、不要な物を除くためによく調べる | 全体が手で調べられる |
+
+### pick off の例
+
+- The sniper picked off the guards one by one.（狙撃手は見張りを一人ずつ撃ち倒した）
+- A hawk was picking off the smaller birds.（タカが小さい鳥を一羽ずつ仕留めていた）
+
+スポーツでは相手のパスを奪う意味にもなります。また、集団の中からいちばん良いものを持っていく、という使い方もあります（主にイギリス英語）。
+
+### pick over の例
+
+- She picked over the strawberries and kept the best ones.（彼女はイチゴを選り分けて良いものを残した）
+- By noon the sale racks had been picked over.（昼にはセールの棚は良い品があらかた持ち去られていた）
+
+2つ目のように受け身の picked over は「もうさんざん調べられて、良い物が残っていない」という含みで使えます。
+
+### どちらを使うか
+
+**ねらって一つずつ倒す・奪う**なら pick off、**どれが良いかを手に取って調べる**なら pick over です。pick off は目的語を間に置く形（picked them off）もあります。
+
+### 間違えやすい形
+
+⚠️ \`I picked off the beans and threw away the bad ones.\`（誤）。豆を選り分けて悪い物を捨てたなら **picked over** the beans です。
+
+⚠️ \`The hunter picked over the ducks one by one with his rifle.\`（誤）。一羽ずつ撃ったなら **picked off** です。
+
+🎯 覚え方：**off は一つずつ外れていく、over は全体の上をひと通り見る**。`,keyPoints:[`pick off＝ねらいを定めて一つずつ撃つ・仕留める`,`pick over＝選り分けるためによく調べる`,`be picked over は「良い物がもう残っていない」という含みになる`,`撃つ話なら off、吟味の話なら over`],quiz:[{id:`q-pickoff-1`,question:`空所に入る適切な語はどれですか。「Snipers were picking ( ) the soldiers one by one.」（兵士を一人ずつ狙撃していた）`,options:[`over`,`up`,`off`,`on`],correctAnswer:2,explanation:`ねらって一人ずつ撃つのは pick off です。`},{id:`q-pickoff-2`,question:`空所に入る適切な語はどれですか。「He picked ( ) the apples, removing the bruised ones.」（傷んだリンゴを除きながら選り分けた）`,options:[`off`,`over`,`on`,`at`],correctAnswer:1,explanation:`選り分けるためによく調べるのは pick over です。`},{id:`q-pickoff-3`,question:`「The bargains had been picked over.」の意味として最も近いものはどれですか。`,options:[`掘り出し物は一つずつ撃ち落とされた`,`掘り出し物はもう他の客に調べ尽くされていた`,`掘り出し物はこれから並べられる`,`掘り出し物はすべて値上げされた`],correctAnswer:1,explanation:`picked over は選り尽くされた状態を表します。`},{id:`q-pickoff-4`,question:`空所に入る適切な語はどれですか。「The cat picked ( ) the mice one after another.」（ネズミを次々に仕留めた）`,options:[`off`,`over`,`through`,`out`],correctAnswer:0,explanation:`一匹ずつ仕留めるのは pick off です。`},{id:`q-pickoff-5`,question:`pick over の目的語として最も自然なものはどれですか。`,options:[`a pile of secondhand clothes`,`a phone call`,`a new accent`,`a shy classmate`],correctAnswer:0,explanation:`pick over はまとまった物を手に取って吟味するときに使います。`}]},{id:`pick-apart-pick-through`,title:`pick apart と pick through`,chapter:5,hubId:`pick`,description:`pick apart は「細かい点まで手厳しく批判する」、pick through は「まとまった物の中をあさって必要な物だけ取る」。批判か、探し物かの違いです。`,content:`## ばらばらに批判するのか、中をかき分けて探すのか
+
+| 熟語 | 主な意味 | 典型的な目的語 |
+| --- | --- | --- |
+| pick **apart** | 欠点を一つ一つ挙げて手厳しく批判する | a plan, an argument, a performance |
+| pick **through** | 中を一つ一つ見て必要な物を取る | rubbish, a pile, the leftovers |
+
+### pick apart の例
+
+- The judges picked her presentation apart.（審査員は彼女の発表をこと細かにけなした）
+- It's easy to pick apart someone else's plan.（他人の計画にけちをつけるのは簡単だ）
+
+ふつうは不親切なほど細かい批判を指します。目的語は間にも後ろにも置かれます。
+
+### pick through の例
+
+- I had to pick through the trash to find the receipt.（レシートを探すためにごみをあさるはめになった）
+- Rescuers picked through the rubble.（救助隊はがれきを一つ一つ調べた）
+
+pick through は through の後ろに調べる対象を置きます。
+
+### どちらを使うか
+
+目的語が**意見・作品・演技**で、言いたいのが**批判**なら pick apart です。目的語が**物の山**で、言いたいのが**探す・選び取る**なら pick through です。なお Cambridge に pick through はありますが pick apart の見出しは見当たらず、pick apart の意味は Merriam-Webster で確認できます。
+
+### 間違えやすい形
+
+⚠️ \`The critics picked through his acting and said it was terrible.\`（誤）。演技を手厳しくけなしたのなら **picked his acting apart** です。
+
+⚠️ \`She picked apart the box of old letters to find one photo.\`（誤）。箱の中を探して1枚の写真を取り出すなら **picked through** the box です。
+
+🎯 覚え方：**apart は相手をばらばらにする批判、through は中をくぐって探す**。`,keyPoints:[`pick apart＝細かい欠点を挙げて手厳しく批判する`,`pick through＝中を一つ一つ見て必要な物を取る`,`批判なら apart、探し物なら through`,`pick apart は目的語を間に置く形もある`],quiz:[{id:`q-pickapart-1`,question:`空所に入る適切な語はどれですか。「The lawyer picked the witness's story ( ).」（弁護士は証人の話の穴を細かく突いた）`,options:[`through`,`up`,`out`,`apart`],correctAnswer:3,explanation:`細かく批判して崩すのは pick apart です。`},{id:`q-pickapart-2`,question:`空所に入る適切な語はどれですか。「We picked ( ) the pile of donations looking for warm coats.」（寄付品の山をあさって暖かいコートを探した）`,options:[`apart`,`on`,`through`,`up`],correctAnswer:2,explanation:`中を一つ一つ見て探すのは pick through です。`},{id:`q-pickapart-3`,question:`「Reviewers picked the movie apart.」の意味として最も近いものはどれですか。`,options:[`評者は映画を場面ごとに編集した`,`評者は映画を推薦作に選んだ`,`評者は映画を細かくけなした`,`評者は映画を何度も見返した`],correctAnswer:2,explanation:`pick apart は手厳しい批判を表します。`},{id:`q-pickapart-4`,question:`空所に入る適切な語はどれですか。「The birds were picking ( ) the garbage for food.」（鳥がえさを求めてごみをあさっていた）`,options:[`apart`,`through`,`off`,`on`],correctAnswer:1,explanation:`ごみの中をあさるのは pick through です。`},{id:`q-pickapart-5`,question:`pick apart の目的語として最も自然なものはどれですか。`,options:[`a heavy suitcase`,`his argument`,`a taxi`,`a foreign language`],correctAnswer:1,explanation:`pick apart は議論や作品などを批判するときに使います。`}]},{id:`talk-into-talk-out-of`,title:`talk into と talk out of`,chapter:5,hubId:`talk`,description:`talk 人 into は「説得して〜させる」、talk 人 out of は「説得して〜をやめさせる」。説得の向きが正反対で、どちらも人を talk の直後に置きます。`,content:`## 説得して、させるのか、やめさせるのか
+
+| 形 | 意味 | 説得の結果 |
+| --- | --- | --- |
+| talk 人 **into** 名詞／-ing | 〜するよう説き伏せる | 相手は**する**気になる |
+| talk 人 **out of** 名詞／-ing | 〜しないよう説き伏せる | 相手は**やめる** |
+
+### talk into の例
+
+- My friends talked me into joining the choir.（友人たちに説き伏せられて合唱団に入った）
+- I didn't want a dog, but the kids talked me into it.（犬を飼う気はなかったが、子どもたちに押し切られた）
+
+### talk out of の例
+
+- We talked him out of quitting his job.（私たちは彼を説得して退職を思いとどまらせた）
+- She was going to walk home alone, but I talked her out of it.（彼女は一人で歩いて帰るつもりだったが、私が説得してやめさせた）
+
+### 形のポイント
+
+説得される**人**は talk のすぐ後ろに置きます。into や out of の後ろに動作が来るときは **-ing 形**です。to 不定詞は使いません。
+
+### どちらを使うか
+
+結果として相手が行動するなら into、行動を取りやめるなら out of です。persuade 人 to do、persuade 人 not to do に言い換えられます。
+
+### 間違えやすい形
+
+⚠️ \`He talked me into to buy the car.\`（誤）。into の後ろは **buying** です。
+
+⚠️ \`I talked into my father to lend me the money.\`（誤）。人は talk の直後に置き、**talked my father into lending** me the money とします。
+
+🎯 覚え方：**into は行動の中へ押し入れる、out of は行動の外へ引き出す**。`,keyPoints:[`talk 人 into -ing＝説得して〜させる`,`talk 人 out of -ing＝説得して〜をやめさせる`,`説得される人は talk の直後に置く`,`into / out of の後ろは名詞か -ing 形`],quiz:[{id:`q-talkinto-1`,question:`空所に入る適切な語はどれですか。「She talked her parents ( ) letting her study abroad.」（両親を説得して留学を認めさせた）`,options:[`into`,`out of`,`over`,`up to`],correctAnswer:0,explanation:`説得してさせるのは talk into です。`},{id:`q-talkinto-2`,question:`空所に入る適切な語はどれですか。「I tried to talk him ( ) driving in the snow.」（雪の中を運転するのをやめるよう説得した）`,options:[`into`,`over`,`up`,`out of`],correctAnswer:3,explanation:`説得してやめさせるのは talk out of です。`},{id:`q-talkinto-3`,question:`正しい文はどれですか。`,options:[`He talked me into to go with him.`,`He talked into me going with him.`,`He talked me into go with him.`,`He talked me into going with him.`],correctAnswer:3,explanation:`人は talk の直後、into の後ろは -ing 形です。`},{id:`q-talkinto-4`,question:`「They talked her out of it.」の結果として正しいものはどれですか。`,options:[`彼女はそれを始めた`,`彼女はそれを自慢した`,`彼女はそれをやめた`,`彼女はそれを人に勧めた`],correctAnswer:2,explanation:`out of は行動を思いとどまらせる向きです。`},{id:`q-talkinto-5`,question:`「persuade him not to sell the house」に最も近いものはどれですか。`,options:[`talk him into selling the house`,`talk him through selling the house`,`talk him out of selling the house`,`talk the house up to him`],correctAnswer:2,explanation:`not to do に当たるのは talk out of -ing です。`}]},{id:`talk-over-talk-through`,title:`talk over と talk through`,chapter:5,hubId:`talk`,description:`talk over は「判断の前に人と相談する」、talk 人 through は「手順を順に説明して導く」。talk something through は細部まで話し合う意味で、over と重なります。`,content:`## 相談するのか、順を追って案内するのか
+
+| 形 | 意味 |
+| --- | --- |
+| talk 事 **over** (with 人) | 意見や助言を求めて相談する |
+| talk 人 **through** 事 | 手順や内容を順に説明して理解させる |
+| talk 事 **through** | 細部まで残らず話し合う |
+
+### talk over の例
+
+- I want to talk it over with my family before I decide.（決める前に家族と相談したい）
+- Let's talk the offer over at lunch.（その申し出は昼食のときに相談しよう）
+
+### talk through の例
+
+- The nurse talked me through the whole procedure.（看護師は処置の流れを順に説明してくれた）
+- He talked me through setting up the printer on the phone.（彼は電話でプリンターの設定を一つずつ指示してくれた）
+- We need to talk this problem through.（この問題はとことん話し合う必要がある）
+
+### どちらを使うか
+
+いちばんはっきり分かれるのは**人が目的語**になる場合です。「やり方を順に教える」は talk 人 through で、talk over にはこの使い方がありません。一方、**事柄が目的語**の talk over と talk through はどちらも「話し合う」に使え、through のほうは「細かい点まで全部」という含みがあります。
+
+### 間違えやすい形
+
+⚠️ \`She talked me over the application form.\`（誤）。記入の仕方を順に教えてくれたのなら **talked me through** です。
+
+⚠️ \`I'll talk over it with my boss.\`（誤）。代名詞は間に入れて **talk it over** とします。
+
+🎯 覚え方：**over は机の上に置いて相談、through は最初から最後まで通して説明**。`,keyPoints:[`talk 事 over＝決める前に相談する`,`talk 人 through 事＝順を追って説明する`,`talk 事 through＝細部まで話し合う`,`代名詞は間に置く（talk it over）`],quiz:[{id:`q-talkover-1`,question:`空所に入る適切な語はどれですか。「The guide talked us ( ) the safety rules step by step.」（安全の決まりを順に説明してくれた）`,options:[`over`,`through`,`back`,`up`],correctAnswer:1,explanation:`人を目的語にして順に説明するのは talk through です。`},{id:`q-talkover-2`,question:`「相談してから決めます」に使う形として正しいものはどれですか。`,options:[`I will talk it over before deciding.`,`I will talk over it before deciding.`,`I will talk me over before deciding.`,`I will talk it back before deciding.`],correctAnswer:0,explanation:`代名詞 it は talk と over の間に置きます。`},{id:`q-talkover-3`,question:`「He talked me through the recipe.」の意味はどれですか。`,options:[`彼は料理の手順を順に教えてくれた`,`彼はレシピを作るのをやめさせた`,`彼はレシピをほめて宣伝した`,`彼はレシピの話題を避けた`],correctAnswer:0,explanation:`talk 人 through は手順の説明です。`},{id:`q-talkover-4`,question:`空所に入る適切な語はどれですか。「Can I talk something ( ) with you? I need your advice.」（助言がほしいので相談してもいい？）`,options:[`back`,`down`,`into`,`over`],correctAnswer:3,explanation:`意見や助言を求めて相談するのは talk over です。`},{id:`q-talkover-5`,question:`目的語に「人」を置いて「順を追って指導する」を表せるのはどれですか。`,options:[`talk over`,`talk back`,`talk up`,`talk through`],correctAnswer:3,explanation:`talk 人 through 事の形があります。`}]},{id:`talk-back-talk-down-to`,title:`talk back と talk down to`,chapter:5,hubId:`talk`,description:`talk back は「口答えする」、talk down to は「相手を見下した話し方をする」。下の立場からの反発か、上からの物言いかという違いがあります。`,content:`## 言い返すのか、見下して話すのか
+
+| 熟語 | 意味 | 相手を示す形 |
+| --- | --- | --- |
+| talk **back** | 失礼な口答えをする | talk back **to** 人 |
+| talk **down to** | 相手が劣っているかのように話す | talk down to 人 |
+
+### talk back の例
+
+- Don't talk back to your teacher.（先生に口答えしてはいけません）
+- He was scolded for talking back.（彼は口答えしたことで叱られた）
+
+talk back は目的語をとらずに使えます。相手を言うときは to を付けます。子どもが大人に言い返す場面でよく使われます。
+
+### talk down to の例
+
+- I hate it when people talk down to me.（人に見下した話し方をされるのは大嫌いだ）
+- The doctor explained it simply without talking down to us.（医師は見下すことなく、分かりやすく説明してくれた）
+
+talk down to は3語でひとまとまりで、相手は to の後ろに置きます。受け身の be talked down to も使えます。
+
+### どちらを使うか
+
+**注意した相手が失礼に言い返す**なら talk back、**話し手が相手を子ども扱いする**なら talk down to です。
+
+### 間違えやすい形
+
+⚠️ \`My son talked down to me when I told him to clean his room.\`（片づけを言いつけたら言い返した、の意味では不適切）。口答えは **talked back to me** です。talked down to だと、息子が親を見下した話し方をしたという意味になります。
+
+⚠️ \`Stop talking me down to.\`（誤）。**Stop talking down to me.** とします。
+
+🎯 覚え方：**back は言われたことを打ち返す、down は上から下へ話す**。`,keyPoints:[`talk back＝口答えする（相手は to で示す）`,`talk down to＝相手を見下した話し方をする`,`目下の反発は back、上からの物言いは down`,`talk down to は相手を to の後ろに置く`],quiz:[{id:`q-talkback-1`,question:`空所に入る適切な語はどれですか。「The boy was punished for talking ( ) to his mother.」（母親に口答えして叱られた）`,options:[`down`,`over`,`back`,`up`],correctAnswer:2,explanation:`口答えは talk back (to) です。`},{id:`q-talkback-2`,question:`空所に入る適切な語はどれですか。「He talks ( ) to the new staff as if they knew nothing.」（何も知らないかのように新人を見下して話す）`,options:[`back`,`down`,`over`,`up`],correctAnswer:1,explanation:`見下した話し方は talk down to です。`},{id:`q-talkback-3`,question:`「見下した言い方をしないで」の正しい形はどれですか。`,options:[`Don't talk me down to.`,`Don't talk down to me.`,`Don't talk down me to.`,`Don't talk to down me.`],correctAnswer:1,explanation:`talk down to はひとまとまりで、相手は後ろに置きます。`},{id:`q-talkback-4`,question:`「She talked back.」の意味として最も近いものはどれですか。`,options:[`彼女は口答えした`,`彼女は電話をかけ直した`,`彼女は話を元に戻した`,`彼女は相手を見下した`],correctAnswer:0,explanation:`talk back は失礼な言い返しです。`},{id:`q-talkback-5`,question:`talk down to が使われる場面として最も合うものはどれですか。`,options:[`大人の客に子どもを諭すような口調で説明する`,`叱られた子どもが言い返す`,`友人と旅行の計画を相談する`,`新製品を熱心に宣伝する`],correctAnswer:0,explanation:`相手を劣っているように扱う話し方です。`}]},{id:`talk-around-talk-up`,title:`talk around と talk up`,chapter:5,hubId:`talk`,description:`talk around は「核心を避けて遠回しに話す」、talk up は「よさを熱心に語って売り込む」。話題をぼかすのか、持ち上げるのかの違いです。`,content:`## 話題を避けるのか、持ち上げるのか
+
+| 熟語 | 意味 | 話し手の態度 |
+| --- | --- | --- |
+| talk **around** 話題 | 言いにくい点を避けて話す | はっきり言わない |
+| talk **up** 事・人 | 長所を熱心に語る、売り込む | 積極的にほめる |
+
+### talk around の例
+
+- We talked around the money problem for an hour.（お金の問題の周りを1時間ぐるぐる話すだけで、核心には触れなかった）
+- Stop talking around it and tell me what happened.（遠回しにしないで、何があったのか話して）
+
+イギリス英語では talk round とも言います。なお talk 人 around の形には「反対していた人を説得して考えを変えさせる」という別の意味があります（We talked her around in the end. 最後には彼女を説き伏せた）。
+
+### talk up の例
+
+- The company is talking up its new phone.（会社は新しい電話を盛んに宣伝している）
+- He talked up his friend's skills to the manager.（彼は上司に友人の腕前を売り込んだ）
+
+実際以上によく聞こえるように言う、という含みになることもあります。
+
+### どちらを使うか
+
+**言うべきことを言わずに回り道する**なら talk around、**良い点を前に出して関心を高める**なら talk up です。talk around は後ろに来るのが話題か人かで意味が変わる点に注意してください。
+
+### 間違えやすい形
+
+⚠️ \`The salesman talked around the car to make us want it.\`（誤）。欲しくなるように車をほめたのなら **talked up** the car です。talked around the car だと車の話題を避けたことになります。
+
+⚠️ \`She talked up the question and never gave a direct answer.\`（誤）。直接の答えを避けたのなら **talked around** the question です。
+
+🎯 覚え方：**around は周りを回って中心に触れない、up は評価を上げる**。`,keyPoints:[`talk around 話題＝核心を避けて話す（英では talk round とも）`,`talk up＝よさを熱心に語る、売り込む`,`talk 人 around は「説得して考えを変えさせる」`,`避けるなら around、持ち上げるなら up`],quiz:[{id:`q-talkaround-1`,question:`空所に入る適切な語はどれですか。「The manager kept talking ( ) the issue of pay cuts.」（減給の話を避けて遠回しに話し続けた）`,options:[`up`,`back`,`into`,`around`],correctAnswer:3,explanation:`話題の核心を避けるのは talk around です。`},{id:`q-talkaround-2`,question:`空所に入る適切な語はどれですか。「The team is talking ( ) their young striker before the game.」（試合前に若いフォワードを盛んに持ち上げている）`,options:[`around`,`back`,`up`,`out`],correctAnswer:2,explanation:`良い点を熱心に語るのは talk up です。`},{id:`q-talkaround-3`,question:`「He didn't agree at first, but we talked him around.」の意味はどれですか。`,options:[`彼についての話を避けた`,`彼をほめて売り込んだ`,`初めは反対した彼を説得して考えを変えさせた`,`彼に口答えした`],correctAnswer:2,explanation:`talk 人 around は説得の意味です。`},{id:`q-talkaround-4`,question:`空所に入る適切な語はどれですか。「Please answer me directly. Don't just talk ( ) it.」（はぐらかさないで直接答えて）`,options:[`up`,`around`,`over`,`back`],correctAnswer:1,explanation:`はぐらかすのは talk around です。`},{id:`q-talkaround-5`,question:`talk up の意味に最も近いものはどれですか。`,options:[`avoid`,`promote`,`discourage`,`interrupt`],correctAnswer:1,explanation:`talk up はよさを語って後押しすることです。`}]}],c={1:`スペルが似ている語`,2:`意味が近く使い分けが難しい語`,3:`品詞・派生でまぎらわしい語`,4:`発音が似ている語`,5:`熟語・句動詞でまぎらわしいもの`},l={audience:`大学受験・TOEIC・英検の学習者、英語を学び直す社会人`,approach:`一対一の和訳暗記ではなく、意味の核と使い分けを比較表とミニ問題で身につける`},u=[{id:`take`,verb:`take`,title:`take は前置詞でどう意味が変わる？`,description:`take の中心イメージ「手を伸ばして自分の側に取り込む」が、続く前置詞・副詞でどう枝分かれするかをまとめたハブページ。`,content:`## take の中心イメージ
 
 take は「（手を伸ばして）つかむ・取る」が核となる意味です。そこから「何かを自分の領域・内側に取り込む」という比喩が幅広く枝分かれし、続く前置詞・副詞が「何を」「どこから」「どんな向きで」取り込むかを決めます。
 
@@ -13275,5 +13523,31 @@ step は「（足を踏み出して）一歩進む」が核となる意味です
 | step aside | aside（本流の脇へ身を引く） | 脇へよける・地位を他人に譲って退く |
 | step out | out（その場を一時的に離れる） | 少しの間その場を離れる |
 
-step down は「役職という一段高い場所から段差を下りる」イメージで辞任・退任を表し、step in は「現場の内側へ足を踏み入れる」イメージから困難な状況への介入・仲裁を表します。step up は「一段高い場所へ自ら踏み出す」イメージから責任や量を引き受けることを、step back は「一歩後ろに下がって距離を置く」イメージから、感情的にならず冷静に状況を見つめ直すことを表します。step aside は「本流の脇へ身を引いて他人に道を譲る」イメージで地位の譲渡を表し、step out は「自分がその場を一時的に離れる」イメージで短時間の離席を表します。`,previewPairs:[`step down vs step in（辞任する／介入する・仲裁する）`,`step up vs step back（引き受ける・増やす／一歩引いて冷静になる）`,`step aside vs step out（地位を譲る／少し席を外す）`]}];function d(e){let t=[],n=0,r,i=/\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`/g;for(;(r=i.exec(e))!==null;)r.index>n&&t.push({t:`text`,v:e.slice(n,r.index)}),r[1]!==void 0&&r[2]!==void 0?t.push({t:`link`,label:r[1],url:r[2]}):r[3]===void 0?r[4]!==void 0&&t.push({t:`code`,v:r[4]}):t.push({t:`bold`,children:d(r[3])}),n=r.index+r[0].length;return n<e.length&&t.push({t:`text`,v:e.slice(n)}),t}var f=i();function p({questions:e}){let[t,n]=(0,a.useState)(0),[r,i]=(0,a.useState)(null),[o,s]=(0,a.useState)(!1),[c,l]=(0,a.useState)(0),[u,d]=(0,a.useState)(!1),p=e[t],m=t===e.length-1,h=e=>{o||(i(e),s(!0),e===p.correctAnswer&&l(e=>e+1))},g=()=>{if(m){d(!0);return}n(e=>e+1),i(null),s(!1)},_=()=>{n(0),i(null),s(!1),l(0),d(!1)};if(u){let t=Math.round(c/e.length*100),n=t>=80?`よくできました。この区別はばっちりです。`:t>=50?`あと少し。間違えた問題の解説を読み返しましょう。`:`もう一度、上の比較表と例文を見てから挑戦しましょう。`;return(0,f.jsxs)(`div`,{className:`quiz quiz-result`,children:[(0,f.jsxs)(`p`,{className:`quiz-score`,children:[e.length,`問中 `,(0,f.jsx)(`strong`,{children:c}),`問正解（`,t,`%）`]}),(0,f.jsx)(`p`,{className:`quiz-msg`,children:n}),(0,f.jsx)(`button`,{className:`btn`,onClick:_,children:`もう一度`})]})}return(0,f.jsxs)(`div`,{className:`quiz`,children:[(0,f.jsx)(`div`,{className:`quiz-head`,children:(0,f.jsxs)(`span`,{className:`quiz-count`,children:[`第 `,t+1,` / `,e.length,` 問`]})}),(0,f.jsx)(`p`,{className:`quiz-q`,children:p.question}),(0,f.jsx)(`ul`,{className:`quiz-options`,children:p.options.map((e,t)=>{let n=`quiz-option`;return o&&(t===p.correctAnswer?n+=` is-correct`:t===r&&(n+=` is-wrong`)),(0,f.jsx)(`li`,{children:(0,f.jsxs)(`button`,{className:n,onClick:()=>h(t),disabled:o,children:[(0,f.jsx)(`span`,{className:`quiz-mark`,"aria-hidden":`true`,children:o&&t===p.correctAnswer?`○`:o&&t===r?`×`:``}),(0,f.jsx)(`span`,{children:e})]})},t)})}),o&&(0,f.jsxs)(`div`,{className:`quiz-explain`,children:[(0,f.jsx)(`p`,{className:r===p.correctAnswer?`quiz-verdict ok`:`quiz-verdict ng`,children:r===p.correctAnswer?`正解`:`不正解`}),(0,f.jsx)(`p`,{children:p.explanation}),(0,f.jsx)(`button`,{className:`btn`,onClick:g,children:m?`結果を見る`:`次の問題へ`})]})]})}var m=`/eng-confusables`,h=e=>`${e}-phrasal-verbs`;function g(e){let t=e;if(t.startsWith(m)&&(t=t.slice(16)),t=t.replace(/^\/+|\/+$/g,``),t===``)return{view:`home`};if(t===`about`)return{view:`about`};if(t===`privacy`)return{view:`privacy`};let n=u.find(e=>h(e.verb)===t);if(n)return{view:`hub`,id:n.id};let r=s.find(e=>e.id===t);return r?{view:`pair`,id:r.id}:{view:`home`}}function _(e){switch(e.view){case`home`:return`${m}/`;case`pair`:return`${m}/${e.id}/`;case`hub`:{let t=u.find(t=>t.id===e.id);return`${m}/${t?h(t.verb):e.id}/`}default:return`${m}/${e.view}/`}}function v(e,t){return e.map((e,n)=>{let r=`${t}-${n}`;switch(e.t){case`text`:return(0,f.jsx)(`span`,{children:e.v},r);case`bold`:return(0,f.jsx)(`strong`,{children:v(e.children,r)},r);case`code`:return(0,f.jsx)(`code`,{children:e.v},r);case`link`:return/^https?:\/\//.test(e.url)?(0,f.jsx)(`a`,{href:e.url,target:`_blank`,rel:`noopener noreferrer`,children:e.label},r):(0,f.jsx)(`a`,{href:e.url,children:e.label},r)}})}var y=(e,t)=>v(d(e),t),b={"💡":{label:`コツ`,cls:`callout-tip`},"🎯":{label:`覚え方のポイント`,cls:`callout-exam`},"⚠️":{label:`注意`,cls:`callout-warn`},"📖":{label:`発展`,cls:`callout-read`}};function x(e){let t=e.split(`
+step down は「役職という一段高い場所から段差を下りる」イメージで辞任・退任を表し、step in は「現場の内側へ足を踏み入れる」イメージから困難な状況への介入・仲裁を表します。step up は「一段高い場所へ自ら踏み出す」イメージから責任や量を引き受けることを、step back は「一歩後ろに下がって距離を置く」イメージから、感情的にならず冷静に状況を見つめ直すことを表します。step aside は「本流の脇へ身を引いて他人に道を譲る」イメージで地位の譲渡を表し、step out は「自分がその場を一時的に離れる」イメージで短時間の離席を表します。`,previewPairs:[`step down vs step in（辞任する／介入する・仲裁する）`,`step up vs step back（引き受ける・増やす／一歩引いて冷静になる）`,`step aside vs step out（地位を譲る／少し席を外す）`]},{id:`pick`,verb:`pick`,title:`pick は前置詞・副詞でどう意味が変わる？`,description:`pick のあとに up・out・on・at などが付くと何が変わるか。拾う、選ぶ、いじめる、つつくといった意味をまとめたハブページ。`,content:`## pick は後ろの語で相手との向き合い方が変わる
+
+pick は単独では「選ぶ」「摘み取る」などの意味を持つ動詞です。後ろに副詞や前置詞が付くと、持ち上げる、見つけ出す、いじめる、あら探しをするなど、かなり離れた意味になります。一語ずつの足し算で推測せず、ひとまとまりで覚えるのが安全です。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| pick up | 持ち上げる、迎えに行く、自然に身につける、（景気などが）上向く |
+| pick out | 選び出す、見分ける |
+| pick on | （同じ人を）不当にいじめる |
+| pick at | （食べ物を）少しずつつつく、細かい欠点を責める |
+| pick off | 一つずつねらい撃つ |
+| pick over | 選り分けるためによく調べる |
+| pick apart | 細かく批判する |
+| pick through | まとまった物の中をあさって必要な物を取る |`,previewPairs:[`pick up と pick out`,`pick on と pick at`,`pick off と pick over`,`pick apart と pick through`]},{id:`talk`,verb:`talk`,title:`talk は前置詞・副詞でどう意味が変わる？`,description:`talk のあとに into・over・back・around などが付くと何が変わるか。説得、相談、口答え、話のそらし方をまとめたハブページ。`,content:`## talk は「話して相手や話題をどうするか」が後ろの語で決まる
+
+talk は「話す」です。後ろに付く語によって、話すことで相手を説得するのか、話題をじっくり検討するのか、相手を見下して話すのかが分かれます。人を目的語にする形と、話題を目的語にする形があるので、語順もいっしょに覚えてください。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| talk 人 into | 説得して〜させる |
+| talk 人 out of | 説得して〜をやめさせる |
+| talk over | （判断の前に）相談する |
+| talk through | 順を追って説明する、細部まで話し合う |
+| talk back | 口答えする |
+| talk down to | 見下した話し方をする |
+| talk around | 核心を避けて話す、説得して考えを変えさせる |
+| talk up | 熱心にほめて宣伝する |`,previewPairs:[`talk into と talk out of`,`talk over と talk through`,`talk back と talk down to`,`talk around と talk up`]}];function d(e){let t=[],n=0,r,i=/\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`/g;for(;(r=i.exec(e))!==null;)r.index>n&&t.push({t:`text`,v:e.slice(n,r.index)}),r[1]!==void 0&&r[2]!==void 0?t.push({t:`link`,label:r[1],url:r[2]}):r[3]===void 0?r[4]!==void 0&&t.push({t:`code`,v:r[4]}):t.push({t:`bold`,children:d(r[3])}),n=r.index+r[0].length;return n<e.length&&t.push({t:`text`,v:e.slice(n)}),t}var f=i();function p({questions:e}){let[t,n]=(0,a.useState)(0),[r,i]=(0,a.useState)(null),[o,s]=(0,a.useState)(!1),[c,l]=(0,a.useState)(0),[u,d]=(0,a.useState)(!1),p=e[t],m=t===e.length-1,h=e=>{o||(i(e),s(!0),e===p.correctAnswer&&l(e=>e+1))},g=()=>{if(m){d(!0);return}n(e=>e+1),i(null),s(!1)},_=()=>{n(0),i(null),s(!1),l(0),d(!1)};if(u){let t=Math.round(c/e.length*100),n=t>=80?`よくできました。この区別はばっちりです。`:t>=50?`あと少し。間違えた問題の解説を読み返しましょう。`:`もう一度、上の比較表と例文を見てから挑戦しましょう。`;return(0,f.jsxs)(`div`,{className:`quiz quiz-result`,children:[(0,f.jsxs)(`p`,{className:`quiz-score`,children:[e.length,`問中 `,(0,f.jsx)(`strong`,{children:c}),`問正解（`,t,`%）`]}),(0,f.jsx)(`p`,{className:`quiz-msg`,children:n}),(0,f.jsx)(`button`,{className:`btn`,onClick:_,children:`もう一度`})]})}return(0,f.jsxs)(`div`,{className:`quiz`,children:[(0,f.jsx)(`div`,{className:`quiz-head`,children:(0,f.jsxs)(`span`,{className:`quiz-count`,children:[`第 `,t+1,` / `,e.length,` 問`]})}),(0,f.jsx)(`p`,{className:`quiz-q`,children:p.question}),(0,f.jsx)(`ul`,{className:`quiz-options`,children:p.options.map((e,t)=>{let n=`quiz-option`;return o&&(t===p.correctAnswer?n+=` is-correct`:t===r&&(n+=` is-wrong`)),(0,f.jsx)(`li`,{children:(0,f.jsxs)(`button`,{className:n,onClick:()=>h(t),disabled:o,children:[(0,f.jsx)(`span`,{className:`quiz-mark`,"aria-hidden":`true`,children:o&&t===p.correctAnswer?`○`:o&&t===r?`×`:``}),(0,f.jsx)(`span`,{children:e})]})},t)})}),o&&(0,f.jsxs)(`div`,{className:`quiz-explain`,children:[(0,f.jsx)(`p`,{className:r===p.correctAnswer?`quiz-verdict ok`:`quiz-verdict ng`,children:r===p.correctAnswer?`正解`:`不正解`}),(0,f.jsx)(`p`,{children:p.explanation}),(0,f.jsx)(`button`,{className:`btn`,onClick:g,children:m?`結果を見る`:`次の問題へ`})]})]})}var m=`/eng-confusables`,h=e=>`${e}-phrasal-verbs`;function g(e){let t=e;if(t.startsWith(m)&&(t=t.slice(16)),t=t.replace(/^\/+|\/+$/g,``),t===``)return{view:`home`};if(t===`about`)return{view:`about`};if(t===`privacy`)return{view:`privacy`};let n=u.find(e=>h(e.verb)===t);if(n)return{view:`hub`,id:n.id};let r=s.find(e=>e.id===t);return r?{view:`pair`,id:r.id}:{view:`home`}}function _(e){switch(e.view){case`home`:return`${m}/`;case`pair`:return`${m}/${e.id}/`;case`hub`:{let t=u.find(t=>t.id===e.id);return`${m}/${t?h(t.verb):e.id}/`}default:return`${m}/${e.view}/`}}function v(e,t){return e.map((e,n)=>{let r=`${t}-${n}`;switch(e.t){case`text`:return(0,f.jsx)(`span`,{children:e.v},r);case`bold`:return(0,f.jsx)(`strong`,{children:v(e.children,r)},r);case`code`:return(0,f.jsx)(`code`,{children:e.v},r);case`link`:return/^https?:\/\//.test(e.url)?(0,f.jsx)(`a`,{href:e.url,target:`_blank`,rel:`noopener noreferrer`,children:e.label},r):(0,f.jsx)(`a`,{href:e.url,children:e.label},r)}})}var y=(e,t)=>v(d(e),t),b={"💡":{label:`コツ`,cls:`callout-tip`},"🎯":{label:`覚え方のポイント`,cls:`callout-exam`},"⚠️":{label:`注意`,cls:`callout-warn`},"📖":{label:`発展`,cls:`callout-read`}};function x(e){let t=e.split(`
 `),n=[],r=0,i=0;for(;r<t.length;){let e=t[r].trim();if(e===``){r++;continue}if(/^---+$/.test(e)){n.push((0,f.jsx)(`hr`,{},i++)),r++;continue}if(e.startsWith(`### `)){n.push((0,f.jsx)(`h3`,{children:y(e.slice(4),`h${i}`)},i++)),r++;continue}if(e.startsWith(`## `)){n.push((0,f.jsx)(`h2`,{children:y(e.slice(3),`h${i}`)},i++)),r++;continue}let a=Object.keys(b).find(t=>e.startsWith(t));if(a){let{label:t,cls:o}=b[a];n.push((0,f.jsxs)(`div`,{className:`callout ${o}`,children:[(0,f.jsx)(`span`,{className:`callout-label`,children:t}),(0,f.jsx)(`p`,{children:y(e.slice(a.length).trim(),`c${i}`)})]},i++)),r++;continue}if(e.startsWith(`|`)){let e=[];for(;r<t.length&&t[r].trim().startsWith(`|`);)e.push(t[r].trim()),r++;let a=e.map(e=>e.replace(/^\||\|$/g,``).split(`|`).map(e=>e.trim())).filter(e=>!e.every(e=>/^:?-+:?$/.test(e)||e===``));if(a.length){let[e,...t]=a;n.push((0,f.jsx)(`div`,{className:`table-wrap`,children:(0,f.jsxs)(`table`,{children:[(0,f.jsx)(`thead`,{children:(0,f.jsx)(`tr`,{children:e.map((e,t)=>(0,f.jsx)(`th`,{children:y(e,`th${i}-${t}`)},t))})}),(0,f.jsx)(`tbody`,{children:t.map((e,t)=>(0,f.jsx)(`tr`,{children:e.map((e,n)=>(0,f.jsx)(`td`,{children:y(e,`td${i}-${t}-${n}`)},n))},t))})]})},i++))}continue}if(/^\d+\.\s/.test(e)){let e=[];for(;r<t.length&&/^\d+\.\s/.test(t[r].trim());)e.push(t[r].trim().replace(/^\d+\.\s/,``)),r++;n.push((0,f.jsx)(`ol`,{children:e.map((e,t)=>(0,f.jsx)(`li`,{children:y(e,`ol${i}-${t}`)},t))},i++));continue}if(/^[-*]\s/.test(e)){let e=[];for(;r<t.length&&/^[-*]\s/.test(t[r].trim());)e.push(t[r].trim().replace(/^[-*]\s/,``)),r++;n.push((0,f.jsx)(`ul`,{children:e.map((e,t)=>(0,f.jsx)(`li`,{children:y(e,`ul${i}-${t}`)},t))},i++));continue}n.push((0,f.jsx)(`p`,{children:y(e,`p${i}`)},i++)),r++}return n}var S=e=>`${e.id} ${e.title} ${e.description}`.toLowerCase();function C(){let[e,t]=(0,a.useState)(()=>g(window.location.pathname)),[n,r]=(0,a.useState)(!1),i=(0,a.useCallback)(e=>{window.history.pushState({},``,_(e)),t(e),r(!1),window.scrollTo(0,0)},[]);return(0,a.useEffect)(()=>{let e=()=>t(g(window.location.pathname));return window.addEventListener(`popstate`,e),()=>window.removeEventListener(`popstate`,e)},[]),(0,f.jsxs)(`div`,{className:`app`,children:[(0,f.jsx)(w,{route:e,navigate:i,menuOpen:n,setMenuOpen:r}),(0,f.jsxs)(`main`,{className:`main`,children:[e.view===`home`&&(0,f.jsx)(T,{navigate:i}),e.view===`pair`&&(0,f.jsx)(E,{id:e.id,navigate:i}),e.view===`hub`&&(0,f.jsx)(D,{id:e.id,navigate:i}),e.view===`about`&&(0,f.jsx)(O,{}),e.view===`privacy`&&(0,f.jsx)(k,{})]}),(0,f.jsx)(A,{navigate:i})]})}function w({route:e,navigate:t,menuOpen:n,setMenuOpen:r}){return(0,f.jsx)(`header`,{className:`site-header`,children:(0,f.jsxs)(`div`,{className:`header-inner`,children:[(0,f.jsx)(`a`,{className:`brand`,href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`まぎらわしい英単語・熟語ノート`}),(0,f.jsxs)(`button`,{className:`menu-toggle`,"aria-label":`メニュー`,"aria-expanded":n,onClick:()=>r(!n),children:[(0,f.jsx)(`span`,{}),(0,f.jsx)(`span`,{}),(0,f.jsx)(`span`,{})]}),(0,f.jsxs)(`nav`,{className:`site-nav ${n?`open`:``}`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},className:e.view===`home`?`active`:``,children:`さがす`}),(0,f.jsx)(`a`,{href:`${m}/about/`,onClick:e=>{e.preventDefault(),t({view:`about`})},className:e.view===`about`?`active`:``,children:`このサイトについて`})]})]})})}function T({navigate:t}){let[r,i]=(0,a.useState)(``),[o,d]=(0,a.useState)(0),p=(0,a.useMemo)(()=>{let e=r.trim().toLowerCase();return s.filter(t=>!(o!==0&&t.chapter!==o||e&&!S(t).includes(e)))},[r,o]);return(0,f.jsxs)(`div`,{className:`home`,children:[(0,f.jsxs)(`section`,{className:`hero`,children:[(0,f.jsx)(`h1`,{children:`まぎらわしい英単語・熟語を、引いて見分ける`}),(0,f.jsxs)(`p`,{className:`hero-lead`,children:[l.approach,`。`,s.length,`組の混同ペアを、比較表とミニ問題でまとめました。`]}),(0,f.jsxs)(`div`,{className:`search-box`,children:[(0,f.jsx)(e,{size:18,"aria-hidden":`true`}),(0,f.jsx)(`input`,{type:`search`,value:r,onChange:e=>i(e.target.value),placeholder:`単語で検索（例：affect, lie, breed）`,"aria-label":`単語を検索`,autoComplete:`off`}),r&&(0,f.jsx)(`button`,{className:`search-clear`,"aria-label":`クリア`,onClick:()=>i(``),children:(0,f.jsx)(n,{size:16})})]}),(0,f.jsxs)(`div`,{className:`cat-chips`,role:`tablist`,"aria-label":`カテゴリで絞り込み`,children:[(0,f.jsx)(`button`,{className:`chip ${o===0?`active`:``}`,onClick:()=>d(0),children:`すべて`}),[1,2,3,4,5].map(e=>(0,f.jsx)(`button`,{className:`chip ${o===e?`active`:``}`,onClick:()=>d(e),children:c[e]},e))]})]}),(o===0||o===5)&&!r&&(0,f.jsxs)(`section`,{className:`results`,"aria-label":`熟語・句動詞の動詞ハブ`,children:[(0,f.jsx)(`h2`,{style:{fontSize:`1.05rem`,margin:`0 0 10px`},children:`動詞から熟語をさがす`}),(0,f.jsx)(`ul`,{className:`pair-list`,style:{listStyle:`none`,padding:0},children:u.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${h(e.verb)}/`,onClick:n=>{n.preventDefault(),t({view:`hub`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.verb}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))})]}),(0,f.jsxs)(`section`,{className:`results`,children:[(0,f.jsxs)(`p`,{className:`results-count`,children:[p.length,` 組`,r?`（「${r}」で検索）`:``]}),p.length===0?(0,f.jsx)(`p`,{className:`no-results`,children:`該当する単語が見つかりませんでした。スペルを変えて試してください。`}):(0,f.jsx)(`ol`,{className:`pair-list`,children:p.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${e.id}/`,onClick:n=>{n.preventDefault(),t({view:`pair`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.title}),(0,f.jsx)(`span`,{className:`pair-cat`,children:c[e.chapter]}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))})]})]})}function E({id:e,navigate:t}){let n=s[s.findIndex(t=>t.id===e)];if(!n)return(0,f.jsx)(`p`,{children:`ページが見つかりませんでした。`});let r=s.filter(e=>e.chapter===n.chapter),i=r.findIndex(t=>t.id===e),a=i>0?r[i-1]:null,o=i<r.length-1?r[i+1]:null;return(0,f.jsxs)(`article`,{className:`pair`,children:[(0,f.jsxs)(`nav`,{className:`breadcrumb`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`さがす`}),(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`/`}),(0,f.jsx)(`span`,{children:c[n.chapter]})]}),(0,f.jsxs)(`header`,{className:`pair-header`,children:[(0,f.jsx)(`p`,{className:`pair-cat-label`,children:c[n.chapter]}),(0,f.jsx)(`h1`,{children:n.title}),(0,f.jsx)(`p`,{className:`pair-lead`,children:n.description})]}),(0,f.jsx)(`div`,{className:`pair-body`,children:x(n.content)}),n.keyPoints&&n.keyPoints.length>0&&(0,f.jsxs)(`section`,{className:`keypoints`,children:[(0,f.jsx)(`h2`,{children:`まとめ`}),(0,f.jsx)(`ul`,{children:n.keyPoints.map((e,t)=>(0,f.jsx)(`li`,{children:e},t))})]}),(0,f.jsxs)(`section`,{className:`quiz-section`,children:[(0,f.jsx)(`h2`,{children:`理解度チェック（任意）`}),(0,f.jsx)(p,{questions:n.quiz})]}),(0,f.jsxs)(`nav`,{className:`pair-nav`,children:[a?(0,f.jsxs)(`a`,{className:`btn`,href:_({view:`pair`,id:a.id}),onClick:e=>{e.preventDefault(),t({view:`pair`,id:a.id})},children:[`← `,a.title]}):(0,f.jsx)(`span`,{}),o?(0,f.jsxs)(`a`,{className:`btn btn-primary`,href:_({view:`pair`,id:o.id}),onClick:e=>{e.preventDefault(),t({view:`pair`,id:o.id})},children:[o.title,` →`]}):(0,f.jsx)(`a`,{className:`btn`,href:_({view:`home`}),onClick:e=>{e.preventDefault(),t({view:`home`})},children:`一覧へ戻る`})]})]})}function D({id:e,navigate:t}){let n=u.find(t=>t.id===e);if(!n)return(0,f.jsx)(`p`,{children:`ページが見つかりませんでした。`});let r=s.filter(e=>e.hubId===n.id);return(0,f.jsxs)(`article`,{className:`pair`,children:[(0,f.jsxs)(`nav`,{className:`breadcrumb`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:e=>{e.preventDefault(),t({view:`home`})},children:`さがす`}),(0,f.jsx)(`span`,{"aria-hidden":`true`,children:`/`}),(0,f.jsx)(`span`,{children:c[5]})]}),(0,f.jsxs)(`header`,{className:`pair-header`,children:[(0,f.jsx)(`p`,{className:`pair-cat-label`,children:`動詞ハブ`}),(0,f.jsx)(`h1`,{children:n.title}),(0,f.jsx)(`p`,{className:`pair-lead`,children:n.description})]}),(0,f.jsx)(`div`,{className:`pair-body`,children:x(n.content)}),(0,f.jsxs)(`section`,{className:`keypoints`,children:[(0,f.jsx)(`h2`,{children:r.length>0?`${n.verb} の熟語ペア一覧`:`${n.verb} で今後扱う予定の熟語ペア`}),r.length>0?(0,f.jsx)(`ul`,{className:`pair-list`,style:{listStyle:`none`,padding:0},children:r.map(e=>(0,f.jsx)(`li`,{children:(0,f.jsxs)(`a`,{href:`${m}/${e.id}/`,onClick:n=>{n.preventDefault(),t({view:`pair`,id:e.id})},children:[(0,f.jsx)(`span`,{className:`pair-title`,children:e.title}),(0,f.jsx)(`span`,{className:`pair-desc`,children:e.description})]})},e.id))}):(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(`ul`,{children:n.previewPairs.map((e,t)=>(0,f.jsx)(`li`,{children:e},t))}),(0,f.jsx)(`p`,{style:{color:`#868d99`,fontSize:`0.9rem`},children:`各ページは準備中です。公開までこのハブページで前置詞ごとの意味の違いを先に押さえておくと、個別ページの理解が早くなります。`})]})]}),(0,f.jsx)(`nav`,{className:`pair-nav`,children:(0,f.jsx)(`a`,{className:`btn`,href:_({view:`home`}),onClick:e=>{e.preventDefault(),t({view:`home`})},children:`一覧へ戻る`})})]})}function O(){return(0,f.jsxs)(`div`,{className:`about`,children:[(0,f.jsx)(`h1`,{children:`このサイトについて`}),(0,f.jsx)(`h2`,{children:`サイトの目的と対象`}),(0,f.jsxs)(`p`,{children:[`「まぎらわしい英単語・熟語ノート」は、スペル・意味・品詞・発音が似ていて混同しやすい英単語のペア、および前置詞や副詞の違いで意味が変わる紛らわしい熟語・句動詞のペアを、引いてすぐに違いと使い分けが分かるようにまとめた逆引きの比較リファレンスです。`,l.audience,`を主な対象としています。`]}),(0,f.jsx)(`h2`,{children:`コンテンツ構成`}),(0,f.jsx)(`p`,{children:`混同しやすい語を「スペルが似ている語」「意味が近い語」「品詞・派生でまぎらわしい語」「発音が似ている語」の4カテゴリに分け、1ペア（または自然な語群）を1ページにまとめています。各ページに比較表・例文・覚え方・任意の確認問題を用意しています。`}),(0,f.jsx)(`h2`,{children:`編集・制作方針`}),(0,f.jsxs)(`p`,{children:[`各語の意味・品詞・自他・発音は辞書（Cambridge・Merriam-Webster・Wiktionary など）で事実を確認したうえで、解説は`,(0,f.jsx)(`strong`,{children:`すべて運営者が自分のことばで書き起こし`}),`、例文も自作しています。辞書の定義文や例文をそのまま転載することはしていません。確認できない語法は載せていません。誤りに気づいた場合は随時修正します。`]}),(0,f.jsx)(`h2`,{children:`運営者について`}),(0,f.jsx)(`p`,{children:`個人が運営しています。広告収入はサーバー・ドメインなどの維持費に充てています。`}),(0,f.jsx)(`h2`,{children:`お問い合わせ`}),(0,f.jsxs)(`p`,{children:[`内容の誤りのご指摘やご意見は、`,(0,f.jsx)(`a`,{href:`https://forms.gle/ccMv7oKwz6ysDHBe6`,target:`_blank`,rel:`noopener noreferrer`,children:`お問い合わせフォーム`}),`よりお寄せください。`]}),(0,f.jsx)(`h2`,{children:`免責事項`}),(0,f.jsx)(`p`,{children:`本サイトは内容の正確性に努めていますが、その完全性・正確性・有用性を保証するものではありません。学習の最終的な確認は辞書や公式教材で行ってください。本サイトの利用によって生じたいかなる損害についても責任を負いかねます。`})]})}function k(){return(0,f.jsxs)(`div`,{className:`privacy`,children:[(0,f.jsx)(`h1`,{children:`プライバシーポリシー`}),(0,f.jsx)(`h2`,{children:`アクセス解析（Google Analytics）`}),(0,f.jsx)(`p`,{children:`本サイトは利用状況の把握のためGoogle Analytics（GA4）を利用しています。Cookieを用いて匿名のトラフィックデータを収集するもので、個人を特定する情報は含みません。`}),(0,f.jsx)(`h2`,{children:`広告配信（Google AdSense）`}),(0,f.jsx)(`p`,{children:`本サイトは第三者配信の広告サービスGoogle AdSenseを利用しています。第三者配信事業者はCookieを使用して、ユーザーの興味に応じた広告を表示することがあります。`}),(0,f.jsx)(`h2`,{children:`Cookieの送信と無効化`}),(0,f.jsxs)(`p`,{children:[`これらのCookieによりGoogleや広告事業者にデータが送信されます。ユーザーは`,(0,f.jsx)(`a`,{href:`https://adssettings.google.com/`,target:`_blank`,rel:`noopener noreferrer`,children:`Googleの広告設定`}),`でパーソナライズ広告を無効にでき、ブラウザの設定でCookieを無効にすることもできます。`]}),(0,f.jsx)(`h2`,{children:`免責事項`}),(0,f.jsx)(`p`,{children:`本サイトの情報の利用により生じた損害について、運営者は責任を負いません。`}),(0,f.jsx)(`h2`,{children:`お問い合わせ`}),(0,f.jsxs)(`p`,{children:[`本ポリシーに関するお問い合わせは`,(0,f.jsx)(`a`,{href:`https://forms.gle/ccMv7oKwz6ysDHBe6`,target:`_blank`,rel:`noopener noreferrer`,children:`お問い合わせフォーム`}),`よりお願いします。`]}),(0,f.jsx)(`p`,{className:`notice`,children:`最終更新日：2026年6月15日`})]})}function A({navigate:e}){return(0,f.jsx)(`footer`,{className:`site-footer`,children:(0,f.jsxs)(`div`,{className:`footer-inner`,children:[(0,f.jsxs)(`nav`,{className:`footer-nav`,children:[(0,f.jsx)(`a`,{href:`${m}/`,onClick:t=>{t.preventDefault(),e({view:`home`})},children:`さがす`}),(0,f.jsx)(`a`,{href:`${m}/about/`,onClick:t=>{t.preventDefault(),e({view:`about`})},children:`このサイトについて`}),(0,f.jsx)(`a`,{href:`${m}/privacy/`,onClick:t=>{t.preventDefault(),e({view:`privacy`})},children:`プライバシーポリシー`}),(0,f.jsx)(`a`,{href:`https://study-apps.com/editorial-policy/`,target:`_blank`,rel:`noopener noreferrer`,children:`編集方針`}),(0,f.jsx)(`a`,{href:`https://study-apps.com/`,target:`_blank`,rel:`noopener noreferrer`,children:`study-apps.com`})]}),(0,f.jsx)(`p`,{className:`footer-note`,children:`個人運営の学習支援サイトです。最終的な確認は辞書や公式教材で行ってください。`})]})})}(0,o.createRoot)(document.getElementById(`root`)).render((0,f.jsx)(a.StrictMode,{children:(0,f.jsx)(C,{})}));
