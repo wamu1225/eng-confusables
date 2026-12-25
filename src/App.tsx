@@ -67,7 +67,7 @@ const inline = (text: string, k: string) => renderTokens(tokenizeInline(text), k
 // ── 本文（カスタムmd）→ React ───────────────────
 const CALLOUTS: Record<string, { label: string; cls: string }> = {
   '💡': { label: 'コツ', cls: 'callout-tip' },
-  '🎯': { label: '試験ポイント', cls: 'callout-exam' },
+  '🎯': { label: '覚え方のポイント', cls: 'callout-exam' },
   '⚠️': { label: '注意', cls: 'callout-warn' },
   '📖': { label: '発展', cls: 'callout-read' },
 };

@@ -26,7 +26,7 @@ function inlineHtml(s: string): string {
 
 const CALL: Record<string, { label: string; color: string }> = {
   '💡': { label: 'コツ', color: '#2f6d5b' },
-  '🎯': { label: '試験ポイント', color: '#8a5a12' },
+  '🎯': { label: '覚え方のポイント', color: '#8a5a12' },
   '⚠️': { label: '注意', color: '#9a3a2f' },
   '📖': { label: '発展', color: '#3a4a7a' },
 };
