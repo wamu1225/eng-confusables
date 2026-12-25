@@ -350,7 +350,7 @@ function HubPage({ id, navigate }: { id: string; navigate: (r: Route) => void })
         ) : (
           <>
             <ul>{hub.previewPairs.map((p, i) => <li key={i}>{p}</li>)}</ul>
-            <p style={{ color: '#868d99', fontSize: '0.9rem' }}>各ページは準備中です。公開までこのハブページで前置詞ごとの意味の違いを先に押さえておくと、個別ページの理解が早くなります。</p>
+            <p style={{ color: '#646972', fontSize: '0.9rem' }}>各ページは準備中です。公開までこのハブページで前置詞ごとの意味の違いを先に押さえておくと、個別ページの理解が早くなります。</p>
           </>
         )}
       </section>
