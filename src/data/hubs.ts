@@ -909,4 +909,42 @@ let は「（〜するのを）許す、させておく」という動詞です�
 | let up | （雨などが）弱まる、やむ |`,
     previewPairs: ["let down と let off", "let in と let out", "let on と let up"],
   },
+  {
+    id: 'throw',
+    verb: 'throw',
+    title: 'throw は前置詞・副詞でどう意味が変わる？',
+    description: "throw のあとに away・out・up・off・in・together が付くと何が変わるか。捨てる、却下する、吐く、振り切る、おまけ、急ごしらえをまとめたハブページ。",
+    content: `## throw は「投げる」勢いが残る
+
+throw は「投げる」です。過去形は threw、過去分詞は thrown です。後ろに付く語によって、捨てる、退ける、吐く、振り切る、おまけに付ける、急いで作る、といった意味になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| throw away | 捨てる、（機会を）棒に振る |
+| throw out | 捨てる、却下する、追い出す |
+| throw up | 吐く、（問題や考えを）生じさせる |
+| throw off | 脱ぎ捨てる、（風邪を）治す、追っ手をまく |
+| throw in | おまけに付ける |
+| throw together | ありあわせで急いで作る |`,
+    previewPairs: ["throw away と throw out", "throw up と throw off", "throw in と throw together"],
+  },
+  {
+    id: 'wear',
+    verb: 'wear',
+    title: 'wear は前置詞・副詞でどう意味が変わる？',
+    description: "wear のあとに out・off・down・away・on・through が付くと何が変わるか。すり切れる、効き目が切れる、消耗させる、時間が過ぎるをまとめたハブページ。",
+    content: `## wear は「身に着ける」だけでなく「すり減る」
+
+wear は「着る、身に着ける」で知られていますが、「使ってすり減る、すり減らす」という意味もあります。過去形は wore、過去分詞は worn です。熟語では、この「すり減る」側の意味が中心になります。
+
+| 熟語 | 中心の意味 |
+| --- | --- |
+| wear out | 使えなくなるまで使う、へとへとにする |
+| wear off | 効き目や感覚がしだいに消える |
+| wear down | 粘り強い圧力などで弱らせる |
+| wear away | すり減ってなくなる |
+| wear on | （時間が）ゆっくり過ぎる |
+| wear through | 穴があくまで使う |`,
+    previewPairs: ["wear out と wear off", "wear down と wear away", "wear on と wear through"],
+  },
 ];
